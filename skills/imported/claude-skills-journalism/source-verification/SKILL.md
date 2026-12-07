@@ -3,6 +3,10 @@ name: source-verification
 description: Verify sources, claims, images, video, documents, interviews, and synthetic media with SIFT and a durable evidence trail. Use before relying on uncertain material.
 ---
 
+## VCFJ usage conditions
+
+This adaptation retains Joe Amditis's original method and references. All examples are illustrative, not commands to run automatically. Do not identify people using facial search, collect irrelevant personal information, or infer identity or authenticity from account age, metadata, visual artifacts, or automated detector scores. Verify independently with primary records and corroboration. Do not upload confidential materials, archive sensitive URLs, contact sources, or publish without authorization. Validate current tool capabilities and standards. Preserve originals and report unresolved evidence as unresolved.
+
 # Source verification
 
 Verify the identity, provenance, meaning, and limits of evidence before using it in reporting or research.
