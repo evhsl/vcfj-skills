@@ -1,0 +1,16 @@
+{
+  "id": "newsroom-evidence-preservation-protocol",
+  "name": "Evidence preservation protocol",
+  "description": "Preserve original documents, hashes, versions and collection logs.",
+  "language": "en",
+  "category": "verification",
+  "origin": "imported",
+  "license": "Unlicense",
+  "reviewStatus": "pending",
+  "author": "Newsroom Extension contributors (ehurrn)",
+  "sourceUrl": "https://github.com/ehurrn/newsroom-extension/blob/45ad3c145e8320697102265214ed2eba8b489c32/skills/investigative-journalist/evidence-preservation-protocol.md",
+  "sourceCommit": "45ad3c145e8320697102265214ed2eba8b489c32",
+  "attribution": "Original work by Newsroom Extension contributors, maintained at github.com/ehurrn/newsroom-extension; redistributed under the Unlicense.",
+  "resources": [],
+  "reviewNotes": "Original reference repackaged as SKILL.md, text unchanged. Do not archive confidential or personal material with third parties. Retention and deletion must follow applicable law and editorial policy; legal hold is not automatically universal. Functional review pending."
+}
