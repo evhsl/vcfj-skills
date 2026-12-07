@@ -1,4 +1,111 @@
 {
   "schemaVersion": 1,
-  "skills": []
+  "skills": [
+    {
+      "id": "agentic-explore-sqlite-corpus",
+      "name": "Explore a SQLite corpus",
+      "description": "Create a blank Jupyter notebook for domain-led exploration of a SQLite database.",
+      "language": "en",
+      "category": "datajournalism",
+      "origin": "imported",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "sourceUrl": "https://github.com/emmapbingham/agentic-newsroom/blob/3c044439f5c53edd90a5cb903edcd94d2a9177dc/.claude/skills/explore-sqlite-corpus/SKILL.md",
+      "author": "Emma Bingham and Ian Clester",
+      "sourceCommit": "3c044439f5c53edd90a5cb903edcd94d2a9177dc",
+      "attribution": "Copyright (c) 2026 Emma Bingham and Ian Clester. Original skill, redistributed under MIT.",
+      "path": "skills/imported/agentic-newsroom/explore-sqlite-corpus/SKILL.md",
+      "sha256": "436c947f3d432e3a99bbcef7a03422c2296089e87cee9de77185f179a23e6bb3",
+      "resources": []
+    },
+    {
+      "id": "agentic-ingest-to-sqlite",
+      "name": "Ingest to SQLite",
+      "description": "Build a normalized, auditable SQLite database with source provenance and reconciliation.",
+      "language": "en",
+      "category": "datajournalism",
+      "origin": "imported",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "sourceUrl": "https://github.com/emmapbingham/agentic-newsroom/blob/3c044439f5c53edd90a5cb903edcd94d2a9177dc/.claude/skills/ingest-to-sqlite/SKILL.md",
+      "author": "Emma Bingham and Ian Clester",
+      "sourceCommit": "3c044439f5c53edd90a5cb903edcd94d2a9177dc",
+      "attribution": "Copyright (c) 2026 Emma Bingham and Ian Clester. Original skill, redistributed under MIT.",
+      "path": "skills/imported/agentic-newsroom/ingest-to-sqlite/SKILL.md",
+      "sha256": "e9f994a3c3a83aa5dbfd5fe08c0a93aec628eeb3ac6d6097ff84fd7102fbc1b4",
+      "resources": [
+        {
+          "id": "reference/patterns.md",
+          "path": "skills/imported/agentic-newsroom/ingest-to-sqlite/reference/patterns.md",
+          "kind": "reference",
+          "sha256": "26c0855d0665d0ec1ac800a6ebc09855b1502b0e31313be2a194f96d80ab96ae",
+          "size": 4374
+        },
+        {
+          "id": "scripts/check_db.py",
+          "path": "skills/imported/agentic-newsroom/ingest-to-sqlite/scripts/check_db.py",
+          "kind": "code",
+          "sha256": "b2f6629af03b39e229afbe137a32af55b172716ebf46ebaef25945f56ce3acbe",
+          "size": 2877
+        }
+      ]
+    },
+    {
+      "id": "agentic-orient-sqlite-corpus",
+      "name": "Orient a SQLite corpus",
+      "description": "Produce a reproducible notebook assessing database coverage and quality.",
+      "language": "en",
+      "category": "datajournalism",
+      "origin": "imported",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "sourceUrl": "https://github.com/emmapbingham/agentic-newsroom/blob/3c044439f5c53edd90a5cb903edcd94d2a9177dc/.claude/skills/orient-sqlite-corpus/SKILL.md",
+      "author": "Emma Bingham and Ian Clester",
+      "sourceCommit": "3c044439f5c53edd90a5cb903edcd94d2a9177dc",
+      "attribution": "Copyright (c) 2026 Emma Bingham and Ian Clester. Original skill, redistributed under MIT.",
+      "path": "skills/imported/agentic-newsroom/orient-sqlite-corpus/SKILL.md",
+      "sha256": "e87d045b139d55fb3af9e47c28b508b8c19339d1fd32a5adae63a6d4d0fc64b4",
+      "resources": [
+        {
+          "id": "reference/data-quality.md",
+          "path": "skills/imported/agentic-newsroom/orient-sqlite-corpus/reference/data-quality.md",
+          "kind": "reference",
+          "sha256": "6e2ab4d9929a1238ad8720db79a46de299ad5bbb762b9d9794e8ca28db478623",
+          "size": 5811
+        },
+        {
+          "id": "reference/notebook-cells.md",
+          "path": "skills/imported/agentic-newsroom/orient-sqlite-corpus/reference/notebook-cells.md",
+          "kind": "reference",
+          "sha256": "5faf208d01c9f300bdb429e15b372b8632bd272b802a1002cef98fac16cbd583",
+          "size": 8581
+        }
+      ]
+    },
+    {
+      "id": "agentic-profile-dataset",
+      "name": "Profile a dataset",
+      "description": "Inspect structured files, candidate keys and entity resolution needs.",
+      "language": "en",
+      "category": "datajournalism",
+      "origin": "imported",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "sourceUrl": "https://github.com/emmapbingham/agentic-newsroom/blob/3c044439f5c53edd90a5cb903edcd94d2a9177dc/.claude/skills/profile-dataset/SKILL.md",
+      "author": "Emma Bingham and Ian Clester",
+      "sourceCommit": "3c044439f5c53edd90a5cb903edcd94d2a9177dc",
+      "attribution": "Copyright (c) 2026 Emma Bingham and Ian Clester. Original skill, redistributed under MIT.",
+      "path": "skills/imported/agentic-newsroom/profile-dataset/SKILL.md",
+      "sha256": "8d97665045ec7b4cd75e0f727e6ccea4cde997d5d549c2576082b60fa369a393",
+      "resources": [
+        {
+          "id": "scripts/profile.py",
+          "path": "skills/imported/agentic-newsroom/profile-dataset/scripts/profile.py",
+          "kind": "code",
+          "sha256": "b09ff4444e766a5b091054a2e0ead0638ebf9e5ea11389b4a7e878cca0066f4d",
+          "size": 8624
+        }
+      ]
+    }
+  ]
 }
