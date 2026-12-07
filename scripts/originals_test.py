@@ -107,6 +107,35 @@ class ArchivesTests(unittest.TestCase):
         resultat = executer("archivage-preuves", "file_archives.py", self.entree, self.journal)
         self.assertEqual(list(csv.reader(resultat.stdout.splitlines())), [["url", "action"]])
 
+    def test_verification_des_copies_intactes_modifiees_et_manquantes(self):
+        url = "https://example.org/article"
+        csv_ecrire(self.entree, ("url", "autorisation"), (url, "non"))
+        preuve = self.journal.parent / "page.html"
+        preuve.write_bytes(b"capture originale")
+        enregistrement = executer("archivage-preuves", "file_archives.py", self.entree, self.journal,
+                                  "--copie-locale", preuve, "--url", url,
+                                  "--capture-utc", "2026-01-01T10:00:00+01:00")
+        self.assertEqual(enregistrement.returncode, 0, enregistrement.stderr)
+        historique = self.journal.read_bytes()
+        for attendu, code in (("intacte", 0), ("empreinte-differente", 1), ("fichier-manquant", 1)):
+            with self.subTest(attendu=attendu):
+                resultat = executer("archivage-preuves", "file_archives.py",
+                                    self.journal, "--verifier-copies")
+                self.assertEqual(resultat.returncode, code, resultat.stderr)
+                self.assertEqual(json.loads(resultat.stdout)["copies"][0]["etat"], attendu)
+                self.assertEqual(self.journal.read_bytes(), historique)
+                if attendu == "intacte":
+                    preuve.write_bytes(b"")
+                elif attendu == "empreinte-differente":
+                    preuve.unlink()
+
+    def test_verification_refuse_un_chemin_hors_du_dossier(self):
+        csv_ecrire(self.journal, ("url", "etat", "preuve", "sha256"),
+                   ("https://example.org/article", "copie-locale", "../secret.html", "0" * 64))
+        resultat = executer("archivage-preuves", "file_archives.py", self.journal, "--verifier-copies")
+        self.assertEqual(resultat.returncode, 1)
+        self.assertEqual(json.loads(resultat.stdout)["copies"][0]["etat"], "entree-invalide")
+
     def test_copie_locale_refuse_une_date_sans_fuseau(self):
         url = "https://example.org/article"
         csv_ecrire(self.entree, ("url", "autorisation"), (url, "non"))

@@ -168,6 +168,18 @@ def ouvrir_etats(fichier, journal):
     return lire_etats(journal) if entete is not None else {}
 
 
+def empreinte_copie(copie):
+    with copie.open("rb") as source:
+        avant = os.fstat(source.fileno())
+        digest = sha256()
+        while bloc := source.read(1024 * 1024):
+            digest.update(bloc)
+        apres = os.fstat(source.fileno())
+    if (avant.st_size, avant.st_mtime_ns) != (apres.st_size, apres.st_mtime_ns):
+        raise ValueError("Copie modifiée pendant le calcul")
+    return digest.hexdigest()
+
+
 def enregistrer_copie(entree, journal, url, copie, capture, maintenant):
     url = url_publique_candidate(url)
     if not any(url_publique_candidate(ligne["url"]) == url
@@ -180,24 +192,50 @@ def enregistrer_copie(entree, journal, url, copie, capture, maintenant):
     chemin_relatif = copie.relative_to(journal_resolu.parent)
     if not copie.is_file() or copie in {entree.resolve(), journal_resolu}:
         raise ValueError("La copie doit être un fichier distinct dans le dossier du journal")
-    with copie.open("rb") as source:
-        avant = os.fstat(source.fileno())
-        digest = sha256()
-        while bloc := source.read(1024 * 1024):
-            digest.update(bloc)
-        apres = os.fstat(source.fileno())
-    if not avant.st_size or (avant.st_size, avant.st_mtime_ns) != (apres.st_size, apres.st_mtime_ns):
-        raise ValueError("Copie vide ou modifiée pendant le calcul")
+    empreinte = empreinte_copie(copie)
+    if not copie.stat().st_size:
+        raise ValueError("Copie vide")
     with journal.open("a+", encoding="utf-8", newline="") as fichier:
         etats = ouvrir_etats(fichier, journal)
         etat = etats.get(url, ("nouvelle", None, ""))[0]
         if etat not in {"nouvelle", "a-reessayer", "refusee", "echec-prestataire"}:
             raise ValueError("État existant à résoudre avant d’enregistrer une copie locale")
         journaliser(fichier, url, "copie-locale", maintenant, prestataire="local",
-                     preuve="./" + chemin_relatif.as_posix(), sha256=digest.hexdigest(),
+                     preuve="./" + chemin_relatif.as_posix(), sha256=empreinte,
                      capture_utc=capture.astimezone(timezone.utc).isoformat(),
                      limite="Horodatage fourni par le collecteur")
-    return digest.hexdigest()
+    return empreinte
+
+
+def verifier_copies(journal):
+    dossier = journal.resolve().parent
+    controle = []
+    with journal.open(encoding="utf-8", newline="") as verrou:
+        fcntl.flock(verrou, fcntl.LOCK_SH | fcntl.LOCK_NB)
+        for ligne in lignes(journal, ("url", "etat", "preuve", "sha256")):
+            if ligne["etat"] != "copie-locale":
+                continue
+            preuve = ligne["preuve"]
+            attendue = ligne["sha256"]
+            resultat = {"url": ligne["url"], "preuve": preuve, "sha256_attendu": attendue}
+            chemin = Path(preuve)
+            if (not preuve or chemin.is_absolute() or ".." in chemin.parts
+                    or not re.fullmatch(r"[a-f0-9]{64}", attendue)):
+                resultat["etat"] = "entree-invalide"
+            else:
+                try:
+                    copie = (dossier / chemin).resolve(strict=True)
+                    if not copie.is_relative_to(dossier) or not copie.is_file() or copie == journal.resolve():
+                        raise ValueError("Chemin de preuve invalide")
+                    obtenue = empreinte_copie(copie)
+                    resultat["sha256_obtenu"] = obtenue
+                    resultat["etat"] = "intacte" if obtenue == attendue else "empreinte-differente"
+                except FileNotFoundError:
+                    resultat["etat"] = "fichier-manquant"
+                except (OSError, ValueError, RuntimeError):
+                    resultat["etat"] = "fichier-inverifiable"
+            controle.append(resultat)
+    return controle
 
 
 def executer_wayback(entree, journal, client, intervalle, maintenant):
@@ -272,11 +310,12 @@ def executer_wayback(entree, journal, client, intervalle, maintenant):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("entree", type=Path)
+    parser.add_argument("entree", type=Path, nargs="?")
     parser.add_argument("journal", type=Path)
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--wayback", action="store_true", help="Effectuer une étape réseau sur le lot autorisé")
     mode.add_argument("--copie-locale", type=Path, help="Enregistrer une capture déjà conservée, hors ligne")
+    mode.add_argument("--verifier-copies", action="store_true", help="Comparer les fichiers locaux à leurs empreintes")
     parser.add_argument("--url", help="URL de la capture locale, présente dans le CSV")
     parser.add_argument("--capture-utc", type=datetime.fromisoformat, help="Date de capture ISO 8601 avec fuseau")
     parser.add_argument("--intervalle", type=int, default=30, help="Secondes entre deux requêtes (minimum 30)")
@@ -290,9 +329,17 @@ def main():
         parser.error("--etapes doit être compris entre 1 et 100")
     if args.intervalle < 30:
         parser.error("--intervalle doit être d’au moins 30 secondes")
-    if args.entree.resolve() == args.journal.resolve():
+    if not args.verifier_copies and args.entree is None:
+        parser.error("Le CSV d’entrée est requis pour la préparation ou la collecte")
+    if args.entree is not None and args.entree.resolve() == args.journal.resolve():
         parser.error("Le CSV d’entrée et le journal doivent être distincts")
     try:
+        if args.verifier_copies:
+            controles = verifier_copies(args.journal)
+            print(json.dumps({"copies": controles}, ensure_ascii=False, indent=2))
+            if any(copie["etat"] != "intacte" for copie in controles):
+                raise SystemExit(1)
+            return
         maintenant = datetime.now(timezone.utc)
         if args.copie_locale is not None:
             print(enregistrer_copie(args.entree, args.journal, args.url, args.copie_locale,
