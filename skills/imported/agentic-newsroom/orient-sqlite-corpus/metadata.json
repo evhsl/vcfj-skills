@@ -1,0 +1,29 @@
+{
+  "id": "agentic-orient-sqlite-corpus",
+  "name": "Orient a SQLite corpus",
+  "description": "Produce a reproducible notebook assessing database coverage and quality.",
+  "language": "en",
+  "category": "datajournalism",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "approved",
+  "author": "Emma Bingham and Ian Clester",
+  "sourceUrl": "https://github.com/emmapbingham/agentic-newsroom/blob/3c044439f5c53edd90a5cb903edcd94d2a9177dc/.claude/skills/orient-sqlite-corpus/SKILL.md",
+  "sourceCommit": "3c044439f5c53edd90a5cb903edcd94d2a9177dc",
+  "attribution": "Copyright (c) 2026 Emma Bingham and Ian Clester. Original skill, redistributed under MIT.",
+  "resources": [
+    {
+      "path": "reference/notebook-cells.md",
+      "blob": "6b9f8ff1dc253826b144042bbc14385f7ead6a95",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "reference/data-quality.md",
+      "blob": "9bbe39e965754028bc3d83422a00a9886a57d76c",
+      "kind": "reference",
+      "reviewed": true
+    }
+  ],
+  "reviewNotes": "Use read-only database access; verify actual foreign-key matches rather than non-null keys, handle zero denominators and distinguish refunds from errors. Static review only; functional testing pending."
+}
