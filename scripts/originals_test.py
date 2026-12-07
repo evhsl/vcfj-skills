@@ -1,6 +1,11 @@
 """Tests hors ligne des scripts originaux VCFJ."""
 import csv
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
+from importlib.util import module_from_spec, spec_from_file_location
+import io
+import json
+from unittest.mock import Mock
+from urllib.error import HTTPError, URLError
 from pathlib import Path
 import subprocess
 import sys
@@ -85,6 +90,77 @@ class ArchivesTests(unittest.TestCase):
         resultat = executer("archivage-preuves", "file_archives.py", self.entree, self.journal)
         self.assertEqual(resultat.returncode, 2)
         self.assertEqual(resultat.stdout, "")
+
+
+class WaybackTests(unittest.TestCase):
+    def setUp(self):
+        ArchivesTests.setUp(self)
+        script = ORIGINAUX / "archivage-preuves/scripts/file_archives.py"
+        spec = spec_from_file_location("file_archives", script)
+        self.module = module_from_spec(spec)
+        spec.loader.exec_module(self.module)
+        self.url = "https://example.org/article"
+        csv_ecrire(self.entree, ("url", "autorisation"), (self.url, "publique-autorisee"),
+                   ("https://example.org/interne", "non"))
+        self.opener = Mock()
+        self.client = self.module.Wayback("access", "secret", opener=self.opener)
+        self.date = datetime(2026, 12, 7, tzinfo=timezone.utc)
+
+    def avancer(self, secondes=0):
+        self.module.executer_wayback(self.entree, self.journal, self.client,
+                                     timedelta(seconds=30), self.date + timedelta(seconds=secondes))
+
+    def repondre(self, reponse):
+        self.opener.open.return_value = io.BytesIO(json.dumps(reponse).encode())
+
+    def test_soumission_et_reprise_jusqu_a_capture_a_controler(self):
+        self.repondre({"job_id": "job-01"})
+        self.avancer()
+        req = self.opener.open.call_args.args[0]
+        self.assertEqual(req.full_url, "https://web.archive.org/save")
+        self.assertEqual(req.get_method(), "POST")
+        self.assertEqual(req.data, b"url=https%3A%2F%2Fexample.org%2Farticle")
+        self.avancer(29)
+        self.assertEqual(self.opener.open.call_count, 1)
+        self.repondre({"status":"pending"})
+        self.avancer(30)
+        self.assertEqual(self.opener.open.call_args.args[0].full_url,
+                         "https://web.archive.org/save/status/job-01")
+        self.repondre({"status":"success", "timestamp":"20261207000045", "original_url":self.url})
+        self.avancer(60)
+        self.avancer(120)
+        self.assertEqual(self.opener.open.call_count, 3)
+        contenu = self.journal.read_text()
+        self.assertIn("capture-a-controler", contenu)
+        self.assertIn("https://web.archive.org/web/20261207000045/" + self.url, contenu)
+        self.assertNotIn("secret", contenu)
+
+    def test_429_bloque_jusqu_au_retry_after(self):
+        self.opener.open.side_effect = HTTPError("", 429, "", {"Retry-After":"120"}, None)
+        self.avancer()
+        self.opener.open.side_effect = None
+        self.repondre({"job_id":"job-retry"})
+        self.avancer(119)
+        self.assertEqual(self.opener.open.call_count, 1)
+        self.avancer(120)
+        self.assertEqual(self.opener.open.call_count, 2)
+
+    def test_timeout_post_ne_renvoie_aucune_url(self):
+        self.opener.open.side_effect = URLError("timeout")
+        self.avancer()
+        self.avancer(600)
+        self.assertEqual(self.opener.open.call_count, 1)
+        self.assertIn("a-verifier", self.journal.read_text())
+
+    def test_ip_privee_et_journal_incompatible_refuses_avant_envoi(self):
+        csv_ecrire(self.entree, ("url", "autorisation"), ("http://127.0.0.1/", "publique-autorisee"))
+        with self.assertRaises(ValueError):
+            self.avancer()
+        csv_ecrire(self.entree, ("url", "autorisation"), (self.url, "publique-autorisee"))
+        csv_ecrire(self.journal, ("url", "etat", "reessayer_apres_utc"))
+        with self.assertRaises(ValueError):
+            self.avancer()
+        self.opener.open.assert_not_called()
 
 
 if __name__ == "__main__":

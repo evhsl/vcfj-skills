@@ -1,12 +1,27 @@
-"""Construit une file de reprises à partir d'URL publiques préapprouvées."""
+"""Prépare un lot d’archives et soumet les URL autorisées à Wayback sur demande."""
 import argparse
 import csv
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+import fcntl
+import ipaddress
+import json
+import os
+import re
 from pathlib import Path
 import sys
-from urllib.parse import urldefrag, urlsplit
+import time
+from urllib.error import HTTPError, URLError
+from urllib.parse import quote, urlencode, urldefrag, urlsplit
+from urllib.request import HTTPRedirectHandler, Request, build_opener
 
-TERMINAUX = {"capture-verifiee", "refusee", "copie-locale"}
+TERMINAUX = {"capture-verifiee", "refusee", "copie-locale", "capture-a-controler", "echec-prestataire"}
+ETATS = TERMINAUX | {"a-verifier", "a-reessayer", "soumise"}
+COLONNES = ("url", "etat", "reessayer_apres_utc", "tentative_utc", "prestataire",
+            "http", "url_archive", "capture_utc", "preuve", "sha256", "limite", "job_id")
+BASE = "https://web.archive.org"
+JOB = re.compile(r"[A-Za-z0-9_-]{1,128}")
+
 
 
 def lignes(chemin, colonnes):
@@ -31,22 +46,23 @@ def url_publique_candidate(texte):
     return url
 
 
-def file_active(entree, journal, maintenant):
+def lire_etats(journal):
     etats = {}
     if journal.exists():
         for ligne in lignes(journal, ("url", "etat", "reessayer_apres_utc")):
             url = url_publique_candidate(ligne["url"])
             etat = ligne["etat"]
-            if etat not in TERMINAUX | {"a-verifier", "a-reessayer"}:
+            if etat not in ETATS:
                 raise ValueError(f"État inconnu : {etat}")
             reprise = None
-            if etat == "a-reessayer":
+            if etat == "a-reessayer" or ligne["reessayer_apres_utc"]:
                 reprise = datetime.fromisoformat(ligne["reessayer_apres_utc"].replace("Z", "+00:00"))
                 if reprise.utcoffset() is None:
                     raise ValueError("Horodatage de reprise sans fuseau")
-            etats[url] = etat, reprise
+            etats[url] = etat, reprise, ligne.get("job_id", "")
+    return etats
 
-    file = []
+def url_approuvees(entree):
     examinees = set()
     for ligne in lignes(entree, ("url", "autorisation")):
         if ligne["autorisation"] != "publique-autorisee":
@@ -55,20 +71,197 @@ def file_active(entree, journal, maintenant):
         if url in examinees:
             continue
         examinees.add(url)
-        etat, reprise = etats.get(url, ("nouvelle", None))
-        if etat not in TERMINAUX and (reprise is None or reprise <= maintenant):
-            action = "verifier-soumission" if etat == "a-verifier" else "soumettre"
-            file.append((url, action))
-    return file
+        yield url
+
+
+def file_active(entree, journal, maintenant):
+    etats = lire_etats(journal)
+    actions = {"a-verifier": "verifier-soumission", "soumise": "suivre-soumission"}
+    return [
+        (url, actions.get(etat, "soumettre"))
+        for url in url_approuvees(entree)
+        for etat, reprise, _ in [etats.get(url, ("nouvelle", None, ""))]
+        if etat not in TERMINAUX and (reprise is None or reprise <= maintenant)
+    ]
+
+
+def verifier_url_distante(url):
+    hote = urlsplit(url).hostname.rstrip(".").lower()
+    try:
+        ip = ipaddress.ip_address(hote)
+    except ValueError:
+        if "." not in hote or hote.endswith((".localhost", ".local", ".internal")):
+            raise ValueError("Nom d'hôte public requis") from None
+    else:
+        if not ip.is_global:
+            raise ValueError("Adresse IP publique requise")
+
+
+class SansRedirection(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
+class Wayback:
+    def __init__(self, access, secret, opener=None):
+        if not all(re.fullmatch(r"[A-Za-z0-9]+", key) for key in (access, secret)):
+            raise ValueError("Renseigner VCFJ_IA_ACCESS_KEY et VCFJ_IA_SECRET_KEY")
+        self.headers = {"Accept": "application/json", "Authorization": f"LOW {access}:{secret}",
+                        "User-Agent": "VCFJ-Skills/1.0 (Wayback archival client)"}
+        self.opener = opener or build_opener(SansRedirection())
+
+    def requete(self, chemin, donnees=None):
+        data = urlencode(donnees).encode("ascii") if donnees is not None else None
+        req = Request(BASE + chemin, data=data, headers=self.headers)
+        with self.opener.open(req, timeout=30) as reponse:
+            contenu = reponse.read(65537)
+        if len(contenu) > 65536:
+            raise ValueError("Réponse SPN2 trop volumineuse")
+        resultat = json.loads(contenu)
+        if not isinstance(resultat, dict):
+            raise ValueError("Réponse SPN2 inattendue")
+        return resultat
+
+    def soumettre(self, url):
+        resultat = self.requete("/save", {"url": url})
+        job = resultat.get("job_id")
+        if not isinstance(job, str) or not JOB.fullmatch(job):
+            raise ValueError("Réponse SPN2 sans identifiant de tâche valide")
+        return job
+
+    def statut(self, job):
+        if not JOB.fullmatch(job):
+            raise ValueError("Identifiant de tâche invalide")
+        return self.requete("/save/status/" + job)
+
+
+def attendre_apres(entete, maintenant, minimum):
+    if entete:
+        try:
+            cible = (maintenant + timedelta(seconds=int(entete)) if entete.isascii() and entete.isdecimal()
+                     else parsedate_to_datetime(entete))
+            if cible.tzinfo is not None:
+                return max(maintenant + minimum, cible)
+        except (ValueError, TypeError, OverflowError):
+            pass
+    return maintenant + minimum
+
+
+def journaliser(fichier, url, etat, maintenant, **champs):
+    writer = csv.DictWriter(fichier, fieldnames=COLONNES)
+    fichier.seek(0, os.SEEK_END)
+    if not fichier.tell():
+        writer.writeheader()
+    writer.writerow(dict(url=url, etat=etat, tentative_utc=maintenant.isoformat(),
+                         prestataire="wayback-spn2", **champs))
+    fichier.flush()
+    os.fsync(fichier.fileno())
+
+
+def executer_wayback(entree, journal, client, intervalle, maintenant):
+    urls = list(url_approuvees(entree))
+    for url in urls:
+        verifier_url_distante(url)
+    if not urls:
+        return "Aucune URL approuvée", False
+    # Verrouille le journal pendant la sélection, la requête et l’écriture.
+    with journal.open("a+", encoding="utf-8", newline="") as fichier:
+        fcntl.flock(fichier, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        fichier.seek(0)
+        entete = next(csv.reader(fichier), None)
+        if entete is not None and tuple(entete) != COLONNES:
+            raise ValueError("Journal incompatible : utiliser l’en-tête du modèle Wayback")
+        etats = lire_etats(journal) if entete is not None else {}
+        if any(etat == "a-verifier" for etat, _, _ in etats.values()):
+            return "Lot suspendu : vérifier la soumission incertaine dans le journal", False
+        if any(reprise and reprise > maintenant for _, reprise, _ in etats.values()):
+            return "Lot suspendu jusqu’au prochain créneau du journal", False
+        suivies = [(url, job) for url, (etat, _, job) in etats.items() if etat == "soumise"]
+        if suivies:
+            url, job = suivies[0]
+            if url not in urls:
+                return "Lot suspendu : l’URL soumise ne figure plus dans les entrées approuvées", False
+        else:
+            url = next((u for u in urls if etats.get(u, ("nouvelle", None, ""))[0] not in TERMINAUX), None)
+            if url is None:
+                return "Lot terminé : aucune URL à soumettre", False
+            job = ""
+        prochain = (maintenant + intervalle).isoformat()
+        if not job:
+            journaliser(fichier, url, "a-verifier", maintenant)
+        try:
+            if not job:
+                job = client.soumettre(url)
+                journaliser(fichier, url, "soumise", maintenant, job_id=job, reessayer_apres_utc=prochain)
+                return "Soumission acceptée, contrôle du statut à la prochaine exécution", True
+            resultat = client.statut(job)
+        except HTTPError as erreur:
+            reprise = attendre_apres(erreur.headers.get("Retry-After"), maintenant, intervalle)
+            if erreur.code == 429 or job:
+                etat = "soumise" if job else "a-reessayer"
+            else:
+                etat = "a-verifier"
+            journaliser(fichier, url, etat, maintenant, job_id=job, http=erreur.code,
+                         reessayer_apres_utc=reprise.isoformat())
+            return f"Lot suspendu après HTTP {erreur.code}", False
+        except (URLError, TimeoutError, ValueError):
+            journaliser(fichier, url, "soumise" if job else "a-verifier", maintenant,
+                         job_id=job, reessayer_apres_utc=prochain, limite="Réponse indisponible ou inattendue")
+            return "Lot suspendu après réponse indisponible ou inattendue", False
+
+        statut = resultat.get("status")
+        if statut == "error":
+            journaliser(fichier, url, "echec-prestataire", maintenant, job_id=job, reessayer_apres_utc=prochain)
+            return "Échec déclaré par Wayback, à examiner dans le journal", True
+        if statut == "success":
+            horodatage = resultat.get("timestamp")
+            cible = resultat.get("original_url")
+            if isinstance(horodatage, str) and re.fullmatch(r"[0-9]{14}", horodatage) and cible == url:
+                try:
+                    capture = datetime.strptime(horodatage, "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc)
+                except ValueError:
+                    capture = None
+                if capture:
+                    lien = BASE + "/web/" + horodatage + "/" + quote(url, safe=":/?&=+;%@,[]!$'()*~-._")
+                    journaliser(fichier, url, "capture-a-controler", maintenant, job_id=job,
+                                 url_archive=lien, capture_utc=capture.isoformat(), reessayer_apres_utc=prochain)
+                    return "Capture signalée par Wayback, vérifier le rendu avant de la citer", True
+            journaliser(fichier, url, "a-verifier", maintenant, job_id=job,
+                         limite="Horodatage ou URL d’origine à contrôler")
+            return "Lot suspendu : réponse de capture à contrôler", False
+        journaliser(fichier, url, "soumise", maintenant, job_id=job, reessayer_apres_utc=prochain)
+        return "Capture en attente", True
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("entree", type=Path)
     parser.add_argument("journal", type=Path)
+    parser.add_argument("--wayback", action="store_true", help="Effectuer une étape réseau sur le lot autorisé")
+    parser.add_argument("--intervalle", type=int, default=30, help="Secondes entre deux requêtes (minimum 30)")
+    parser.add_argument("--etapes", type=int, default=1, help="Nombre maximum de requêtes Wayback (1 à 100)")
     args = parser.parse_args()
+    if not 1 <= args.etapes <= 100:
+        parser.error("--etapes doit être compris entre 1 et 100")
+    if args.intervalle < 30:
+        parser.error("--intervalle doit être d’au moins 30 secondes")
+    if args.entree.resolve() == args.journal.resolve():
+        parser.error("Le CSV d’entrée et le journal doivent être distincts")
     try:
-        file = file_active(args.entree, args.journal, datetime.now(timezone.utc))
+        maintenant = datetime.now(timezone.utc)
+        if args.wayback:
+            client = Wayback(os.getenv("VCFJ_IA_ACCESS_KEY", ""), os.getenv("VCFJ_IA_SECRET_KEY", ""))
+            for index in range(args.etapes):
+                if index:
+                    time.sleep(args.intervalle)
+                message, continuer = executer_wayback(args.entree, args.journal, client,
+                                                      timedelta(seconds=args.intervalle),
+                                                      datetime.now(timezone.utc))
+                print(message, flush=True)
+                if not continuer:
+                    break
+            return
+        file = file_active(args.entree, args.journal, maintenant)
     except (OSError, ValueError, csv.Error) as error:
         parser.error(str(error))
     sortie = csv.writer(sys.stdout)
