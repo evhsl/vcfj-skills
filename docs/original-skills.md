@@ -25,8 +25,8 @@ Les références institutionnelles ont servi à revoir la méthode et les condit
 | immobilier-dvf | Cas réel Meudon 2025 sur la partition géolocalisée des Hauts-de-Seine. 645 mutations identifiées, 24 retenues par le filtre prudent des ventes d’appartements à une ligne, puis 18 dans un rayon de 1 km autour de l’hôtel de ville. Tests hors ligne des actes multicommunes, lots multiples et valeurs invalides. |
 | telechargement-media | WAV généré localement et collecte HTTPS publique de deux fichiers Wikimedia Commons, un audio Ogg Vorbis de 9 036 octets et une vidéo WebM VP9/Opus de 1 033 907 octets. Le collecteur conserve l’original, l’autorisation, les métadonnées FFprobe et le SHA-256. |
 | archivage-preuves | Déduplication et reprises testées hors ligne. Le mode Wayback SPN2 traite un lot avec journal persistant, limite de débit et suspension sur réponse ambiguë. La soumission authentifiée réelle reste à vérifier. Archive.today se traite manuellement lorsque ses modalités le permettent. |
-| charte-maison | Deux règles incompatibles sur l'écriture des nombres. Sélection de la règle de la rubrique. |
-| detox-style-ia | Suppression d'une amorce creuse dans une phrase fictive avec conservation de l'attribution et du nombre. |
+| charte-maison | Brève fictive complète, deux chartes contradictoires. Sélection par rubrique, traitement d’une rubrique inconnue et contrôle de la citation et des données. |
+| detox-style-ia | Brève fictive complète avant/après, relevé de conservation des dates, chiffres, négations, attributions et conditions. |
 
 Exécuter `npm test`, `npm run catalog:check`, `npm run audit -- --strict` et `python3 -B -m unittest discover -s scripts -p originals_test.py`.
 

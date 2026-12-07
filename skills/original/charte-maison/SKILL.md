@@ -12,7 +12,7 @@ license: MIT
 4. Compare l'original et la version révisée. Contrôle chiffres, unités, citations, négations, attributions, noms et dates. Pour les éléments incertains, demande vérification dans une liste distincte.
 5. Remets la version relue avec un relevé avant/après, identifiant de règle, portée et justification. Ne publie pas l'article et ne transfère pas les chartes hors des outils autorisés.
 
-Consulte [les sources et modalités](references/sources.md) au moment d'utiliser la méthode. Utilise [le modèle](templates/dossier.md) pour restituer le dossier.
+Consulte [les sources et modalités](references/sources.md) au moment d'utiliser la méthode. Le [cas des deux chartes](examples/deux-chartes.md) illustre la résolution d’un conflit et le contrôle du verbatim. Utilise [le modèle](templates/dossier.md) pour restituer le dossier.
 
 ## Provenance et restitution
 
