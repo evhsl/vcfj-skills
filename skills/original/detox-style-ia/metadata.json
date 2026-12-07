@@ -14,6 +14,11 @@
       "path": "references/sources.md",
       "kind": "reference",
       "reviewed": true
+    },
+    {
+      "path": "examples/avant-apres.md",
+      "kind": "reference",
+      "reviewed": true
     }
   ]
 }

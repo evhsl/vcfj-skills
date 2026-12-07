@@ -382,8 +382,15 @@
       "author": "Evann Hislers / VCFJ Skills",
       "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
       "path": "skills/original/charte-maison/SKILL.md",
-      "sha256": "1a4355b63696b185ba78e69c662ffeac6872a1b306d2130982c55da12a3fbc3a",
+      "sha256": "54d0803e74de6465b7bff67e4da8f7eed5f69fca0081bdf61d2bfc1efb80a29f",
       "resources": [
+        {
+          "id": "examples/deux-chartes.md",
+          "path": "skills/original/charte-maison/examples/deux-chartes.md",
+          "kind": "reference",
+          "sha256": "78f51f0e34ae3bc4fd17091ad952ec239206a2b15750a0beeb51893dd9acabf1",
+          "size": 3364
+        },
         {
           "id": "references/sources.md",
           "path": "skills/original/charte-maison/references/sources.md",
@@ -449,8 +456,15 @@
       "author": "Evann Hislers / VCFJ Skills",
       "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
       "path": "skills/original/detox-style-ia/SKILL.md",
-      "sha256": "2d6959eb056677568eaebf2dda3261c0fbcd3579192416fec5650b310693db2b",
+      "sha256": "cb4fdc77c5a6b7d003aebf4ade0e30cb71308cbc4d5393e48222667ee5c510c7",
       "resources": [
+        {
+          "id": "examples/avant-apres.md",
+          "path": "skills/original/detox-style-ia/examples/avant-apres.md",
+          "kind": "reference",
+          "sha256": "b513a8334f50baad834e6434d8ef12dbcae308da51976526c866c73372a9ad5b",
+          "size": 3154
+        },
         {
           "id": "references/sources.md",
           "path": "skills/original/detox-style-ia/references/sources.md",

@@ -12,7 +12,7 @@ license: MIT
 4. Relis le diff factuellement. Contrôle causalité, chronologie, agent de l'action, négation, ordre de grandeur et degré de certitude. Préserve le texte des citations et les réserves attribuées. Rétablis toute formulation dont la révision change le sens.
 5. Livre le texte révisé et une liste courte des modifications structurantes avec leur raison. Signale les passages encore ambigus sans leur attribuer une origine.
 
-Consulte [les sources et modalités](references/sources.md) au moment d'utiliser la méthode.
+Consulte [les sources et modalités](references/sources.md) au moment d'utiliser la méthode. Le [cas avant/après](examples/avant-apres.md) illustre les coupes et la vérification des faits sur une brève complète.
 
 ## Provenance et restitution
 
