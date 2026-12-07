@@ -76,7 +76,7 @@ export async function buildCatalog(root){
     if(hashes.has(digest)) duplicates.push([hashes.get(digest),m.id]);
     else hashes.set(digest,m.id);
     const {id,name,description,language,category,origin,license,reviewStatus,sourceUrl,author,sourceCommit,attribution}=m;
-    skills.push({id,name,description,language,category,origin,license,reviewStatus,sourceUrl,author,sourceCommit,attribution,path,sha256:digest,resources});
+    skills.push({id,name,description,language,category,origin,license,reviewStatus,sourceUrl,author,sourceCommit,attribution,path,sha256:digest,resources,...(m.modificationNotes?{modificationNotes:m.modificationNotes}:{})});
   }
   skills.sort((a,b)=>a.id.localeCompare(b.id));
   return {catalog:{schemaVersion:1,skills},duplicates};
