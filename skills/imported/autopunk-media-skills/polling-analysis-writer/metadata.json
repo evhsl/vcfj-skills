@@ -4,14 +4,14 @@
   "description": "Interpret poll results and explain sampling and methodology limitations.",
   "language": "en",
   "category": "datajournalism",
-  "origin": "adapted",
+  "origin": "imported",
   "license": "MIT",
   "reviewStatus": "pending",
   "author": "ur-grue (Autopunk Media Skills)",
   "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/data-journalism/analysis/polling-analysis-writer/SKILL.md",
   "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
-  "attribution": "Adapted from ur-grue (Autopunk Media Skills), Copyright (c) 2026 ur-grue, MIT.",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
   "resources": [],
-  "reviewNotes": "Content reviewed and adapted; exact nested rights notices and practical validation remain pending. Not enabled in MCP.",
-  "modificationNotes": "VCFJ replaced unsupported worked examples with synthetic examples, added editorial safeguards, removed upstream evaluation score and adjusted related-skill links. Use the original questionnaire, sampling design, weighting, fieldwork dates, denominator, sponsor and comparable waves. Never invent polling history or methodology. A margin of error for a single proportion is not a significance test for differences or changes; account for covariance, weighting and design effects. Do not assign probability-sampling margins to opt-in samples without a defensible model. Small subgroups require effective sample size and uncertainty assessment, not an arbitrary universal cutoff. Polls describe responses at fieldwork, not election predictions. For election reporting verify jurisdiction-specific publication requirements before use."
+  "reviewNotes": "Original upstream content restored without edits. VCFJ editorial notes are available in the separate adaptation. Rights notices and practical review pending.",
+  "sourceBlob": "79c9bd64f4126daae2c1e2f14b51b734dc98a952"
 }

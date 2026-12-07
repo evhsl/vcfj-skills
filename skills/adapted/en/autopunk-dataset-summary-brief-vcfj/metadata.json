@@ -1,0 +1,18 @@
+{
+  "id": "autopunk-dataset-summary-brief-vcfj",
+  "name": "Dataset summary brief (VCFJ adaptation)",
+  "description": "Summarize dataset coverage, structure and limitations.",
+  "language": "en",
+  "category": "datajournalism",
+  "origin": "adapted",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "ur-grue (Autopunk Media Skills)",
+  "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/data-journalism/analysis/dataset-summary-brief/SKILL.md",
+  "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
+  "attribution": "Adapted from ur-grue (Autopunk Media Skills), Copyright (c) 2026 ur-grue, MIT.",
+  "resources": [],
+  "reviewNotes": "Content reviewed and adapted; exact nested rights notices and practical validation remain pending. Not enabled in MCP.",
+  "modificationNotes": "VCFJ corrected unsupported or unsafe worked examples, added editorial safeguards, removed upstream evaluation score and adjusted related-skill links. Separate facts verified by inspecting a dataset from claims supplied by its publisher and hypotheses requiring tests. Do not infer exhaustive coverage, missingness mechanisms or trends from a schema alone. Distinguish transaction counts from unique entities. Minimize personal data and avoid publishing names or addresses unnecessarily. Label every proposed story as an untested question.",
+  "adaptedFrom": "autopunk-dataset-summary-brief"
+}
