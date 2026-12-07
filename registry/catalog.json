@@ -327,8 +327,8 @@
       "resources": []
     },
     {
-      "id": "newsroom-copy-review",
-      "name": "Copy review",
+      "id": "newsroom-copy-review-vcfj",
+      "name": "Copy review (VCFJ adaptation)",
       "description": "Review editorial copy for readability, accessibility, metadata and style without changing facts.",
       "language": "en",
       "category": "editorial",
@@ -338,15 +338,15 @@
       "sourceUrl": "https://github.com/ehurrn/newsroom-extension/blob/45ad3c145e8320697102265214ed2eba8b489c32/skills/copy-review/SKILL.md",
       "author": "Newsroom Extension contributors (ehurrn)",
       "sourceCommit": "45ad3c145e8320697102265214ed2eba8b489c32",
-      "attribution": "Original work by Newsroom Extension contributors, maintained at github.com/ehurrn/newsroom-extension; redistributed under the Unlicense.",
-      "path": "skills/imported/newsroom-extension/copy-review/SKILL.md",
+      "attribution": "Original work by Newsroom Extension contributors, maintained at github.com/ehurrn/newsroom-extension; redistributed under the Unlicense. Adaptation by VCFJ.",
+      "path": "skills/adapted/en/newsroom-copy-review-vcfj/SKILL.md",
       "sha256": "8e0a12ae0c98b0318af489766d182be65c5ab17177ce593d05b575aa20ee2dc0",
       "resources": [],
       "modificationNotes": "Added VCFJ usage conditions to qualify original guidance; preserved original text and attribution. Static review for text-only retrieval, not behavioral validation."
     },
     {
-      "id": "newsroom-evidence-grading",
-      "name": "Evidence grading",
+      "id": "newsroom-evidence-grading-vcfj",
+      "name": "Evidence grading (VCFJ adaptation)",
       "description": "Assess source reliability and information credibility separately.",
       "language": "en",
       "category": "verification",
@@ -356,13 +356,13 @@
       "sourceUrl": "https://github.com/ehurrn/newsroom-extension/blob/45ad3c145e8320697102265214ed2eba8b489c32/skills/investigative-journalist/evidence-grading.md",
       "author": "Newsroom Extension contributors (ehurrn)",
       "sourceCommit": "45ad3c145e8320697102265214ed2eba8b489c32",
-      "attribution": "Original work by Newsroom Extension contributors, maintained at github.com/ehurrn/newsroom-extension; redistributed under the Unlicense.",
-      "path": "skills/imported/newsroom-extension/evidence-grading/SKILL.md",
+      "attribution": "Original work by Newsroom Extension contributors, maintained at github.com/ehurrn/newsroom-extension; redistributed under the Unlicense. Adaptation by VCFJ.",
+      "path": "skills/adapted/en/newsroom-evidence-grading-vcfj/SKILL.md",
       "sha256": "f7f87647afbf406de3b6463d65738f9a78219ff7f5fcab565e90d0860e6b2733",
       "resources": [
         {
           "id": "schemas/master-file.schema.json",
-          "path": "skills/imported/newsroom-extension/evidence-grading/schemas/master-file.schema.json",
+          "path": "skills/adapted/en/newsroom-evidence-grading-vcfj/schemas/master-file.schema.json",
           "kind": "reference",
           "sha256": "4178f558c8fd41a64c0f0877cf4de196990c8af781c7e0ead93e5709ec8a533a",
           "size": 13099

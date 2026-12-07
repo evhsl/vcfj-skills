@@ -3,11 +3,6 @@ name: evidence-grading
 description: The single shared standard for grading evidence and deciding what is publishable. Every desk that touches sourcing — investigation, defensive audit, final editor review — uses this scale and this publication rule, so a confidence call made at one desk maps cleanly to the Master File schema and to every other desk.
 ---
 
-## VCFJ usage conditions
-
-Source grades are provisional editorial heuristics, not probabilities or publication authorization. An official record may establish that a statement was filed without establishing its truth. Evaluate the independence, scope, reliability and contradictions of evidence for each claim; preserve alternative explanations and uncertainty. The bundled schema is a reference, not a mandatory retention policy or legal standard. Keep source identities private, minimize personal data, and seek human editorial and jurisdiction-specific legal review where appropriate.
-
-
 # Evidence Grading
 
 ## Why One Scale

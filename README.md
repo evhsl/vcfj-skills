@@ -6,7 +6,9 @@ An independent, multilingual library of AI skills for journalists and investigat
 
 This repository is the source of truth for skills and their provenance. VCFJ Tools consumes a generated JSON catalog; MCP clients can retrieve reviewed skills independently.
 
-- `skills/`: original, imported and adapted workflows.
+- `skills/imported/`: unchanged upstream workflows.
+- `skills/adapted/`: separately identified VCFJ adaptations.
+- `skills/original/`: new VCFJ-authored workflows.
 - `registry/`: upstream sources and review status.
 - `scripts/`: catalog generation and validation.
 - `mcp-server/`: optional self-hosted, local stdio reference implementation.
@@ -22,3 +24,7 @@ Only reviewed, appropriately licensed material is distributed. Preserve upstream
 ## Status
 
 Early development. External sources are candidates until their licenses and individual files have been reviewed.
+
+## Version policy
+
+Originals are preserved verbatim. Optional adaptations are separate entries, not replacements. Review notes may explain limitations without modifying upstream text. An adaptation is not counted as another unique imported skill.

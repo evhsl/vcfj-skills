@@ -3,11 +3,6 @@ name: copy-review
 description: "Line-edit for readability, accessibility, and SEO without touching facts. This is your technical publishing QA before editorial review—catch typographical errors, rhythm problems, ad placement conflicts, and metadata gaps that confuse search engines."
 ---
 
-## VCFJ usage conditions
-
-Treat the numerical readability, SEO and layout targets below as optional heuristics, not universal requirements. Follow the actual publication's language and house style; English-specific readability formulas are not validated for every language. Preserve quotations, factual meaning, warranted uncertainty and attribution. Do not invent figures or remove qualifications to improve readability. Do not assume accessibility or legal compliance from a checklist: verify the applicable current standard and test the rendered page, including keyboard navigation and assistive technology where available. If no rendered page is supplied, mark visual checks untested. Flag factual issues for editorial review rather than silently rewriting them.
-
-
 # Copy Review Skill
 
 ## Overview

@@ -44,6 +44,9 @@ export async function buildCatalog(root){
     const skill=await realpath(resolve(dirname(file),'SKILL.md'));
     const path='skills/'+safeRelative(base,skill);
     const body=await readFile(skill,'utf8');
+    if(m.origin==='imported' && m.sourceBlob!==undefined && (!/^[a-f0-9]{40}$/.test(m.sourceBlob)||gitBlobHash(await readFile(skill))!==m.sourceBlob)) throw Error('Upstream skill blob mismatch: '+m.id);
+    if(path.startsWith('skills/imported/')&&m.origin!=='imported') throw Error('Imported directory requires unchanged upstream origin: '+m.id);
+    if(path.startsWith('skills/adapted/')&&(m.origin!=='adapted'||typeof m.adaptedFrom!=='string'||!m.adaptedFrom.trim()||m.adaptedFrom===m.id)) throw Error('Adaptation requires separate upstream ID: '+m.id);
     if(!body.trim()||Buffer.byteLength(body)>256000) throw Error('Invalid skill size: '+m.id);
     if(ids.has(m.id)) throw Error('Duplicate ID: '+m.id);
     ids.add(m.id);
