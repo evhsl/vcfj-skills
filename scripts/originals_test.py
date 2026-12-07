@@ -446,5 +446,38 @@ class WaybackDisponibiliteTests(unittest.TestCase):
         self.connexion.open.assert_not_called()
 
 
+class MarchesTests(unittest.TestCase):
+    def setUp(self):
+        dossier = tempfile.TemporaryDirectory()
+        self.addCleanup(dossier.cleanup)
+        self.csv = Path(dossier.name) / "lots.csv"
+        self.entete = "acheteur_siret;lot_valide;plafond_eur;titulaire_siren;attribution;source\n"
+
+    def test_concentration_repetitions_et_plafond_du_groupement(self):
+        acheteur = "12345678900001"
+        lots = [f"{acheteur};{n};100.01;{n:09};unique;avis {n}\n" for n in range(1, 7)]
+        self.csv.write_text(self.entete + "".join(lots) + lots[0].replace("avis 1", "DECP")
+                            + f"{acheteur};7;300.00;;groupement;avis 7\n")
+        resultat = executer("marches-publics", "concentration.py", self.csv)
+        self.assertEqual(resultat.returncode, 0, resultat.stderr)
+        rapport = json.loads(resultat.stdout)
+        self.assertEqual(rapport["lots_distincts"], 7)
+        self.assertEqual(rapport["repetitions"], 1)
+        self.assertEqual(rapport["plafonds_totaux_eur"], "900.06")
+        self.assertEqual(rapport["non_ventiles"]["groupement"]["plafonds_eur"], "300.00")
+        self.assertEqual(rapport["part_top5_sur_plafonds_ventiles_pct"], "83.33")
+        self.assertEqual(rapport["part_top5_sur_tous_les_plafonds_pct"], "55.56")
+        self.assertEqual(rapport["titulaires"][0]["siren"], "000000001")
+
+    def test_refuse_deux_plafonds_incompatibles_pour_un_lot(self):
+        self.csv.write_text(self.entete
+            + "12345678900001;1;100;000000001;unique;avis\n"
+            + "12345678900001;1;110;000000001;unique;DECP\n")
+        resultat = executer("marches-publics", "concentration.py", self.csv)
+        self.assertEqual(resultat.returncode, 1)
+        self.assertEqual(resultat.stdout, "")
+        self.assertIn("Versions incompatibles", resultat.stderr)
+
+
 if __name__ == "__main__":
     unittest.main()

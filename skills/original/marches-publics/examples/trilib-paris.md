@@ -33,3 +33,17 @@ curl --compressed -fsSG 'https://boamp-datadila.opendatasoft.com/api/explore/v2.
 ```
 
 Dans la réponse BOAMP, `donnees` contient le formulaire eForms sérialisé en JSON. Consulter le résultat de l’avis, les références des contrats et les organisations lauréates. Les deux exports sont vivants : conserver l’extrait daté si le rapprochement sert à une publication.
+
+## Calculer après rapprochement
+
+Depuis le dossier du skill, exécuter :
+
+```sh
+python3 scripts/concentration.py examples/trilib-plafonds.csv
+```
+
+Le [CSV réconcilié](trilib-plafonds.csv) reprend les deux lots et les SIREN des titulaires d’après l’avis d’attribution. Le rapport donne 250 M€ de plafonds sur deux lots. La part des cinq premiers atteint mécaniquement 100 % avec deux titulaires. Cet exemple vérifie le calcul sur une seule procédure.
+
+Pour une enquête plus large, fournir un CSV UTF‑8 séparé par des points-virgules, regroupant des plafonds en euros comparables dans un périmètre explicite. Remplir `acheteur_siret`, `lot_valide`, `plafond_eur` (point décimal), `attribution` et `source`. Pour une attribution `unique`, renseigner `titulaire_siren`. Pour un `groupement` ou un titulaire `inconnu`, laisser le SIREN vide. Écarter en amont les montants de nature inconnue ou ceux qui relèvent d’un plafond commun à plusieurs lots et ne peuvent pas être ventilés. Conserver ces exclusions dans le relevé d’enquête.
+
+Les répétitions concordantes sur la clé acheteur–lot comptent pour un seul lot. Les versions incompatibles interrompent le calcul pour arbitrage. Le rapport distingue le total ventilé par titulaire, le plafond non ventilé et les parts des cinq premiers sur les deux dénominateurs. Ces parts mesurent la répartition des plafonds retenus.

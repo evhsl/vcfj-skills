@@ -18,8 +18,11 @@ jobs:
       - name: Ensure FFprobe is available
         run: |
           if ! command -v ffprobe >/dev/null; then
-            sudo apt-get update
-            sudo apt-get install -y --no-install-recommends ffmpeg
+            ffprobe_dir="$RUNNER_TEMP/vcfj-ffprobe"
+            npm install --ignore-scripts --prefix "$ffprobe_dir" @ffprobe-installer/linux-x64@5.2.0
+            install -m 0755 "$ffprobe_dir/node_modules/@ffprobe-installer/linux-x64/ffprobe" "$ffprobe_dir/ffprobe"
+            export PATH="$ffprobe_dir:$PATH"
+            echo "$ffprobe_dir" >> "$GITHUB_PATH"
           fi
           ffprobe -version
       - name: Test original Python scripts offline
