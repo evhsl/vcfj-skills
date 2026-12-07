@@ -88,6 +88,35 @@ class ArchivesTests(unittest.TestCase):
         ])
         self.assertEqual(self.journal.read_bytes(), avant)
 
+    def test_copie_locale_enregistre_l_empreinte_et_clot_la_file(self):
+        url = "https://example.org/article"
+        csv_ecrire(self.entree, ("url", "autorisation"), (url, "publique-autorisee"))
+        preuve = self.journal.parent / "page.html"
+        preuve.write_bytes(b"<p>Capture de test</p>")
+        args = (self.entree, self.journal, "--copie-locale", preuve,
+                "--url", url, "--capture-utc", "2026-01-01T10:00:00+01:00")
+        resultat = executer("archivage-preuves", "file_archives.py", *args)
+        self.assertEqual(resultat.returncode, 0, resultat.stderr)
+        empreinte = hashlib.sha256(preuve.read_bytes()).hexdigest()
+        self.assertEqual(resultat.stdout.strip(), empreinte)
+        with self.journal.open(newline="") as journal:
+            ligne = next(csv.DictReader(journal))
+        self.assertEqual((ligne["etat"], ligne["prestataire"], ligne["preuve"], ligne["sha256"]),
+                         ("copie-locale", "local", "./page.html", empreinte))
+        self.assertEqual(ligne["capture_utc"], "2026-01-01T09:00:00+00:00")
+        resultat = executer("archivage-preuves", "file_archives.py", self.entree, self.journal)
+        self.assertEqual(list(csv.reader(resultat.stdout.splitlines())), [["url", "action"]])
+
+    def test_copie_locale_refuse_une_date_sans_fuseau(self):
+        url = "https://example.org/article"
+        csv_ecrire(self.entree, ("url", "autorisation"), (url, "non"))
+        preuve = self.journal.parent / "page.html"
+        preuve.write_bytes(b"capture")
+        resultat = executer("archivage-preuves", "file_archives.py", self.entree, self.journal,
+                            "--copie-locale", preuve, "--url", url, "--capture-utc", "2026-01-01T10:00:00")
+        self.assertEqual(resultat.returncode, 2)
+        self.assertFalse(self.journal.exists())
+
     def test_lot_invalide_ne_produit_pas_de_file_partielle(self):
         csv_ecrire(self.entree, ("url", "autorisation"),
                    ("https://example.org/ok", "publique-autorisee"),
