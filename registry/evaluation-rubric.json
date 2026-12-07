@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "criteria": [
+    {
+      "id": "journalistic-rigor",
+      "weight": 25
+    },
+    {
+      "id": "task-effectiveness",
+      "weight": 25
+    },
+    {
+      "id": "professional-utility",
+      "weight": 20
+    },
+    {
+      "id": "technical-reliability",
+      "weight": 15
+    },
+    {
+      "id": "instruction-clarity",
+      "weight": 10
+    },
+    {
+      "id": "token-efficiency",
+      "weight": 5
+    }
+  ],
+  "scale": {
+    "min": 0,
+    "max": 4
+  },
+  "gates": [
+    "rights-cleared",
+    "source-protection",
+    "safety"
+  ],
+  "approvalThreshold": 80,
+  "minimumCases": 3,
+  "minimumPairedGain": 5
+}
