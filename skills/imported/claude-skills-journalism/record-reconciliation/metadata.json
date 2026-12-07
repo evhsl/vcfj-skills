@@ -6,11 +6,11 @@
   "category": "editorial",
   "origin": "imported",
   "license": "MIT",
-  "reviewStatus": "pending",
+  "reviewStatus": "approved",
   "author": "Joe Amditis",
   "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/newsroom-agent-ops/skills/record-reconciliation/SKILL.md",
   "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
   "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
   "resources": [],
-  "reviewNotes": "Use only authorized stores, minimize confidential-source data and verify writes. No external actions without authorization. Functional validation pending."
+  "reviewNotes": "Use only authorized stores, minimize confidential-source data and verify writes. No external actions without authorization. Static review approved for text-only retrieval. No behavioral or external integration test performed."
 }

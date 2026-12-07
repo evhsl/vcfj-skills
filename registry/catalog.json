@@ -106,6 +106,57 @@
           "size": 8624
         }
       ]
+    },
+    {
+      "id": "amditis-fact-check-workflow",
+      "name": "Fact-check workflow",
+      "description": "Extract claims, verify primary evidence, document contradictions and corrections.",
+      "language": "en",
+      "category": "verification",
+      "origin": "imported",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/journalism-core/skills/fact-check-workflow/SKILL.md",
+      "author": "Joe Amditis",
+      "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+      "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+      "path": "skills/imported/claude-skills-journalism/fact-check-workflow/SKILL.md",
+      "sha256": "c52e9a6a157f0e4264f1cf0eba9df3b93158e5ae0c9e3b4f6dabff863138e068",
+      "resources": []
+    },
+    {
+      "id": "amditis-record-reconciliation",
+      "name": "Record reconciliation",
+      "description": "Resolve duplicate or conflicting newsroom records using stable IDs and verified evidence.",
+      "language": "en",
+      "category": "editorial",
+      "origin": "imported",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/newsroom-agent-ops/skills/record-reconciliation/SKILL.md",
+      "author": "Joe Amditis",
+      "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+      "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+      "path": "skills/imported/claude-skills-journalism/record-reconciliation/SKILL.md",
+      "sha256": "6cd59be566637f03ac0e32dd5d724d78111a0a8d5220aba78929c1b7e6cb596e",
+      "resources": []
+    },
+    {
+      "id": "amditis-story-pitch",
+      "name": "Story pitch",
+      "description": "Develop evidence-based story proposals and freelance pitches.",
+      "language": "en",
+      "category": "editorial",
+      "origin": "imported",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/journalism-core/skills/story-pitch/SKILL.md",
+      "author": "Joe Amditis",
+      "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+      "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+      "path": "skills/imported/claude-skills-journalism/story-pitch/SKILL.md",
+      "sha256": "4caeaf7642b1f79202481fd637e1ada4119f16dcaed4bac9da1b376da44f86b6",
+      "resources": []
     }
   ]
 }
