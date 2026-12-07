@@ -1,0 +1,16 @@
+{
+  "id": "newsroom-zero-error-defensive-audit",
+  "name": "Defensive factual audit",
+  "description": "Audit draft claims against primary sources and flag unsupported inferences.",
+  "language": "en",
+  "category": "verification",
+  "origin": "imported",
+  "license": "Unlicense",
+  "reviewStatus": "pending",
+  "author": "Newsroom Extension contributors (ehurrn)",
+  "sourceUrl": "https://github.com/ehurrn/newsroom-extension/blob/45ad3c145e8320697102265214ed2eba8b489c32/skills/investigative-journalist/zero-error-defensive-audit.md",
+  "sourceCommit": "45ad3c145e8320697102265214ed2eba8b489c32",
+  "attribution": "Original work by Newsroom Extension contributors, maintained at github.com/ehurrn/newsroom-extension; redistributed under the Unlicense.",
+  "resources": [],
+  "reviewNotes": "Original reference repackaged as SKILL.md, text unchanged. Do not remove warranted uncertainty or assume documentary claims are true. Legal and editorial review remain necessary. Depends on evidence grading and master-file/dependency workflows. Functional review pending."
+}
