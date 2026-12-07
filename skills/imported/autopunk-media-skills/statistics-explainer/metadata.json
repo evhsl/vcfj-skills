@@ -1,0 +1,16 @@
+{
+  "id": "autopunk-statistics-explainer",
+  "name": "Statistics explainer",
+  "description": "Explain statistical findings in accessible language without losing meaning.",
+  "language": "en",
+  "category": "datajournalism",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "ur-grue (Autopunk Media Skills)",
+  "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/data-journalism/analysis/statistics-explainer/SKILL.md",
+  "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Independently verify calculations, units, confidence intervals and causal claims; preserve uncertainty and do not invent comparisons. Root MIT license checked; nested notices, full content and functional validation pending."
+}

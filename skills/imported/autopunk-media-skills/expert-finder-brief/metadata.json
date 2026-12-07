@@ -1,0 +1,16 @@
+{
+  "id": "autopunk-expert-finder-brief",
+  "name": "Expert finder",
+  "description": "Map expertise needed for a story and identify professional research routes.",
+  "language": "en",
+  "category": "research",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "ur-grue (Autopunk Media Skills)",
+  "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/magazine-journalism/investigation/expert-finder-brief/SKILL.md",
+  "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Verify credentials, relevant publications and conflicts individually. Do not infer neutrality from affiliation or collect unrelated personal information; no automatic contact. Root MIT license checked; nested notices, full content and functional validation pending."
+}

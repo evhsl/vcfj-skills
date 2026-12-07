@@ -1,0 +1,16 @@
+{
+  "id": "autopunk-chart-description-writer",
+  "name": "Chart description writer",
+  "description": "Draft chart captions and accessible descriptions grounded in the underlying data.",
+  "language": "en",
+  "category": "datajournalism",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "ur-grue (Autopunk Media Skills)",
+  "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/data-journalism/visualization/chart-description-writer/SKILL.md",
+  "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Verify chart and figures, distinguish alt text from extended descriptions, and avoid unsupported trends or accessibility compliance guarantees. Root MIT license checked; nested notices, full content and functional validation pending."
+}
