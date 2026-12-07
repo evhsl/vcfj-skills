@@ -1,0 +1,44 @@
+[
+  {
+    "repository": "jamditis/claude-skills-journalism",
+    "url": "https://github.com/jamditis/claude-skills-journalism",
+    "status": "candidate",
+    "license": null,
+    "commit": null
+  },
+  {
+    "repository": "ehurrn/newsroom-extension",
+    "url": "https://github.com/ehurrn/newsroom-extension",
+    "status": "candidate",
+    "license": null,
+    "commit": null
+  },
+  {
+    "repository": "emmapbingham/agentic-newsroom",
+    "url": "https://github.com/emmapbingham/agentic-newsroom",
+    "status": "candidate",
+    "license": null,
+    "commit": null
+  },
+  {
+    "repository": "ur-grue/autopunk-media-skills",
+    "url": "https://github.com/ur-grue/autopunk-media-skills",
+    "status": "candidate",
+    "license": null,
+    "commit": null
+  },
+  {
+    "repository": "buriedsignals/mycroft",
+    "url": "https://github.com/buriedsignals/mycroft",
+    "status": "candidate",
+    "license": null,
+    "commit": null
+  },
+  {
+    "repository": "reichaves/osint-investigation",
+    "url": "https://github.com/reichaves/osint-investigation",
+    "status": "candidate",
+    "license": null,
+    "commit": null
+  }
+]
