@@ -1,0 +1,16 @@
+{
+  "id": "autopunk-clip-selection-brief",
+  "name": "Audio clip selection",
+  "description": "Select relevant clips from interview material for a news package.",
+  "language": "en",
+  "category": "multimedia",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "ur-grue (Autopunk Media Skills)",
+  "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/radio-audio/news-packages/clip-selection-brief/SKILL.md",
+  "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Verify clips against audio, preserve context and attribution, respect recording terms. Root MIT license checked; nested notices, full content and functional validation pending."
+}

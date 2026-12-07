@@ -1,0 +1,16 @@
+{
+  "id": "autopunk-two-way-brief-writer",
+  "name": "Radio two-way brief",
+  "description": "Prepare a factual presenter-reporter exchange.",
+  "language": "en",
+  "category": "multimedia",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "ur-grue (Autopunk Media Skills)",
+  "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/radio-audio/news-packages/two-way-brief-writer/SKILL.md",
+  "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Do not invent correspondent observations or imply a live report that is not live. Root MIT license checked; nested notices, full content and functional validation pending."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "autopunk-running-order-builder",
+  "name": "Radio running order",
+  "description": "Organize radio programme segments and timings.",
+  "language": "en",
+  "category": "multimedia",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "ur-grue (Autopunk Media Skills)",
+  "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/radio-audio/production/running-order-builder/SKILL.md",
+  "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Check actual durations and distinguish provisional and confirmed segments. Root MIT license checked; nested notices, full content and functional validation pending."
+}
