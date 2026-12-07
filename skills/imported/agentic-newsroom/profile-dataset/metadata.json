@@ -1,0 +1,23 @@
+{
+  "id": "agentic-profile-dataset",
+  "name": "Profile a dataset",
+  "description": "Inspect structured files, candidate keys and entity resolution needs.",
+  "language": "en",
+  "category": "datajournalism",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "approved",
+  "author": "Emma Bingham and Ian Clester",
+  "sourceUrl": "https://github.com/emmapbingham/agentic-newsroom/blob/3c044439f5c53edd90a5cb903edcd94d2a9177dc/.claude/skills/profile-dataset/SKILL.md",
+  "sourceCommit": "3c044439f5c53edd90a5cb903edcd94d2a9177dc",
+  "attribution": "Copyright (c) 2026 Emma Bingham and Ian Clester. Original skill, redistributed under MIT.",
+  "resources": [
+    {
+      "path": "scripts/profile.py",
+      "blob": "2602ae4d7181199cddd4d741a2c9d90f5dfa5d3e",
+      "kind": "code",
+      "reviewed": true
+    }
+  ],
+  "reviewNotes": "Profiler prints sample values; run locally on authorized files, avoid sharing sensitive output. Null rates exclude absent paths; candidate keys require independent validation. Static review only; functional testing pending."
+}
