@@ -1,0 +1,16 @@
+{
+  "id": "autopunk-claim-verification-checklist",
+  "name": "Claim verification checklist",
+  "description": "Build a claim-by-claim verification worksheet for an article.",
+  "language": "en",
+  "category": "verification",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "ur-grue (Autopunk Media Skills)",
+  "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/magazine-journalism/fact-checking/claim-verification-checklist/SKILL.md",
+  "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Do not invent supporting evidence; preserve uncertainty and distinguish independent corroboration from repeated reporting. Root MIT license checked; nested notices, full content and functional validation pending."
+}

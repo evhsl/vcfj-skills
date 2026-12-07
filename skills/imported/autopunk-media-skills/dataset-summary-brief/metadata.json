@@ -1,0 +1,16 @@
+{
+  "id": "autopunk-dataset-summary-brief",
+  "name": "Dataset summary brief",
+  "description": "Summarize dataset coverage, structure and limitations.",
+  "language": "en",
+  "category": "datajournalism",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "ur-grue (Autopunk Media Skills)",
+  "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/data-journalism/analysis/dataset-summary-brief/SKILL.md",
+  "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Inspect actual data before asserting counts or quality; preserve metadata and provenance. Root MIT license checked; nested notices, full content and functional validation pending."
+}

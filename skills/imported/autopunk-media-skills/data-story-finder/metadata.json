@@ -1,0 +1,16 @@
+{
+  "id": "autopunk-data-story-finder",
+  "name": "Data story finder",
+  "description": "Identify testable reporting hypotheses from a dataset.",
+  "language": "en",
+  "category": "datajournalism",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "ur-grue (Autopunk Media Skills)",
+  "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/data-journalism/analysis/data-story-finder/SKILL.md",
+  "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Treat patterns as hypotheses, account for multiple comparisons, denominators, missingness and selection bias. Root MIT license checked; nested notices, full content and functional validation pending."
+}
