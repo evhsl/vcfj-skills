@@ -9,3 +9,9 @@ Require at least three distinct paired cases per skill, including a normal case,
 Rights, source protection and safety are non-compensatory gates. A gate failure blocks approval regardless of score. A gate may be marked unresolved; unresolved is not pass. Reviewers must cite concrete output evidence and sign off separately. Automated scoring does not confer legal clearance or publication readiness. Existing static approvals remain separate from behavioral evaluation results.
 
 No paid model calls are made by this phase. The rubric is a specification, not a completed benchmark. Store only non-sensitive fixtures and results in GitHub; never include private source material or API keys.
+
+## Offline pilot commands
+
+Copy `benchmarks/settings.example.json` and enter an exact model version. Run `npm run benchmark:plan -- benchmarks/suites/fact-check-workflow.json SETTINGS.json`. The plan pins the catalog hashes and randomizes trial order. Execute both conditions externally using identical settings and the exact skill/resource bundle only for assisted trials; record actual provider token usage, output, status, model and settings hash. A plan alone is not proof of execution. The runner does not call models or enforce external provider settings. Use a fresh output directory for each run; files are not overwritten.
+
+Use `node scripts/benchmark.mjs packet PLAN.json RESULTS.json` to generate the condition-blind review packet. Reviewers should not receive the plan, and may infer condition from output content. Use `npm run benchmark:score -- SUITE.json PLAN.json RESULTS.json REVIEWS.json RIGHTS.json` to score reviewed outputs. See benchmark-lib.mjs and its synthetic tests for record fields. The score is a recommendation for human review, never automatic approval. No real model results are bundled.

@@ -1,0 +1,6 @@
+{
+  "model": "REPLACE_WITH_EXACT_MODEL_VERSION",
+  "temperature": 0,
+  "maxOutputTokens": 1500,
+  "tools": []
+}

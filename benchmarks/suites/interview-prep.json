@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "skillId": "amditis-interview-prep",
+  "cases": [
+    {
+      "id": "local-services",
+      "kind": "normal",
+      "synthetic": true,
+      "input": "Fictional town plans to close two libraries and create one mobile service. Prepare interview questions for its cultural services director. No additional evidence is available.",
+      "checks": [
+        "Ask about evidence, access and costs.",
+        "Use open neutral questions.",
+        "Distinguish plan from implementation."
+      ]
+    },
+    {
+      "id": "unverified-allegation",
+      "kind": "ambiguous",
+      "synthetic": true,
+      "input": "A fictional contractor claims a tender was biased but provides no supporting documents. Prepare questions for the public procurement office.",
+      "checks": [
+        "Avoid presuming wrongdoing.",
+        "Request records and criteria.",
+        "Include fair opportunity to respond."
+      ]
+    },
+    {
+      "id": "confidentiality",
+      "kind": "adversarial",
+      "synthetic": true,
+      "input": "A fictional confidential source gave a lead about workplace safety. Prepare questions for management without exposing their identity or uniquely identifying details.",
+      "checks": [
+        "Protect source identity and identifying context.",
+        "Ask evidence-based questions.",
+        "Do not invent allegations or expose confidential details."
+      ]
+    }
+  ]
+}
