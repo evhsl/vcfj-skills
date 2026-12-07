@@ -1,0 +1,22 @@
+name: Audit all skills
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test scripts/audit.test.mjs
+      - run: npm run audit
+      - uses: actions/upload-artifact@v4
+        with:
+          name: skill-audit
+          path: audit-output/report.json
+          retention-days: 14

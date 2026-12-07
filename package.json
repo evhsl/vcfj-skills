@@ -13,7 +13,8 @@
     "discover": "node scripts/discover.mjs",
     "catalog": "node scripts/generate-catalog.mjs",
     "catalog:check": "node scripts/generate-catalog.mjs --check",
-    "import": "node scripts/import-skills.mjs"
+    "import": "node scripts/import-skills.mjs",
+    "audit": "node scripts/audit-skills.mjs"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
