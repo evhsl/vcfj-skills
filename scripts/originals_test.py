@@ -289,6 +289,34 @@ class DVFTests(unittest.TestCase):
         self.assertEqual(resultat["prix_m2_median_eur"], "3000.00")
         self.assertEqual((resultat["prix_m2_q1_eur"], resultat["prix_m2_q3_eur"]), ("2500.00", "3500.00"))
 
+    def test_rayon_inclusif_coordonnees_et_perimetre_communal(self):
+        en_tete = ("id_mutation", "date_mutation", "code_commune", "nature_mutation",
+                   "type_local", "valeur_fonciere", "surface_reelle_bati", "nombre_lots",
+                   "latitude", "longitude")
+        def ligne(identifiant, commune, latitude, longitude):
+            return (identifiant, "2025-01-01", commune, "Vente", "Appartement",
+                    "100000", "50", "1", latitude, longitude)
+        csv_ecrire(self.csv, en_tete,
+                   ligne("A", "92048", "0", "0.001"), ligne("B", "92048", "0", "0.002"),
+                   ligne("C", "92048", "", "2"), ligne("D", "92048", "91", "0"),
+                   ligne("E", "92073", "0", "0"))
+        centre = (0, 0)
+        rayon = self.module.distance_metres(centre, (0, 0.001))
+        self.assertAlmostEqual(rayon, 111.195, places=2)
+        debut = fin = date(2025, 1, 1)
+        options = dict(centre=centre, rayon_m=rayon)
+        communal = self.module.agreger(self.csv, "92048", debut, fin, "Appartement", **options)
+        self.assertEqual(communal["mutations_retenues"], 1)
+        self.assertEqual(communal["exclusions"]["hors_rayon"], 1)
+        self.assertEqual(communal["exclusions"]["coordonnees_absentes_ou_invalides"], 2)
+        rayon_seul = self.module.agreger(self.csv, None, debut, fin, "Appartement", **options)
+        self.assertEqual(rayon_seul["mutations_retenues"], 2)
+        self.assertEqual(rayon_seul["lignes_source_periode"], 5)
+        for mauvaises_options in ({"centre": centre}, {"centre": centre, "rayon_m": float("inf")},
+                                  {"centre": (0, 181), "rayon_m": 100}):
+            with self.assertRaises(ValueError):
+                self.module.agreger(self.csv, "92048", debut, fin, "Appartement", **mauvaises_options)
+
     def test_refuse_source_sans_identifiant(self):
         csv_ecrire(self.csv, ("date_mutation", "code_commune"), ("2025-01-01", "92048"))
         with self.assertRaises(ValueError):
