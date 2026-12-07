@@ -1,0 +1,29 @@
+{
+  "id": "suivi-cada",
+  "name": "Suivre une demande et préparer un recours",
+  "description": "Établir la chronologie d'un refus de communication en France et préparer la saisine de la CADA et le recours administratif.",
+  "category": "legal",
+  "language": "fr",
+  "license": "MIT",
+  "origin": "original",
+  "reviewStatus": "pending",
+  "author": "Evann Hislers / VCFJ Skills",
+  "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
+  "resources": [
+    {
+      "path": "references/sources.md",
+      "kind": "reference",
+      "reviewed": false
+    },
+    {
+      "path": "templates/dossier.md",
+      "kind": "reference",
+      "reviewed": false
+    },
+    {
+      "path": "scripts/echeance.py",
+      "kind": "code",
+      "reviewed": false
+    }
+  ]
+}

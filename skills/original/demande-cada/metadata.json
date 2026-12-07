@@ -1,0 +1,24 @@
+{
+  "id": "demande-cada",
+  "name": "Demander un document administratif",
+  "description": "Préparer une demande de communication à une administration française et un courrier de relance.",
+  "category": "legal",
+  "language": "fr",
+  "license": "MIT",
+  "origin": "original",
+  "reviewStatus": "pending",
+  "author": "Evann Hislers / VCFJ Skills",
+  "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
+  "resources": [
+    {
+      "path": "references/sources.md",
+      "kind": "reference",
+      "reviewed": false
+    },
+    {
+      "path": "templates/dossier.md",
+      "kind": "reference",
+      "reviewed": false
+    }
+  ]
+}
