@@ -1,0 +1,16 @@
+{
+  "id": "autopunk-foi-data-request",
+  "name": "FOI data request",
+  "description": "Draft narrowly scoped requests for machine-readable public data and documentation.",
+  "language": "en",
+  "category": "public-records",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "ur-grue (Autopunk Media Skills)",
+  "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/data-journalism/investigation/foi-data-request/SKILL.md",
+  "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Check current local legal requirements and deadlines; no automatic filing or guarantee of disclosure. Root MIT license checked; nested notices, full content and functional validation pending."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "autopunk-scraper-brief",
+  "name": "Scraper brief",
+  "description": "Specify collection scope, output schema, validation and maintenance requirements.",
+  "language": "en",
+  "category": "collection",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "ur-grue (Autopunk Media Skills)",
+  "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/data-journalism/investigation/scraper-brief/SKILL.md",
+  "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Use authorized public sources only; respect access controls, privacy, rate limits and data minimization. Verify actual site before implementation. Root MIT license checked; nested notices, full content and functional validation pending."
+}
