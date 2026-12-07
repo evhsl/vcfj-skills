@@ -1,13 +1,17 @@
 ---
 name: polling-analysis-writer
 description: "Analyses poll or survey results and writes a clear, accurate, publication-ready explanation for a general audience — covering the headline finding, key subgroup breakdowns, methodology caveats, and what the numbers do and do not mean."
-status: stable
+status: pending-review
 category: data-journalism
 subcategory: analysis
 version: 1.0
-eval_score: 4.4
 tags: [polling, surveys, public opinion, statistics, analysis]
 ---
+
+## VCFJ editorial safeguards (adaptation)
+
+Use the original questionnaire, sampling design, weighting, fieldwork dates, denominator, sponsor and comparable waves. Never invent polling history or methodology. A margin of error for a single proportion is not a significance test for differences or changes; account for covariance, weighting and design effects. Do not assign probability-sampling margins to opt-in samples without a defensible model. Small subgroups require effective sample size and uncertainty assessment, not an arbitrary universal cutoff. Polls describe responses at fieldwork, not election predictions. For election reporting verify jurisdiction-specific publication requirements before use.
+
 # Polling Analysis Writer
 
 ## What This Skill Does
@@ -33,33 +37,19 @@ A structured analysis document in three parts: (1) Headline summary — two to f
 
 ## Quality Criteria
 - [ ] Headline summary leads with the most newsworthy finding, not the most flattering one for any party
-- [ ] Margin of error is stated and applied correctly to at least the headline figure
-- [ ] Any subgroup figure below n=100 is flagged as unreliable
+- [ ] Uncertainty is stated only when supported by the sampling design and documented methodology
+- [ ] Subgroup uncertainty, effective sample size and design are assessed; no universal cutoff
 - [ ] Question wording is reproduced or summarised accurately
 - [ ] Commissioning source is disclosed if known
-- [ ] No difference between two figures is described as meaningful unless it exceeds the margin of error
+- [ ] No difference is described as statistically established without an appropriate comparison and uncertainty analysis
 
 ## Example
 
-### Input
-Poll results: A survey of 1,847 registered voters conducted online over three days (12–14 March 2026) by Meridian Research on behalf of a national newspaper. Question asked: "If a general election were held tomorrow, which party would you vote for?" Results: Party A 38%, Party B 31%, Party C 18%, Other/Don't know/Wouldn't vote 13%. Subgroup: Among 18–24 year olds (n=203): Party A 29%, Party B 24%, Party C 34%. Previous poll (same pollster, January 2026): Party A 36%, Party B 33%, Party C 17%.
+### Synthetic example
 
-### Output
-**Headline Summary**
+Input: Online survey of 1,847 registered voters, 12–14 March 2026, fictional polling organization. A 38%, B 31%, C 18%, combined other/undecided/nonvoting 13%. Previous wave: A 36%, B 33%, C 17%. Subgroup aged 18–24 (203 respondents): A 29%, B 24%, C 34%. Sampling and weighting details are unavailable.
 
-A new poll puts Party A on 38% of the vote, its highest recorded figure with this pollster, with Party B at 31% and Party C at 18%. The seven-point lead for Party A over Party B has widened slightly since January, when the gap was three points — though both changes are within the poll's margin of error of approximately two to three percentage points.
-
-**Key Findings**
-
-- **Party A: 38%** — Up two points since January. Lead over Party B has grown, but the shift is at the margin-of-error boundary and should not be treated as definitive movement.
-- **Party B: 31%** — Down two points since January. Back to levels last seen in late 2025.
-- **Party C: 18%** — Up one point. Consistent with its recent polling range of 16–19%.
-- **Young voters (18–24): Party C leads at 34%** — The most notable subgroup finding. Party C outpolls both major parties among this age group. Treat with some caution: subsample of 203 respondents carries a higher margin of error of around ±7 points.
-- **13% undecided or would not vote** — A substantial pool. Movement in this group could shift headline figures significantly at an election.
-
-**Methodology and Caveats**
-
-The poll was conducted online with 1,847 registered voters between 12–14 March 2026 by Meridian Research, commissioned by the newspaper. Online panels tend to over-represent more politically engaged voters; results are weighted by age, gender, and region but not by past vote. The question asked about a "general election held tomorrow" — a hypothetical scenario that may not reflect actual turnout behaviour. The poll was commissioned by a publication with a declared editorial position; readers should bear this in mind when assessing news coverage of the results.
+Output: In the latest survey A is at 38%, seven percentage points above B. In the previous wave the reported gap was three points. A rose two points and B fell two points. Whether the differences reflect actual changes in opinion cannot be assessed without comparable methodology and uncertainty estimates. Among the 203 younger respondents C has the largest reported share; avoid declaring a reliable lead without design-specific uncertainty. The combined 13% category cannot be described as undecided alone. Obtain full methodology and questionnaire before publication; do not invent sponsor or weighting details.
 
 ## Known Limitations
 - This skill cannot assess whether the polling firm's weighting methodology is sound — that requires access to full methodology tables, which are often published separately. Always check the tables before writing up subgroup findings.

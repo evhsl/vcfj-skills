@@ -1,13 +1,17 @@
 ---
 name: methodology-explainer
 description: "Writes a plain-language explanation of a data journalism methodology — what data was used, where it came from, how it was processed, and what the analysis found — suitable for publication alongside a data story."
-status: stable
+status: pending-review
 category: data-journalism
 subcategory: publishing
 version: 1.0
-eval_score: 4.5
 tags: [methodology, transparency, data journalism, publication, editorial]
 ---
+
+## VCFJ editorial safeguards (adaptation)
+
+Describe only procedures actually carried out and documented. Never invent acquisition dates, row counts, exclusions, verification, software, definitions or availability of data/code. Explicitly flag contradictory inputs and unresolved methods. Distinguish completed waits from current waiting lists only if documentation supports that distinction. Explain calculation units, denominators, joins, exclusions and uncertainty. Preserve confidentiality and disclose sharing restrictions.
+
 # Methodology Explainer
 
 ## What This Skill Does
@@ -40,35 +44,11 @@ A methodology statement of 300–500 words structured under four headings: Data 
 
 ## Example
 
-### Input
-Data used: National hospital waiting time records obtained via Freedom of Information request to the National Health Statistics Agency. Dataset covered Q1 2019 to Q3 2024, all 47 regional health authorities, all medical specialties.
-Analysis: Calculated median and 90th-percentile wait times per authority per quarter. Compared 2019 Q3 (pre-pandemic baseline) to 2024 Q3 to measure change. Ranked authorities by median wait time in 2024 Q3. Calculated the gap between highest and lowest authority as a ratio.
-Key finding: The highest-waiting authority (North Coastal) now has a median wait 2.2 times longer than the lowest-waiting authority (Central Metro). In 2019, that ratio was 1.4.
-Limitations: Data does not capture outcomes — we cannot say whether patients deteriorated while waiting. Duration_on_market field was 40% incomplete and was excluded from analysis.
-Tools: Python (pandas), verified in Excel.
+### Synthetic example
 
-### Output
-**Data Sources**
+Input: Fictional hospital waiting records obtained via an information request, Q1 2019–Q3 2024. The journalist compared reported authority-level medians in Q3 2019 and Q3 2024 and divided the largest median by the smallest. Reported ratios: 1.4 and 2.2. Python used; no other verification documented.
 
-The analysis is based on hospital waiting time records obtained via a Freedom of Information request to the National Health Statistics Agency. The dataset covers 22 consecutive quarters from January 2019 to September 2024 and includes records for all 47 regional health authorities across all medical specialties. The records were received in February 2026.
-
-**How We Analysed It**
-
-For each health authority, we calculated median waiting times and 90th-percentile waiting times — the point below which 90% of patients are seen. We used the 90th-percentile figure alongside the median because it captures the experience of the longest-waiting patients, which median figures alone can obscure.
-
-We compared each authority's figures for Q3 2024 against Q3 2019, which we used as the pre-pandemic baseline. To measure inequality between authorities, we calculated the ratio of the highest-waiting authority's median to the lowest-waiting authority's median. Analysis was conducted in Python and independently verified in Excel.
-
-**What We Found**
-
-The gap between the longest and shortest-waiting authorities has grown substantially since 2019. In Q3 2024, the highest-waiting health authority has a median wait 2.2 times longer than the lowest — compared to a ratio of 1.4 in 2019. North Coastal Authority recorded the longest median wait at 68 days; Central Metro recorded the shortest at 31 days.
-
-**Caveats and Limitations**
-
-The data records how long patients wait, not what happens to them while they wait. We cannot conclude from this data alone that longer waits caused patient harm — that would require outcome data, which was not available. One field in the dataset (days listed on market) was approximately 40% incomplete; this field was excluded from all analysis.
-
-Waiting time data reflects completed waits — patients still waiting at the time of the data extract are not included, which means current wait times may be underrepresented, particularly for longer waiters.
-
-*The full dataset and analysis code are available on request.*
+Output: We compared authority-level median waiting times for the third quarters of 2019 and 2024 using records obtained through an information request. We divided the largest reported authority-level median by the smallest in each quarter. The supplied analysis reports a ratio of 1.4 in 2019 and 2.2 in 2024. The calculation was conducted in Python. Before publication, confirm coverage, the definition of waiting time, comparability of specialties, and the original values and code used for both ratios. The data provided do not establish effects on patient health. The acquisition date and data/code availability have not been supplied.
 
 ## Known Limitations
 - This skill writes the methodology from the analysis description provided. If the analysis contained errors that are not disclosed in the input, the methodology statement will not flag them. The journalist is responsible for the accuracy of the underlying analysis.
@@ -76,6 +56,6 @@ Waiting time data reflects completed waits — patients still waiting at the tim
 - First-person and passive-voice conventions differ by publication. The skill defaults to first-person plural ("we analysed") — adjust to match house style.
 
 ## Related Skills
-- [statistics-explainer](../../analysis/statistics-explainer/SKILL.md)
+- [statistics-explainer](../statistics-explainer/SKILL.md)
 - [data-corrections-writer](../data-corrections-writer/SKILL.md)
 - [data-footnote-writer](../data-footnote-writer/SKILL.md)
