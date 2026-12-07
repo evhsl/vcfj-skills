@@ -14,6 +14,16 @@
       "path": "references/sources.md",
       "kind": "reference",
       "reviewed": true
+    },
+    {
+      "path": "scripts/agreger_dvf.py",
+      "kind": "code",
+      "reviewed": true
+    },
+    {
+      "path": "examples/meudon-2025.md",
+      "kind": "reference",
+      "reviewed": true
     }
   ]
 }

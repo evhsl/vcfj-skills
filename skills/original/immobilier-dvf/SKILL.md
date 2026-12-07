@@ -12,7 +12,7 @@ license: MIT
 4. Pour le rayon, mesure avec une distance géodésique ou une projection locale adaptée. Contrôle les données non géocodées et inspecte une carte d'échantillon. Définis si les transactions touchant plusieurs parcelles sont retenues par intersection ou par point représentatif.
 5. Livre effectifs avant et après filtrage, médiane, dispersion et quelques vérifications par mutation. Les périodes peu couvertes ou faibles effectifs sont signalés ; aucune information nominative recherchée ou publiée.
 
-Consulte [les sources et modalités](references/sources.md) au moment d'utiliser la méthode.
+Consulte [les sources et modalités](references/sources.md) au moment d'utiliser la méthode. Le [script communal](scripts/agreger_dvf.py) et le [cas de Meudon](examples/meudon-2025.md) illustrent un filtre strict et les effectifs exclus.
 
 ## Provenance et restitution
 
