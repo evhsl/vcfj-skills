@@ -1,0 +1,45 @@
+{
+  "id": "agentic-sweep-for-screens",
+  "name": "Sweep for screens",
+  "description": "Design reproducible SQL screens for investigative hypotheses and propose derived tables.",
+  "language": "en",
+  "category": "investigation",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Emma Bingham and Ian Clester",
+  "sourceUrl": "https://github.com/emmapbingham/agentic-newsroom/blob/3c044439f5c53edd90a5cb903edcd94d2a9177dc/.claude/skills/sweep-for-screens/SKILL.md",
+  "sourceCommit": "3c044439f5c53edd90a5cb903edcd94d2a9177dc",
+  "attribution": "Copyright (c) 2026 Emma Bingham and Ian Clester. Original skill, redistributed under MIT.",
+  "resources": [
+    {
+      "path": "reference/workflow-patterns.md",
+      "blob": "101135e2bf481d95211821d805e7cfa6a552463c",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "reference/taxonomy.md",
+      "blob": "fccce20a3b316e48995cd029e9dabc055c9953ac",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "reference/beat-nomination.md",
+      "blob": "4b3008f10cbc26b83fea278177cfddfa908c2a84",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "reference/run-economics.md",
+      "blob": "5e9d6628b513880162af7d8fd923f704615eb5b0",
+      "kind": "reference",
+      "reviewed": true
+    }
+  ],
+  "dependencies": [
+    "agentic-fish-for-leads",
+    "agentic-track-investigation"
+  ],
+  "reviewNotes": "Redistribution reviewed; pending functional integration with sibling skills. Treat contradictions as leads, not verified claims; authorize all paid agent fan-out explicitly."
+}
