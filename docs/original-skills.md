@@ -10,7 +10,7 @@ Les 13 méthodes sont dans `skills/original/`, sous licence MIT (Evann Hislers /
 
 ## Validation du 7 décembre 2026
 
-Les références institutionnelles ont servi à revoir la méthode et les conditions d'accès documentées. Les contrôles ci-dessous utilisent des pièces fictives, sauf la consultation des documentations. Ils ne mesurent pas la couverture des jeux de données ni la disponibilité des services.
+Les références institutionnelles ont servi à revoir la méthode et les conditions d'accès documentées. Les contrôles ci-dessous utilisent des pièces fictives, sauf les consultations documentaires et la collectes publiques signalées. Ils ne mesurent pas la couverture des jeux de données ni la disponibilité des services.
 
 | Skill | Cas de vérification |
 | --- | --- |
@@ -23,7 +23,7 @@ Les références institutionnelles ont servi à revoir la méthode et les condit
 | marches-publics | Attribution de 100 répétée et groupement de 300. Total distinct de 400, dont 100 attribuable individuellement. |
 | budget-collectivite | Dépenses de 100 puis 150, dont 30 correspondant à un transfert de périmètre. Variation comparable de 20 %. |
 | immobilier-dvf | Trois lignes pour deux mutations, 120 000 et 180 000 pour 60 m² chacune. Médiane de 2 500 par m². |
-| telechargement-media | WAV généré localement, téléchargement HTTP sur boucle locale, lecture FFprobe et empreinte SHA-256 identique. |
+| telechargement-media | WAV généré localement et collecte HTTPS publique de deux fichiers Wikimedia Commons, un audio Ogg Vorbis de 9 036 octets et une vidéo WebM VP9/Opus de 1 033 907 octets. Le collecteur conserve l’original, l’autorisation, les métadonnées FFprobe et le SHA-256. |
 | archivage-preuves | Déduplication et reprises testées hors ligne. Le mode Wayback SPN2 traite un lot avec journal persistant, limite de débit et suspension sur réponse ambiguë. La soumission authentifiée réelle reste à vérifier. Archive.today se traite manuellement lorsque ses modalités le permettent. |
 | charte-maison | Deux règles incompatibles sur l'écriture des nombres. Sélection de la règle de la rubrique. |
 | detox-style-ia | Suppression d'une amorce creuse dans une phrase fictive avec conservation de l'attribution et du nombre. |

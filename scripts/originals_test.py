@@ -1,5 +1,8 @@
 """Tests hors ligne des scripts originaux VCFJ."""
+from argparse import ArgumentTypeError
 import csv
+from email.message import Message
+import hashlib
 from datetime import date, datetime, timedelta, timezone
 from importlib.util import module_from_spec, spec_from_file_location
 import io
@@ -7,10 +10,12 @@ import json
 from unittest.mock import Mock
 from urllib.error import HTTPError, URLError
 from pathlib import Path
+import shutil
 import subprocess
 import sys
 import tempfile
 import unittest
+import wave
 
 ORIGINAUX = Path(__file__).resolve().parents[1] / "skills" / "original"
 
@@ -161,6 +166,63 @@ class WaybackTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.avancer()
         self.opener.open.assert_not_called()
+
+
+class MediaTests(unittest.TestCase):
+    def setUp(self):
+        dossier = tempfile.TemporaryDirectory()
+        self.addCleanup(dossier.cleanup)
+        self.destination = Path(dossier.name) / "collecte"
+        script = ORIGINAUX / "telechargement-media/scripts/collecter_media.py"
+        spec = spec_from_file_location("collecter_media", script)
+        self.module = module_from_spec(spec)
+        spec.loader.exec_module(self.module)
+        self.connexion = Mock()
+
+    def collecter(self, contenu, mime="audio/wav", longueur=None, limite=4096):
+        reponse = io.BytesIO(contenu)
+        reponse.status = 200
+        reponse.headers = Message()
+        reponse.headers["Content-Type"] = mime
+        if longueur is not None:
+            reponse.headers["Content-Length"] = str(longueur)
+        self.connexion.open.return_value = reponse
+        return self.module.collecter("https://example.org/son.wav", "https://example.org/fiche",
+                                     "Exemple autorisé", self.destination, limite, self.connexion)
+
+    @unittest.skipUnless(shutil.which("ffprobe"), "FFprobe nécessaire")
+    def test_collecte_conserve_les_octets_et_le_manifeste(self):
+        source = io.BytesIO()
+        with wave.open(source, "wb") as audio:
+            audio.setparams((1, 2, 8000, 0, "NONE", "not compressed"))
+            audio.writeframes(b"\x00" * 160)
+        contenu = source.getvalue()
+        resultat = self.collecter(contenu, longueur=len(contenu))
+        self.assertEqual((self.destination / "original.wav").read_bytes(), contenu)
+        self.assertEqual(resultat["sha256"], hashlib.sha256(contenu).hexdigest())
+        self.assertEqual(resultat["metadonnees"]["streams"][0]["codec_type"], "audio")
+        self.assertEqual(json.loads((self.destination / "manifeste.json").read_text()), resultat)
+        with self.assertRaises(FileExistsError):
+            self.collecter(contenu)
+        self.assertEqual(self.connexion.open.call_count, 1)
+
+    def test_rejette_html_troncature_et_depassement(self):
+        for contenu, options in [
+            (b"<html>", {"mime":"text/html"}),
+            (b"audio", {"longueur":8}),
+            (b"audio", {"limite":4}),
+        ]:
+            with self.subTest(options=options):
+                with self.assertRaises(ValueError):
+                    self.collecter(contenu, **options)
+                self.assertFalse(self.destination.exists())
+
+    def test_refuse_identifiants_jetons_et_fragments(self):
+        for url in ("http://example.org/a", "https://user@example.org/a", "https://example.org/a?token=x",
+                    "https://example.org/a#t=10"):
+            with self.subTest(url=url):
+                with self.assertRaises(ArgumentTypeError):
+                    self.module.url_https(url)
 
 
 if __name__ == "__main__":
