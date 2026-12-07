@@ -21,8 +21,10 @@ export function planImport(source, skill, approval){
     const f=skill.resources.find(r=>r.path===path);
     if(!f||!path.startsWith(dir)||!['100644','100755'].includes(f.mode)) throw Error('Unlisted resource');
     const local=safePath(path.slice(dir.length));
-    if(!/\.(md|txt|json|csv|yaml|yml)$/i.test(local)||['metadata.json','skill.md','license'].includes(local.toLowerCase())) throw Error('Resource type or name not allowed');
-    files.push({...f,blob:f.sha,local});
+    if(!/\.(md|txt|json|csv|yaml|yml|py|sql)$/i.test(local)||['metadata.json','skill.md','license'].includes(local.toLowerCase())) throw Error('Resource type or name not allowed');
+    const executable=/\.(py|sql)$/i.test(local);
+    if(executable && (!Array.isArray(approval.reviewedCode)||!approval.reviewedCode.some(x=>x.path===path&&x.blob===f.sha))) throw Error('Code requires explicit blob-specific approval');
+    files.push({...f,blob:f.sha,local,kind:executable?'code':'reference'});
   }
   const license=source.licenses.find(l=>l.path===approval.licensePath);
   if(!license) throw Error('License not inventoried');
@@ -41,7 +43,7 @@ export async function materialize(source,skill,approval,output,fetchBlob){
     if(!Buffer.isBuffer(bytes)||bytes.length>256000||gitBlobHash(bytes)!==f.blob) throw Error('Blob integrity or size failure');
     total+=bytes.length;
     if(total>2000000) throw Error('Import exceeds size limit');
-    const text=new TextDecoder('utf-8',{fatal:true}).decode(bytes);
+    const text=new TextDecoder('utf-8',{fatal:true,ignoreBOM:true}).decode(bytes);
     if(text.includes('\0')||!text.trim()||text.startsWith('version https://git-lfs.github.com/spec/v1')) throw Error('Invalid text resource');
     if(f.local==='LICENSE'&&createHash('sha256').update(text).digest('hex')!==source.licenseHash) throw Error('License hash mismatch');
     decoded.push({local:f.local,text});
@@ -54,7 +56,7 @@ export async function materialize(source,skill,approval,output,fetchBlob){
     await writeFile(path,f.text,{flag:'wx'});
   }
   const {id,name,description,language,category,author,attribution,reviewer}=approval;
-  const metadata={id,name,description,language,category,author,attribution,reviewer,origin:'imported',license:source.license,sourceUrl:'https://github.com/'+source.repository+'/blob/'+source.commit+'/'+skill.path.split('/').map(encodeURIComponent).join('/'),sourceCommit:source.commit,reviewStatus:'pending',resources:files.filter(f=>!['SKILL.md','LICENSE'].includes(f.local)).map(f=>({path:f.local,blob:f.blob}))};
+  const metadata={id,name,description,language,category,author,attribution,reviewer,origin:'imported',license:source.license,sourceUrl:'https://github.com/'+source.repository+'/blob/'+source.commit+'/'+skill.path.split('/').map(encodeURIComponent).join('/'),sourceCommit:source.commit,reviewStatus:'pending',resources:files.filter(f=>!['SKILL.md','LICENSE'].includes(f.local)).map(f=>({path:f.local,blob:f.blob,kind:f.kind,reviewed:true}))};
   await writeFile(resolve(target,'metadata.json'),JSON.stringify(metadata,null,2)+'\n',{flag:'wx'});
   return target;
 }
