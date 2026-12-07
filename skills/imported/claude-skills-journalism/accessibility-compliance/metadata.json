@@ -1,0 +1,16 @@
+{
+  "id": "amditis-accessibility-compliance",
+  "name": "Accessibility compliance",
+  "description": "Assess news websites, multimedia and data visualizations for accessibility.",
+  "language": "en",
+  "category": "publishing",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Joe Amditis",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/dev-toolkit/skills/accessibility-compliance/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Verify applicable standards and national legal obligations, test real rendered pages and assistive technology; automated scans are not proof of compliance. Full content and functional validation pending."
+}

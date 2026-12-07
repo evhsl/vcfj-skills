@@ -1,0 +1,16 @@
+{
+  "id": "amditis-python-pipeline",
+  "name": "Python pipeline",
+  "description": "Build modular reproducible data processing workflows with Python and tabular engines.",
+  "language": "en",
+  "category": "datajournalism",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Joe Amditis",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/dev-toolkit/skills/python-pipeline/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Examples are illustrative; verify dependencies, input validation, data integrity, logging redaction and retry behavior. Obtain authorization before external API calls, uploads or writes. Full content and functional validation pending."
+}

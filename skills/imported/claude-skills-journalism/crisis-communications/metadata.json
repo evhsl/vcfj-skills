@@ -1,0 +1,16 @@
+{
+  "id": "amditis-crisis-communications",
+  "name": "Crisis communications",
+  "description": "Coordinate breaking-news verification, editorial corrections and crisis response.",
+  "language": "en",
+  "category": "editorial",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Joe Amditis",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/journalism-core/skills/crisis-communications/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Do not use time targets as verification guarantees. Preserve uncertainty and prioritize human editorial approval and field safety; avoid unnecessary location sharing and sensitive operational detail. Full content and functional validation pending."
+}
