@@ -1,0 +1,16 @@
+{
+  "id": "amditis-video-frames",
+  "name": "Video frames",
+  "description": "Extract and analyze video frames with timestamp and source provenance.",
+  "language": "en",
+  "category": "multimedia",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Joe Amditis",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/video-toolkit/skills/video-frames/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Use sandboxed media processing, preserve originals, validate exact timestamps, and do not infer identity or authenticity from sampled frames. Do not commit sensitive analysis outputs automatically. Full content and functional validation pending."
+}

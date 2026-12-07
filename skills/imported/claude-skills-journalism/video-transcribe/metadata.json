@@ -1,0 +1,16 @@
+{
+  "id": "amditis-video-transcribe",
+  "name": "Video transcription",
+  "description": "Produce local batch transcripts with reproducible provenance sidecars.",
+  "language": "en",
+  "category": "multimedia",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Joe Amditis",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/video-toolkit/skills/video-transcribe/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT. Provenance design contributed by @sophymarine: https://github.com/jamditis/claude-skills-journalism/issues/115#issuecomment-4746674899",
+  "resources": [],
+  "reviewNotes": "Verify quotes against original audio; record model and engine revisions, protect confidential audio, no external API without authorization. CPU processing alone does not guarantee reproducibility. Full content and functional validation pending."
+}

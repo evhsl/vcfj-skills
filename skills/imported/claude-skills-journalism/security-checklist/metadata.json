@@ -1,0 +1,23 @@
+{
+  "id": "amditis-security-checklist",
+  "name": "Security checklist",
+  "description": "Review newsroom software for common security weaknesses before deployment.",
+  "language": "en",
+  "category": "security",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Joe Amditis",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/security-toolkit/skills/security-checklist/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+  "resources": [
+    {
+      "path": "references/agent-pr-review.md",
+      "blob": "82ffa4b5571db12c5fdcb2393b82d65c1bc0b425",
+      "kind": "reference",
+      "reviewed": false
+    }
+  ],
+  "reviewNotes": "Defensive review of authorized systems only. Verify current standards and dependencies; no live tests or external scanner uploads without explicit authorization. Full content and functional validation pending."
+}
