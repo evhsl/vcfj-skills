@@ -12,7 +12,7 @@ license: MIT
 4. Détecte le séparateur, l'encodage, les types, les codes sentinelles et les valeurs manquantes. Mesure volumes, doublons sur la clé attendue, intervalles observés et ruptures de nomenclature. Vérifie le dictionnaire, les drapeaux de qualité et un total de contrôle publié. Pour les jointures territoriales, utiliser les codes et millésimes compatibles.
 5. Livre une fiche par jeu, un échantillon, le bilan de couverture et les transformations reproductibles. Ne transforme ni les secrets statistiques ni les valeurs absentes en zéro.
 
-Pour interroger data.gouv.fr ou profiler un CSV brut, utilise le [script local](scripts/donnees_ouvertes.py). Consulte [les sources et modalités](references/sources.md) au moment d'utiliser la méthode.
+Pour interroger data.gouv.fr, consigner la provenance d’un fichier ou profiler un CSV brut, utilise le [script local](scripts/donnees_ouvertes.py). Consulte [les sources et modalités](references/sources.md) au moment d'utiliser la méthode.
 
 ## Provenance et restitution
 
