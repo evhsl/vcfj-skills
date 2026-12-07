@@ -1,0 +1,16 @@
+{
+  "id": "amditis-editorial-workflow",
+  "name": "Editorial workflow",
+  "description": "Manage assignments, deadlines, handoffs and publication checklists.",
+  "language": "en",
+  "category": "editorial",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Joe Amditis",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/journalism-core/skills/editorial-workflow/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Adapt roles to the newsroom. Keep confidential sources out of shared trackers; require authorization before external writes or publication. Full content and functional validation pending."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "amditis-foia-requests",
+  "name": "FOIA requests",
+  "description": "Draft and track US public records requests and appeals.",
+  "language": "en",
+  "category": "public-records",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Joe Amditis",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/journalism-core/skills/foia-requests/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "US-specific legal guidance; verify current statutes, exemptions, deadlines and agency procedure. Do not file automatically, expose restricted personal information or assume refusal indicates wrongdoing. Full content and functional validation pending."
+}

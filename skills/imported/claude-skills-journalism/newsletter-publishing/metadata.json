@@ -1,0 +1,16 @@
+{
+  "id": "amditis-newsletter-publishing",
+  "name": "Newsletter publishing",
+  "description": "Plan, compose, distribute and assess editorial newsletters.",
+  "language": "en",
+  "category": "publishing",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Joe Amditis",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/journalism-core/skills/newsletter-publishing/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Code and provider details not tested. Obtain explicit authorization before sending or subscriber changes; verify lawful processing, consent, unsubscribe, DNS settings and metrics limitations. Full content and functional validation pending."
+}

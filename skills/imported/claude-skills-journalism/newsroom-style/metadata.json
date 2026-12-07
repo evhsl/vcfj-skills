@@ -1,0 +1,16 @@
+{
+  "id": "amditis-newsroom-style",
+  "name": "Newsroom style",
+  "description": "Apply English-language newsroom copy conventions and house style.",
+  "language": "en",
+  "category": "editorial",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Joe Amditis",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/journalism-core/skills/newsroom-style/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "AP-based summary, not the proprietary AP Stylebook itself; verify current guidance and respect local language and house style. Preserve factual meaning and quotes. Full content and functional validation pending."
+}
