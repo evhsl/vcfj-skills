@@ -1,0 +1,16 @@
+{
+  "id": "newsroom-structural-dependency-mapping",
+  "name": "Structural dependency mapping",
+  "description": "Trace documented organizational and financial relationships and compare policy outcomes.",
+  "language": "en",
+  "category": "investigation",
+  "origin": "imported",
+  "license": "Unlicense",
+  "reviewStatus": "pending",
+  "author": "Newsroom Extension contributors (ehurrn)",
+  "sourceUrl": "https://github.com/ehurrn/newsroom-extension/blob/45ad3c145e8320697102265214ed2eba8b489c32/skills/investigative-journalist/structural-dependency-mapping.md",
+  "sourceCommit": "45ad3c145e8320697102265214ed2eba8b489c32",
+  "attribution": "Original work by Newsroom Extension contributors, maintained at github.com/ehurrn/newsroom-extension; redistributed under the Unlicense.",
+  "resources": [],
+  "reviewNotes": "Original reference repackaged as SKILL.md, text unchanged. Limit to public-interest professional and organizational relationships; avoid private personal data. Association, donations and correlations do not prove corruption; five observations do not establish significance. Verify the cited conceptual framework separately. Functional review pending."
+}
