@@ -8,11 +8,11 @@ license: MIT
 
 1. Fixe l'entité, les exercices, le budget principal et les budgets annexes concernés. Recense fusions, transferts de compétences et changements de nomenclature. Demande si l'analyse porte sur autorisations votées ou exécution.
 2. Cherche budgets primitifs, décisions modificatives et documents de clôture (CA ou CFU selon situation). Utilise délibérations et annexes pour vérifier version et date. Cherche les comptes OFGL/DGFiP pour tester la couverture ou contrôler des totaux.
-3. Extrais les tableaux avec page, intitulé, colonne, unité et valeur d'origine. Sur PDF texte, essaie une extraction tabulaire locale. Sur scan, applique un OCR local et contrôle visuellement séparateurs, signes, milliers et retours de lignes. Réconcilie les sous-totaux.
+3. Extrais les tableaux avec page, intitulé, colonne, unité et valeur d'origine. Sur PDF texte, essaie une extraction tabulaire locale. Sur scan, applique un OCR local et contrôle visuellement séparateurs, signes, milliers et retours de lignes. Réconcilie les sous-totaux. Distingue la page imprimée de la page PDF et relève l’en-tête exact des crédits et des réalisations.
 4. Distingue fonctionnement/investissement, dépenses/recettes, réel/ordre, crédits/réalisations, et présentation par nature/fonction. Harmonise les postes à partir des nomenclatures et justifie chaque correspondance. Pour une consolidation, neutralise les flux internes identifiables ou présente les budgets côte à côte.
 5. Livre les montants nominaux, les éventuels ajustements explicités, le calcul reproductible par poste et la liste des ruptures non corrigées. Pour une base nulle ou non comparable, affiche une variation relative indisponible.
 
-Consulte [les sources et modalités](references/sources.md) au moment d'utiliser la méthode.
+Consulte [les sources et modalités](references/sources.md) au moment d'utiliser la méthode. La [grille de comparaison](templates/comparaison.md) et le [cas des comptes parisiens](examples/paris-chapitre-012.md) donnent un relevé vérifiable.
 
 ## Provenance et restitution
 

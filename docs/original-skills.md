@@ -21,7 +21,7 @@ Les références institutionnelles ont servi à revoir la méthode et les condit
 | fiche-entreprise | Cas LME à Trith-Saint-Léger : recoupement Sirene, RNE, Géorisques et API BODACC. Vérification des établissements, de l’absorption et de deux avis de dépôt. États financiers complets hors validation. |
 | fiche-elu | Cas réel sur Sébastien Chenu : recoupement identité/mandat, déclaration HATVP, résolution collective, vote nominatif, questions écrites et intervention orale de procédure. |
 | marches-publics | Cas réel TRILIB à Paris : quatre lignes DECP rapprochées de deux lots BOAMP, divergence de titulaire conservée et plafond total de 250 M€ vérifié. |
-| budget-collectivite | Dépenses de 100 puis 150, dont 30 correspondant à un transfert de périmètre. Variation comparable de 20 %. |
+| budget-collectivite | Cas réel : extraction et réconciliation du chapitre 012 dans les comptes administratifs 2023 et 2024 du budget principal parisien. Comparaison des crédits et des mandats sur le poste, sans retraitement des transferts éventuels. |
 | immobilier-dvf | Trois lignes pour deux mutations, 120 000 et 180 000 pour 60 m² chacune. Médiane de 2 500 par m². |
 | telechargement-media | WAV généré localement et collecte HTTPS publique de deux fichiers Wikimedia Commons, un audio Ogg Vorbis de 9 036 octets et une vidéo WebM VP9/Opus de 1 033 907 octets. Le collecteur conserve l’original, l’autorisation, les métadonnées FFprobe et le SHA-256. |
 | archivage-preuves | Déduplication et reprises testées hors ligne. Le mode Wayback SPN2 traite un lot avec journal persistant, limite de débit et suspension sur réponse ambiguë. La soumission authentifiée réelle reste à vérifier. Archive.today se traite manuellement lorsque ses modalités le permettent. |
