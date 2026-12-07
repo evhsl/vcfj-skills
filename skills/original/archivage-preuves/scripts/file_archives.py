@@ -4,6 +4,7 @@ import csv
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 import fcntl
+from hashlib import sha256
 import ipaddress
 import json
 import os
@@ -147,15 +148,56 @@ def attendre_apres(entete, maintenant, minimum):
     return maintenant + minimum
 
 
-def journaliser(fichier, url, etat, maintenant, **champs):
+def journaliser(fichier, url, etat, maintenant, *, prestataire="wayback-spn2", **champs):
     writer = csv.DictWriter(fichier, fieldnames=COLONNES)
     fichier.seek(0, os.SEEK_END)
     if not fichier.tell():
         writer.writeheader()
     writer.writerow(dict(url=url, etat=etat, tentative_utc=maintenant.isoformat(),
-                         prestataire="wayback-spn2", **champs))
+                         prestataire=prestataire, **champs))
     fichier.flush()
     os.fsync(fichier.fileno())
+
+
+def ouvrir_etats(fichier, journal):
+    fcntl.flock(fichier, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    fichier.seek(0)
+    entete = next(csv.reader(fichier), None)
+    if entete is not None and tuple(entete) != COLONNES:
+        raise ValueError("Journal incompatible : utiliser l’en-tête du modèle Wayback")
+    return lire_etats(journal) if entete is not None else {}
+
+
+def enregistrer_copie(entree, journal, url, copie, capture, maintenant):
+    url = url_publique_candidate(url)
+    if not any(url_publique_candidate(ligne["url"]) == url
+               for ligne in lignes(entree, ("url", "autorisation"))):
+        raise ValueError("URL absente du lot")
+    if capture.utcoffset() is None or capture > maintenant:
+        raise ValueError("Date de capture passée ou présente avec fuseau explicite requise")
+    copie = copie.resolve(strict=True)
+    journal_resolu = journal.resolve()
+    chemin_relatif = copie.relative_to(journal_resolu.parent)
+    if not copie.is_file() or copie in {entree.resolve(), journal_resolu}:
+        raise ValueError("La copie doit être un fichier distinct dans le dossier du journal")
+    with copie.open("rb") as source:
+        avant = os.fstat(source.fileno())
+        digest = sha256()
+        while bloc := source.read(1024 * 1024):
+            digest.update(bloc)
+        apres = os.fstat(source.fileno())
+    if not avant.st_size or (avant.st_size, avant.st_mtime_ns) != (apres.st_size, apres.st_mtime_ns):
+        raise ValueError("Copie vide ou modifiée pendant le calcul")
+    with journal.open("a+", encoding="utf-8", newline="") as fichier:
+        etats = ouvrir_etats(fichier, journal)
+        etat = etats.get(url, ("nouvelle", None, ""))[0]
+        if etat not in {"nouvelle", "a-reessayer", "refusee", "echec-prestataire"}:
+            raise ValueError("État existant à résoudre avant d’enregistrer une copie locale")
+        journaliser(fichier, url, "copie-locale", maintenant, prestataire="local",
+                     preuve="./" + chemin_relatif.as_posix(), sha256=digest.hexdigest(),
+                     capture_utc=capture.astimezone(timezone.utc).isoformat(),
+                     limite="Horodatage fourni par le collecteur")
+    return digest.hexdigest()
 
 
 def executer_wayback(entree, journal, client, intervalle, maintenant):
@@ -166,12 +208,7 @@ def executer_wayback(entree, journal, client, intervalle, maintenant):
         return "Aucune URL approuvée", False
     # Verrouille le journal pendant la sélection, la requête et l’écriture.
     with journal.open("a+", encoding="utf-8", newline="") as fichier:
-        fcntl.flock(fichier, fcntl.LOCK_EX | fcntl.LOCK_NB)
-        fichier.seek(0)
-        entete = next(csv.reader(fichier), None)
-        if entete is not None and tuple(entete) != COLONNES:
-            raise ValueError("Journal incompatible : utiliser l’en-tête du modèle Wayback")
-        etats = lire_etats(journal) if entete is not None else {}
+        etats = ouvrir_etats(fichier, journal)
         if any(etat == "a-verifier" for etat, _, _ in etats.values()):
             return "Lot suspendu : vérifier la soumission incertaine dans le journal", False
         if any(reprise and reprise > maintenant for _, reprise, _ in etats.values()):
@@ -237,10 +274,18 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("entree", type=Path)
     parser.add_argument("journal", type=Path)
-    parser.add_argument("--wayback", action="store_true", help="Effectuer une étape réseau sur le lot autorisé")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--wayback", action="store_true", help="Effectuer une étape réseau sur le lot autorisé")
+    mode.add_argument("--copie-locale", type=Path, help="Enregistrer une capture déjà conservée, hors ligne")
+    parser.add_argument("--url", help="URL de la capture locale, présente dans le CSV")
+    parser.add_argument("--capture-utc", type=datetime.fromisoformat, help="Date de capture ISO 8601 avec fuseau")
     parser.add_argument("--intervalle", type=int, default=30, help="Secondes entre deux requêtes (minimum 30)")
     parser.add_argument("--etapes", type=int, default=1, help="Nombre maximum de requêtes Wayback (1 à 100)")
     args = parser.parse_args()
+    if args.copie_locale is not None and (not args.url or args.capture_utc is None):
+        parser.error("--copie-locale requiert --url et --capture-utc")
+    if args.copie_locale is None and (args.url is not None or args.capture_utc is not None):
+        parser.error("--url et --capture-utc s’emploient avec --copie-locale")
     if not 1 <= args.etapes <= 100:
         parser.error("--etapes doit être compris entre 1 et 100")
     if args.intervalle < 30:
@@ -249,6 +294,10 @@ def main():
         parser.error("Le CSV d’entrée et le journal doivent être distincts")
     try:
         maintenant = datetime.now(timezone.utc)
+        if args.copie_locale is not None:
+            print(enregistrer_copie(args.entree, args.journal, args.url, args.copie_locale,
+                                     args.capture_utc, maintenant))
+            return
         if args.wayback:
             client = Wayback(os.getenv("VCFJ_IA_ACCESS_KEY", ""), os.getenv("VCFJ_IA_SECRET_KEY", ""))
             for index in range(args.etapes):

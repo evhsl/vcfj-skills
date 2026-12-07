@@ -10,3 +10,17 @@
 - L'intervalle local est au minimum de 30 secondes. L'augmenter si le prestataire l'exige. Un 429 reporte la prochaine tentative selon Retry-After (ou l'intervalle local en son absence) et arrête l'exécution. En cas de réponse ambiguë après le POST, contrôler l'historique avant toute nouvelle requête. [Incident de soumission SPN2](https://github.com/internetarchive/wayback/issues/297).
 - La soumission transmet l'URL à un prestataire public et peut créer une capture publique. Vérifier aussi les redirections connues et les paramètres de l'URL avant de l'approuver. Ne pas utiliser de matériaux sous embargo ou d'URL avec des jetons d'accès. Examiner le rendu de toute capture rapportée par le prestataire.
 - Pour archive.today, traiter les entrées manuellement uniquement quand les modalités applicables le permettent. L'interface automatisée de soumission n'a pas été établie.
+
+## Consigner une capture locale existante
+
+Exporter par exemple une page en HTML ou PDF avec un outil autorisé et vérifier le rendu. Placer le fichier dans le dossier du journal, ou dans un sous-dossier. Indiquer l’URL dans le CSV d’entrée puis lancer, depuis le dossier du skill :
+
+```sh
+python3 scripts/file_archives.py urls.csv dossier/journal.csv \
+  --copie-locale dossier/page.pdf --url https://example.org/article \
+  --capture-utc 2026-12-07T10:30:00+01:00
+```
+
+Le mode local consigne le chemin relatif, le SHA-256 et la date de capture déclarée, convertie en UTC. Il n’effectue aucune requête réseau. Il écrit l’état terminal `copie-locale` ; résoudre d’abord tout envoi Wayback incertain ou en cours. Conserver la capture et le journal ensemble. L’empreinte porte sur les octets du fichier fourni. Conserver à part l’outil et sa version, le contexte de collecte et la vérification du passage visé.
+
+Pour une pièce confidentielle, tenir un lot et un journal locaux à accès restreint. Réserver la mention `publique-autorisee` aux URL autorisées à être transmises. Le mode local accepte une ligne portant `non` dans la colonne `autorisation`.
