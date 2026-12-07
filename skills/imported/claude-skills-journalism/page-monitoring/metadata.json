@@ -1,0 +1,16 @@
+{
+  "id": "amditis-page-monitoring",
+  "name": "Page monitoring",
+  "description": "Track changes to authorized public web pages and generate feeds.",
+  "language": "en",
+  "category": "research",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Joe Amditis",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/research-toolkit/skills/page-monitoring/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Examples require hardened URL and redirect validation, response limits, secret redaction, rate limits and authorization for scheduled jobs or external alerts/archiving. Service details are dated; verify independently. Web archiving is a related dependency. Full functional validation pending."
+}
