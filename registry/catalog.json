@@ -539,28 +539,28 @@
       "author": "Evann Hislers / VCFJ Skills",
       "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
       "path": "skills/original/immobilier-dvf/SKILL.md",
-      "sha256": "b7655477d9f766cc317d895f0857e53ad336162158c2caf4de63218796feb584",
+      "sha256": "2c5ba03b90c089fb8cd93dce90b1fff86d2628ad2f095d9fca1fbccf1456d717",
       "resources": [
         {
           "id": "examples/meudon-2025.md",
           "path": "skills/original/immobilier-dvf/examples/meudon-2025.md",
           "kind": "reference",
-          "sha256": "52cacf8a6f920103cd1a5d31db010a9eed5b3ab613afc6fc86b3d9df87781c79",
-          "size": 2918
+          "sha256": "8ac0ce1e15d310da9b20bdf10d1f63a7247d1bf12cf0942c910dc5d0a9725939",
+          "size": 3815
         },
         {
           "id": "references/sources.md",
           "path": "skills/original/immobilier-dvf/references/sources.md",
           "kind": "reference",
-          "sha256": "d23290b65d9930081f79950dc2fc493318e7f3f050deb5d9856ae82aec783358",
-          "size": 773
+          "sha256": "0b472b05e4e222553e0e7742f14974947a0576d70d029d4114c7dfd9e3a2bb09",
+          "size": 1828
         },
         {
           "id": "scripts/agreger_dvf.py",
           "path": "skills/original/immobilier-dvf/scripts/agreger_dvf.py",
           "kind": "code",
-          "sha256": "f8086720f1916b2f92cd4791de4763c0b2445729d3374135f9362110319998ab",
-          "size": 4802
+          "sha256": "9826d2addd6c1518b8b5852758b2441dd3c78e957c5bcab2bb4f92a6225ec3a7",
+          "size": 7123
         }
       ]
     },

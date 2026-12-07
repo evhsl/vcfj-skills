@@ -29,4 +29,16 @@ python3 scripts/agreger_dvf.py 92-2025.csv.gz \
 
 SHA-256 de l’extrait compressé analysé : `9d555ba6f36c9b96c1fd2df2540c0187352c7e0d6ca7be35a96c420f714ac1fc`. Le lien `latest` peut être renouvelé. Conserver l’extrait brut analysé et sa date de téléchargement. Les identifiants de mutation servent à grouper les lignes au sein d’une livraison. Pour éviter de compter plusieurs fois le même acte, ne pas concaténer différentes livraisons d’un même millésime.
 
-Le script produit uniquement des agrégats. Avant réutilisation, consulter les [conditions de diffusion DGFiP](https://www.data.gouv.fr/datasets/donnees-de-valeurs-foncieres). Le filtre par rayon reste une opération à réaliser séparément après contrôle du géocodage.
+Le script produit uniquement des agrégats. Avant réutilisation, consulter les [conditions de diffusion DGFiP](https://www.data.gouv.fr/datasets/donnees-de-valeurs-foncieres).
+
+## Dans un rayon de 1 km autour de l’hôtel de ville
+
+La [Ville de Meudon](https://data.meudon.fr/explore/dataset/services-municipaux/) publie le point `48.812255, 2.239880` pour l’hôtel de ville. Sur le même fichier :
+
+```sh
+python3 scripts/agreger_dvf.py 92-2025.csv.gz \
+  --commune 92048 --debut 2025-01-01 --fin 2025-12-31 --type Appartement \
+  --centre 48.812255 2.239880 --rayon-m 1000
+```
+
+Le filtre porte ici sur l’intersection du rayon et du code commune. Sur les 24 ventes déjà retenues, six se trouvent hors du rayon. Aucune des 24 n’a de coordonnées absentes ou invalides. Les **18 ventes** restantes ont un prix médian de **200 000 €** et un prix médian au m² de **5 272,32 €**. Le calcul utilise les coordonnées WGS84 du centre cadastral de chaque parcelle, avec une distance sphérique approximative. Contrôler les cas proches de la limite si leur inclusion change l’analyse. Les résultats décrivent les ventes retenues par les filtres de l’exemple.
