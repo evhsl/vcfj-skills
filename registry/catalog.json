@@ -444,14 +444,28 @@
       "author": "Evann Hislers / VCFJ Skills",
       "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
       "path": "skills/original/fiche-elu/SKILL.md",
-      "sha256": "319385fc20dfae031e4d031456def25db41471953a73febb021f9e40ad1487ac",
+      "sha256": "0e4f3cd312efc519151f880743527a293333da892b48843aa88ffa52eef3819d",
       "resources": [
+        {
+          "id": "examples/chenu-industrie.md",
+          "path": "skills/original/fiche-elu/examples/chenu-industrie.md",
+          "kind": "reference",
+          "sha256": "66c54d680b80091723a5f62f7db08a0a3a04447a030cb4bf04f888529cbef9f8",
+          "size": 5069
+        },
         {
           "id": "references/sources.md",
           "path": "skills/original/fiche-elu/references/sources.md",
           "kind": "reference",
           "sha256": "f6e2534626f1f3242203e7e0ce89da411ed0ed87ea901d39f46d65e3398da468",
           "size": 947
+        },
+        {
+          "id": "templates/fiche.md",
+          "path": "skills/original/fiche-elu/templates/fiche.md",
+          "kind": "reference",
+          "sha256": "29e6543c6d37833fca72180bd6365e9588ac9d620ca969ce406ab212c8c729a6",
+          "size": 1326
         }
       ]
     },
