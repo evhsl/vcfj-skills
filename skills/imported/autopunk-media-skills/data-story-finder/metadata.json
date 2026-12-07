@@ -4,14 +4,14 @@
   "description": "Identify testable reporting hypotheses from a dataset.",
   "language": "en",
   "category": "datajournalism",
-  "origin": "adapted",
+  "origin": "imported",
   "license": "MIT",
   "reviewStatus": "pending",
   "author": "ur-grue (Autopunk Media Skills)",
   "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/data-journalism/analysis/data-story-finder/SKILL.md",
   "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
-  "attribution": "Adapted from ur-grue (Autopunk Media Skills), Copyright (c) 2026 ur-grue, MIT.",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
   "resources": [],
-  "reviewNotes": "Content reviewed and adapted; exact nested rights notices and practical validation remain pending. Not enabled in MCP.",
-  "modificationNotes": "VCFJ replaced unsupported worked examples with synthetic examples, added editorial safeguards, removed upstream evaluation score and adjusted related-skill links. Treat every suggested angle as a hypothesis until validated on the full relevant dataset. Do not infer significance, complete coverage, trends or causality from selected rows. Confirm units, dates, units of observation, denominators, missingness and changes in definitions. Correct for multiple comparisons when making inferential claims. Avoid attributing concealment to an institution without evidence. Produce fewer than three angles when evidence is insufficient."
+  "reviewNotes": "Original upstream content restored without edits. VCFJ editorial notes are available in the separate adaptation. Rights notices and practical review pending.",
+  "sourceBlob": "7afbc64a088a51265a01fa9ec5853143683576fd"
 }

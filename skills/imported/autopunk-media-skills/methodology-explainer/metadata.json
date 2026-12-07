@@ -4,14 +4,14 @@
   "description": "Explain data sources, transformations, methods, results and limitations.",
   "language": "en",
   "category": "datajournalism",
-  "origin": "adapted",
+  "origin": "imported",
   "license": "MIT",
   "reviewStatus": "pending",
   "author": "ur-grue (Autopunk Media Skills)",
   "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/data-journalism/publishing/methodology-explainer/SKILL.md",
   "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
-  "attribution": "Adapted from ur-grue (Autopunk Media Skills), Copyright (c) 2026 ur-grue, MIT.",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
   "resources": [],
-  "reviewNotes": "Content reviewed and adapted; exact nested rights notices and practical validation remain pending. Not enabled in MCP.",
-  "modificationNotes": "VCFJ replaced unsupported worked examples with synthetic examples, added editorial safeguards, removed upstream evaluation score and adjusted related-skill links. Describe only procedures actually carried out and documented. Never invent acquisition dates, row counts, exclusions, verification, software, definitions or availability of data/code. Explicitly flag contradictory inputs and unresolved methods. Distinguish completed waits from current waiting lists only if documentation supports that distinction. Explain calculation units, denominators, joins, exclusions and uncertainty. Preserve confidentiality and disclose sharing restrictions."
+  "reviewNotes": "Original upstream content restored without edits. VCFJ editorial notes are available in the separate adaptation. Rights notices and practical review pending.",
+  "sourceBlob": "1e36b3d6c62d36e7632f3cda63a62d2af6899e20"
 }

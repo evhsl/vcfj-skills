@@ -4,14 +4,14 @@
   "description": "Audit numerical claims for errors, misleading framing and missing context.",
   "language": "en",
   "category": "verification",
-  "origin": "adapted",
+  "origin": "imported",
   "license": "MIT",
   "reviewStatus": "pending",
   "author": "ur-grue (Autopunk Media Skills)",
   "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/magazine-journalism/fact-checking/statistics-fact-checker/SKILL.md",
   "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
-  "attribution": "Adapted from ur-grue (Autopunk Media Skills), Copyright (c) 2026 ur-grue, MIT.",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
   "resources": [],
-  "reviewNotes": "Content reviewed and adapted; exact nested rights notices and practical validation remain pending. Not enabled in MCP.",
-  "modificationNotes": "VCFJ replaced unsupported worked examples with synthetic examples, added editorial safeguards, removed upstream evaluation score and adjusted related-skill links. A claim is verified only against an inspected source and reproducible calculation where appropriate. Plausibility is not verification. Separate unverified, contradicted, verified and misleading claims. Never infer that an odds ratio is a risk ratio; report absolute risks if available. Causal interpretation depends on research design, assumptions, biases and evidence, not merely the randomized versus observational label. Do not substitute an unsourced approximation for an unverifiable number. Verify current source and definitions without inventing reports."
+  "reviewNotes": "Original upstream content restored without edits. VCFJ editorial notes are available in the separate adaptation. Rights notices and practical review pending.",
+  "sourceBlob": "31a08be455c334cc80044b6dcad0e354c04cca80"
 }

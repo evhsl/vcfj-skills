@@ -1,17 +1,13 @@
 ---
 name: statistics-fact-checker
 description: "Analyzes statistics used in a draft article and flags any that are misrepresented, lack context, use misleading framing, or require additional sourcing before publication."
-status: pending-review
+status: stable
 category: magazine-journalism
 subcategory: fact-checking
 version: 1.1
+eval_score: 4.60
 tags: [journalism, fact-checking, statistics, data, numeracy]
 ---
-
-## VCFJ editorial safeguards (adaptation)
-
-A claim is verified only against an inspected source and reproducible calculation where appropriate. Plausibility is not verification. Separate unverified, contradicted, verified and misleading claims. Never infer that an odds ratio is a risk ratio; report absolute risks if available. Causal interpretation depends on research design, assumptions, biases and evidence, not merely the randomized versus observational label. Do not substitute an unsourced approximation for an unverifiable number. Verify current source and definitions without inventing reports.
-
 # Statistics Fact Checker
 
 ## What This Skill Does
@@ -35,15 +31,15 @@ Analyzes statistics used in a draft article and flags any that are misrepresente
 5. Closes with a "Next Step" note: which statistic to verify first (typically the highest-risk item or the one the story's argument depends on most), and whether claim-verification-checklist should be run on the full draft after statistical issues are resolved
 
 ## Output Format
-Numbered list, one item per statistic. Each item: Statistic (exact quote) | Issue Type | Description of Problem | Recommended Fix (drawn from the Remediation Steps below). Issue Types: Unverified / plausible (source check required), Context Missing, Methodology Concern, Possible Misquote, Misleading Framing, or High Risk (do not publish without legal/editorial review). Followed by a brief Summary of overall statistical quality. Output ends with a "Next Step" note: which statistic to verify first and whether to run claim-verification-checklist on the full draft after statistics are cleared.
+Numbered list, one item per statistic. Each item: Statistic (exact quote) | Issue Type | Description of Problem | Recommended Fix (drawn from the Remediation Steps below). Issue Types: Likely Accurate (no action needed), Context Missing, Methodology Concern, Possible Misquote, Misleading Framing, or High Risk (do not publish without legal/editorial review). Followed by a brief Summary of overall statistical quality. Output ends with a "Next Step" note: which statistic to verify first and whether to run claim-verification-checklist on the full draft after statistics are cleared.
 
 ## Remediation Steps By Issue Type
 The Recommended Fix for each statistic must be drawn from the following standard remediation pattern for its Issue Type. Each pattern is a short ordered list a reporter can follow without further interpretation.
 
-**Unverified / plausible**
+**Likely Accurate**
 1. Identify the most authoritative public-record source document (e.g., Surgeon General report, peer-reviewed journal article, federal agency dataset) and add the year and page or table reference to the citation.
 2. Confirm the figure has not been superseded by a more recent edition of the same source.
-3. Mark as verified only after checking the exact claim against the source.
+3. No editorial change to the sentence required; only the citation tightens.
 
 **Context Missing**
 1. Name the missing context element (base rate, sample size, comparison period, denominator, or unit of measurement).
@@ -60,16 +56,16 @@ The Recommended Fix for each statistic must be drawn from the following standard
 **Possible Misquote**
 1. Pull the original source document and reproduce the exact figure, unit, and time frame.
 2. If the article's figure differs from the original, correct the article to match.
-3. If the original cannot be obtained before deadline, remove the claim unless a separately verified source supports the replacement.
+3. If the original cannot be obtained before deadline, replace the specific figure with a sourced characterization ("approximately one in ten") or remove the claim.
 
 **Misleading Framing**
-1. Rewrite the sentence so that the framing matches the underlying measurement: risk ratio → report the ratio and absolute risks if available; distinguish odds ratios and hazard ratios; correlation → "associated with" not "causes"; selected baseline → state the baseline year and explain why.
+1. Rewrite the sentence so that the framing matches the underlying measurement: relative risk → "X times more likely" with the absolute risk in the same sentence; correlation → "associated with" not "causes"; selected baseline → state the baseline year and explain why.
 2. Remove rhetorical intensifiers ("skyrocketed," "exploded," "doubled") unless the underlying figure supports them after relative-vs.-absolute correction.
 3. Add a one-clause caveat naming the limitation the original framing concealed.
 
 **High Risk**
 1. Do not publish without naming the specific study or document, year of publication, and sample size.
-2. Replace causal language ("leads to," "causes") with associative language ("is associated with," "correlated with") unless the evidence and design justify the causal claim.
+2. Replace causal language ("leads to," "causes") with associative language ("is associated with," "correlated with") unless the cited study is a randomized trial.
 3. Send the passage to legal/editorial review before publication regardless of how strong the verification becomes.
 4. If the original source cannot be named or verified, remove the figure entirely — do not retain a vague version.
 
@@ -83,16 +79,60 @@ The Recommended Fix for each statistic must be drawn from the following standard
 
 ## Example
 
-### Synthetic example
+### Input
+Article: An investigation into e-cigarette marketing practices targeting teenagers. Statistics used:
 
-Input: Fictional town reports a decline in recorded incidents from 200 to 150 while its population increases from 10,000 to 12,000. Draft: "Crime fell 25% thanks to the new mayor."
+1. "E-cigarette use among teenagers has skyrocketed, with use rates up 78 percent since 2018." (Source: CDC Youth Tobacco Survey)
+2. "Teens who vape are 3.5 times more likely to begin smoking traditional cigarettes." (Source: "a recent study")
+3. "The e-cigarette industry spends $1 billion annually on marketing." (Source: attributed to an industry watchdog report)
+4. "Nine out of ten adult smokers began smoking before the age of 18." (Source: CDC)
+5. "Flavored e-cigarettes account for the majority of teen vaping." (Source: not attributed)
 
-Output:
-- Recorded incident count: (150−200)/200 = −25%, verified arithmetically against supplied figures only.
-- Recorded incident rate per 1,000 residents: 20 versus 12.5, a 37.5% relative decline.
-- "Crime" is broader than recorded incidents. Confirm offense definitions, time periods and reporting practices.
-- "Thanks to the new mayor" is unsupported causal attribution. Remove or investigate separately.
-- Source document and population estimates still require verification. Suggested wording: "According to the supplied figures, recorded incidents fell from 200 to 150."
+### Output
+
+**Statistics Fact Check — E-Cigarette Investigation**
+
+---
+
+**1. "E-cigarette use among teenagers has skyrocketed, with use rates up 78 percent since 2018"**
+**Issue Type:** Context Missing
+CDC YTHS data does track teen vaping. However, confirm whether "78 percent" is a percentage-point increase (e.g., from 20% to 35.6% of teens) or a percentage change in prevalence (e.g., from 20% to a new figure). These are very different claims. Also note that teen vaping rates peaked in 2019 and declined during 2020–2022 before partial recovery — a "since 2018" comparison may obscure this non-linear trend. Add a note on the most recent data year the CDC survey covers.
+**Recommended Fix:** Specify exact years being compared, confirm percentage vs. percentage-point, and note the 2019 peak in a clause or footnote.
+
+---
+
+**2. "Teens who vape are 3.5 times more likely to begin smoking traditional cigarettes"**
+**Issue Type:** High Risk
+"3.5 times more likely" is a relative risk figure. The underlying study's design matters enormously — a longitudinal cohort study carries much more weight than a cross-sectional survey. The attribution "a recent study" is insufficient for a claim this specific and consequential. The claim also implies a directional causal relationship (vaping leads to smoking) but longitudinal studies in this area generally establish correlation, not causation. The 3.5x figure has appeared in the literature, but some meta-analyses show considerably lower estimates.
+**Recommended Fix:** Name the specific study, year, and publication; state that the study found an association, not a proven causal link; include the study's sample size and confidence interval. If the full study cannot be cited, remove the figure or source it more generally.
+
+---
+
+**3. "The e-cigarette industry spends $1 billion annually on marketing"**
+**Issue Type:** Methodology Concern
+Industry watchdog reports on marketing spend vary significantly in methodology — some include point-of-sale displays, some do not; some include digital spending, some do not. The $1 billion figure appears in at least one prominent watchdog report, but the year and scope need confirmation. The Federal Trade Commission publishes annual tobacco marketing expenditure reports that cover e-cigarettes as of recent years — the FTC report is a primary government source and would be stronger than a watchdog estimate.
+**Recommended Fix:** Name the specific watchdog organization and report year; consider replacing or corroborating with the relevant FTC annual report figure for the same year.
+
+---
+
+**4. "Nine out of ten adult smokers began smoking before the age of 18"**
+**Issue Type:** Likely Accurate
+This figure is well-established and appears consistently in CDC data and Surgeon General reports. Verify the current CDC source document (the figure appears in multiple publications — the most citable is the Surgeon General's Report on Preventing Tobacco Use Among Youth). No action required beyond confirming the source document.
+**Recommended Fix:** Add specific Surgeon General report year to citation.
+
+---
+
+**5. "Flavored e-cigarettes account for the majority of teen vaping"**
+**Issue Type:** Context Missing / No Attribution
+This claim has no source. It is directionally consistent with available data, but "majority" requires a number. FDA enforcement data and CDC YTHS both include data on flavor preference — pull the specific figure. "Majority" also needs a denominator: majority of teen vapers, or majority of teen vaping occasions?
+**Recommended Fix:** Add source and replace "majority" with a specific percentage with attribution.
+
+---
+
+**Summary**
+5 statistics assessed: 1 Likely Accurate, 2 Context Missing, 1 Methodology Concern, 1 High Risk. The high-risk item (the 3.5x relative risk claim) should not be published without a named study citation and causal language correction. The unattributed flavored vaping claim must be sourced before publication.
+
+**Next Step:** Resolve statistic 2 first (the High Risk relative-risk claim) — name the specific study, year, and sample size, and rewrite causal language as associative. Then run claim-verification-checklist on the full draft once all statistical fixes are in place.
 
 ## Known Limitations
 - This skill assesses statistics based on general knowledge of common data sources and statistical methodology. It cannot access the specific study or database cited to verify the exact number — that verification requires the reporter to pull the original source.
@@ -103,4 +143,4 @@ Output:
 ## Related Skills
 - [claim-verification-checklist](../claim-verification-checklist/SKILL.md)
 - [source-credibility-brief](../source-credibility-brief/SKILL.md)
-- [libel-check-brief](../libel-check-brief/SKILL.md)
+- [libel-check-brief](../../legal/libel-check-brief/SKILL.md)
