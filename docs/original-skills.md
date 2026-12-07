@@ -10,7 +10,7 @@ Les 13 méthodes sont dans `skills/original/`, sous licence MIT (Evann Hislers /
 
 ## Validation du 7 décembre 2026
 
-Les références institutionnelles ont servi à revoir la méthode et les conditions d'accès documentées. Les contrôles ci-dessous utilisent des pièces fictives, sauf les consultations documentaires et la collectes publiques signalées. Ils ne mesurent pas la couverture des jeux de données ni la disponibilité des services.
+Les références institutionnelles ont servi à revoir la méthode et les conditions d'accès documentées. Les contrôles ci-dessous utilisent des pièces fictives, sauf les consultations documentaires et les collectes publiques signalées. Ils ne mesurent pas la couverture des jeux de données ni la disponibilité des services.
 
 | Skill | Cas de vérification |
 | --- | --- |
@@ -19,7 +19,7 @@ Les références institutionnelles ont servi à revoir la méthode et les condit
 | recherche-legifrance | Deux versions fictives contiguës, sélection de la nouvelle au jour d'entrée en vigueur. Relecture de la procédure sur les références officielles. |
 | recherche-opendata | Recherche réelle sur data.gouv.fr, téléchargement auprès de l’Insee et profil du CSV du COG 2026 pour les collectivités et territoires d’outre-mer. Contrôles de lignes et de clés sur cas fictifs. |
 | fiche-entreprise | Deux entités à la même adresse avec des identifiants différents. Le lien capitalistique n'est pas établi. |
-| fiche-elu | Absence et vote contre séparés dans un scrutin fictif. |
+| fiche-elu | Cas réel sur Sébastien Chenu : recoupement identité/mandat, déclaration HATVP, résolution collective, vote nominatif, questions écrites et intervention orale de procédure. |
 | marches-publics | Attribution de 100 répétée et groupement de 300. Total distinct de 400, dont 100 attribuable individuellement. |
 | budget-collectivite | Dépenses de 100 puis 150, dont 30 correspondant à un transfert de périmètre. Variation comparable de 20 %. |
 | immobilier-dvf | Trois lignes pour deux mutations, 120 000 et 180 000 pour 60 m² chacune. Médiane de 2 500 par m². |

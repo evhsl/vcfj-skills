@@ -14,6 +14,16 @@
       "path": "references/sources.md",
       "kind": "reference",
       "reviewed": true
+    },
+    {
+      "path": "templates/fiche.md",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "examples/chenu-industrie.md",
+      "kind": "reference",
+      "reviewed": true
     }
   ]
 }
