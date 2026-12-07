@@ -14,8 +14,8 @@ Les références institutionnelles ont servi à revoir la méthode et les condit
 
 | Skill | Cas de vérification |
 | --- | --- |
-| demande-cada | Budget déjà publié et annexe introuvable. Seule l'annexe reste à demander. Le modèle permet de demander une communication partielle. |
-| suivi-cada | Dates de fin de mois, année bissextile, changement d'année, date invalide et dépassement. Vérification du point de départ auprès de l'administration compétente et de la distinction entre avis et décision. |
+| demande-cada | Brouillon de demande des actes d’engagement TRILIB et relance, à partir de l’avis BOAMP et de la doctrine CADA sur les marchés signés. |
+| suivi-cada | Chronologie réelle du CE n° 432832 et simulation des repères calendaires, avec distinction entre refus initial, avis et décision contestée. |
 | recherche-legifrance | Cas réel : comparaison des versions 2016 de L311-1 du CRPA, acte modificatif et Conseil d’État n° 432832. Vérification du refus de 2017, des motifs et du dispositif. |
 | recherche-opendata | Recherche réelle sur data.gouv.fr, téléchargement auprès de l’Insee et profil du CSV du COG 2026 pour les collectivités et territoires d’outre-mer. Contrôles de lignes et de clés sur cas fictifs. |
 | fiche-entreprise | Cas LME à Trith-Saint-Léger : recoupement Sirene, RNE, Géorisques et API BODACC. Vérification des établissements, de l’absorption et de deux avis de dépôt. États financiers complets hors validation. |

@@ -412,8 +412,15 @@
       "author": "Evann Hislers / VCFJ Skills",
       "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
       "path": "skills/original/demande-cada/SKILL.md",
-      "sha256": "377574811c400a9e181abf1db383bbcce756bc30b3ad39b182320dd92ddcda4e",
+      "sha256": "aa99ae0e11240e77fc765913df5f35d8f1ef77217acf32342bd6b56cd37009f0",
       "resources": [
+        {
+          "id": "examples/trilib.md",
+          "path": "skills/original/demande-cada/examples/trilib.md",
+          "kind": "reference",
+          "sha256": "788a122e84d3da059c1d115762794b5554bfd2a0f35d515d059aa549242eaf92",
+          "size": 2751
+        },
         {
           "id": "references/sources.md",
           "path": "skills/original/demande-cada/references/sources.md",
@@ -724,14 +731,21 @@
       "author": "Evann Hislers / VCFJ Skills",
       "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
       "path": "skills/original/suivi-cada/SKILL.md",
-      "sha256": "0e1da15f0bdf8d24467c1dd7df2eec93ad1452eba83a23b4642dfc4a4043b8da",
+      "sha256": "a03754b82d2ea5a80f397af3f461b25f14db2857928868004c5010cf5c0b5e94",
       "resources": [
+        {
+          "id": "examples/deux-refus.md",
+          "path": "skills/original/suivi-cada/examples/deux-refus.md",
+          "kind": "reference",
+          "sha256": "f7a45106484c16d1079102a20510e86928d65746f6f29fe3cf9be30d3a8aa68b",
+          "size": 2700
+        },
         {
           "id": "references/sources.md",
           "path": "skills/original/suivi-cada/references/sources.md",
           "kind": "reference",
-          "sha256": "b54d6e349e1634830d74136db07b4856ce4b578e49c6df133618bb4709e616c0",
-          "size": 1183
+          "sha256": "7f4f4f0ce8b3d0e46d71fec4ad91d1d8a0dc908783eb469214e07ea379ad9479",
+          "size": 1949
         },
         {
           "id": "scripts/echeance.py",
