@@ -1,0 +1,16 @@
+{
+  "id": "autopunk-rough-cut-notes",
+  "name": "Rough cut notes",
+  "description": "Organize editorial feedback on a documentary rough cut.",
+  "language": "en",
+  "category": "multimedia",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "ur-grue (Autopunk Media Skills)",
+  "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/tv-documentary/post-production/rough-cut-notes/SKILL.md",
+  "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Use actual supplied footage or notes; never invent timestamps, scenes or quotes. Preserve editorial independence and factual context. Root MIT license checked; nested notices, full content and functional validation pending."
+}

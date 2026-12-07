@@ -1,0 +1,16 @@
+{
+  "id": "autopunk-subtitles-rewriter",
+  "name": "Subtitles rewriter",
+  "description": "Improve subtitles for clarity, timing and readability.",
+  "language": "en",
+  "category": "multimedia",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "ur-grue (Autopunk Media Skills)",
+  "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/tv-documentary/post-production/subtitles-rewriter/SKILL.md",
+  "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Verify against source audio and timing; do not silently alter meaning, speaker attribution or quotations. Root MIT license checked; nested notices, full content and functional validation pending."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "autopunk-research-brief-creator",
+  "name": "Research brief creator",
+  "description": "Develop research questions, alternative angles, source categories and a reporting plan.",
+  "language": "en",
+  "category": "research",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "ur-grue (Autopunk Media Skills)",
+  "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/magazine-journalism/ideation/research-brief-creator/SKILL.md",
+  "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Distinguish verified facts from hypotheses; verify named institutions and records, no invented contacts or unauthorized outreach. Root MIT license checked; nested notices, full content and functional validation pending."
+}
