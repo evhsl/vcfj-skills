@@ -24,6 +24,16 @@
       "path": "examples/trilib-paris.md",
       "kind": "reference",
       "reviewed": true
+    },
+    {
+      "path": "scripts/concentration.py",
+      "kind": "code",
+      "reviewed": true
+    },
+    {
+      "path": "examples/trilib-plafonds.csv",
+      "kind": "reference",
+      "reviewed": true
     }
   ]
 }

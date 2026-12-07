@@ -12,7 +12,7 @@ license: MIT
 4. Compte les attributions distinctes par titulaire ainsi que la récurrence par année. Pour les montants, ramène au SIREN si l'identité est prouvée. Maintiens les groupements non ventilés dans un agrégat séparé ; calcule les parts sur les montants comparables, documente le dénominateur, le taux de couverture et les exclusions. Distingue montant déclaré, plafond, avenant et somme effectivement payée.
 5. Livre les tables de travail, les dix principales attributions et la concentration (part des cinq premiers par montant ou fréquence). Échantillonne des valeurs extrêmes et des lignes ordinaires. Un marché manquant reste une limite de couverture.
 
-Consulte [les sources et modalités](references/sources.md) au moment d'utiliser la méthode. Utilise le [gabarit de rapprochement](templates/rapprochement.md) et le [cas TRILIB](examples/trilib-paris.md) pour traiter les références concurrentes.
+Consulte [les sources et modalités](references/sources.md) au moment d'utiliser la méthode. Utilise le [gabarit de rapprochement](templates/rapprochement.md) et le [cas TRILIB](examples/trilib-paris.md) pour traiter les références concurrentes. Après vérification du périmètre et des pièces, le [script de concentration](scripts/concentration.py) calcule les parts sur une table de plafonds réconciliés.
 
 ## Provenance et restitution
 

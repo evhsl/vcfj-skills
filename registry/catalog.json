@@ -597,14 +597,21 @@
       "author": "Evann Hislers / VCFJ Skills",
       "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
       "path": "skills/original/marches-publics/SKILL.md",
-      "sha256": "9500affcf000a0ae43b7e8323ecb9c1b81347d189d5a323b1b4f6036d7a63e1f",
+      "sha256": "5a1a801226a730d725ad10f3d1740add23a338e0621f189cd62a1d42cffd68e3",
       "resources": [
         {
           "id": "examples/trilib-paris.md",
           "path": "skills/original/marches-publics/examples/trilib-paris.md",
           "kind": "reference",
-          "sha256": "eca202aff0d43c2a1d91723ae820501cec0924207d9aecaaae4af40ae4ddfddc",
-          "size": 3255
+          "sha256": "a6fac2f6369992e4e77a1f8736670c4b1319902f3c2de97663ca4d235a658f5d",
+          "size": 4665
+        },
+        {
+          "id": "examples/trilib-plafonds.csv",
+          "path": "skills/original/marches-publics/examples/trilib-plafonds.csv",
+          "kind": "reference",
+          "sha256": "0a35ea22c87c5f132cb23303100b2fcef0d85691a6637b0c502f70e7f6de7316",
+          "size": 240
         },
         {
           "id": "references/sources.md",
@@ -612,6 +619,13 @@
           "kind": "reference",
           "sha256": "b68b368ab42a8edcd933a8bc7805cbf157ada3f9a46f02d104259a0bbb0f7cc2",
           "size": 870
+        },
+        {
+          "id": "scripts/concentration.py",
+          "path": "skills/original/marches-publics/scripts/concentration.py",
+          "kind": "code",
+          "sha256": "a84228c547598583a02d40008112d595a7d6f23d641b1722bb74d84bc8a78679",
+          "size": 4508
         },
         {
           "id": "templates/rapprochement.md",
