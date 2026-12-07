@@ -4,14 +4,14 @@
   "description": "Compute and explain percentages, rates, averages and ratios.",
   "language": "en",
   "category": "datajournalism",
-  "origin": "adapted",
+  "origin": "imported",
   "license": "MIT",
   "reviewStatus": "pending",
   "author": "ur-grue (Autopunk Media Skills)",
   "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/data-journalism/analysis/basic-statistics-calculator/SKILL.md",
   "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
-  "attribution": "Adapted from ur-grue (Autopunk Media Skills), Copyright (c) 2026 ur-grue, MIT.",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
   "resources": [],
-  "reviewNotes": "Content reviewed and adapted; exact nested rights notices and practical validation remain pending. Not enabled in MCP.",
-  "modificationNotes": "VCFJ added editorial safeguards and, where needed, corrected misleading worked examples. Use deterministic arithmetic tools, preserve full precision until final display, distinguish missing values from zero, mark division by zero undefined, use appropriate denominators and weights. If computation cannot be verified, label it provisional. Reported incidence is not actual incidence; significance requires a suitable test. Removed the upstream evaluation score from the adapted skill, marked it pending and fixed relative links for the VCFJ layout."
+  "reviewNotes": "Original upstream content restored without edits. VCFJ editorial notes are available in the separate adaptation. Rights notices and practical review pending.",
+  "sourceBlob": "147f176e19c3d2ed9373777169c7310d2fdd53cc"
 }

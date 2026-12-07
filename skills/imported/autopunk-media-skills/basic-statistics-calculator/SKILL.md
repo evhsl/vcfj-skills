@@ -1,17 +1,13 @@
 ---
 name: basic-statistics-calculator
 description: "Performs and explains basic statistical calculations — percentages, percentage changes, per-capita rates, averages, medians, and ratios — from data you provide, showing the working so you can verify it and use the figures confidently in a story."
-status: pending-review
+status: stable
 category: data-journalism
 subcategory: analysis
 version: 1.0
+eval_score: 4.39
 tags: [data-journalism, statistics, calculations, analysis, numbers, percentages, averages]
 ---
-
-## VCFJ editorial safeguards (adaptation)
-
-Use deterministic arithmetic tools, preserve full precision until final display, distinguish missing values from zero, mark division by zero undefined, use appropriate denominators and weights. If computation cannot be verified, label it provisional. Reported incidence is not actual incidence; significance requires a suitable test.
-
 # Basic Statistics Calculator
 
 ## What This Skill Does
@@ -109,9 +105,9 @@ Formula: (Number of burglaries / Population) x 10,000
 2019: (340 / 210,000) x 10,000 = 16.2 burglaries per 10,000 residents
 2024: (285 / 225,000) x 10,000 = 12.7 burglaries per 10,000 residents
 
-Percentage change in per-capita rate: ((285 / 225,000) / (340 / 210,000) - 1) x 100 = -21.8% (rounded only at the end)
+Percentage change in per-capita rate: ((12.7 - 16.2) / 16.2) x 100 = -21.6%
 
-**Result:** The per-capita burglary rate fell from 16.2 to 12.7 per 10,000 residents — a 21.8% decline.
+**Result:** The per-capita burglary rate fell from 16.2 to 12.7 per 10,000 residents — a 21.6% decline.
 
 **In Plain English:** After adjusting for population growth, the burglary rate fell 22% over five years — from roughly 16 burglaries per 10,000 residents to roughly 13.
 
@@ -123,7 +119,7 @@ Percentage change in per-capita rate: ((285 / 225,000) / (340 / 210,000) - 1) x 
 - A five-year comparison using only the start and end points can be misleading if there was a spike or dip in the middle. If burglaries surged to 500 in 2021 and then fell sharply, the trend story is very different from a steady decline. Request the year-by-year figures if available.
 
 ## Known Limitations
-- Use a calculator or deterministic code to verify straightforward calculations (percentages, averages, ratios, per-capita rates). This skill is not a statistical software package. For regression analysis, significance testing, confidence intervals, or anything involving large datasets, use dedicated tools (Excel, R, Python) and use this skill only to verify and explain the outputs.
+- The assistant performs arithmetic reliably for straightforward calculations (percentages, averages, ratios, per-capita rates) but is not a statistical software package. For regression analysis, significance testing, confidence intervals, or anything involving large datasets, use dedicated tools (Excel, R, Python) and use this skill only to verify and explain the outputs.
 - This skill works with the data provided and cannot assess data quality. If the source figures are wrong, the calculation will be correctly performed on incorrect inputs. Always verify source data against primary documents before publishing.
 - The "In Plain English" sentence is designed for general news audiences. For specialist publications (financial press, scientific journals), the phrasing may need adjustment to meet field-specific conventions for reporting statistics.
 
@@ -131,4 +127,4 @@ Percentage change in per-capita rate: ((285 / 225,000) / (340 / 210,000) - 1) x 
 - [statistics-explainer](../statistics-explainer/SKILL.md) — explain a statistical concept or finding to a general audience
 - [data-story-finder](../data-story-finder/SKILL.md) — identify the newsworthy story within a dataset
 - [dataset-summary-brief](../dataset-summary-brief/SKILL.md) — summarize a full dataset before running specific calculations
-- [methodology-explainer](../methodology-explainer/SKILL.md) — write the methodology section explaining how calculations were performed
+- [methodology-explainer](../../publishing/methodology-explainer/SKILL.md) — write the methodology section explaining how calculations were performed

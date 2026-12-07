@@ -1,17 +1,13 @@
 ---
 name: data-table-formatter
 description: "Formats raw or messy data into a clean, publication-ready table with appropriate headers, sorted rows, consistent number formatting, and a source note — ready to drop into an article, report, or web page."
-status: pending-review
+status: stable
 category: data-journalism
 subcategory: visualization
 version: 1.0
+eval_score: 4.3
 tags: [tables, data formatting, publication, copy editing]
 ---
-
-## VCFJ editorial safeguards (adaptation)
-
-Preserve raw values and identifiers, distinguish missing/suppressed values from zero, confirm units before formatting, and disclose rounding and sorting. Do not silently drop records or infer the meaning of unclear fields. Examples are illustrative, not independently verified datasets.
-
 # Data Table Formatter
 
 ## What This Skill Does
@@ -84,4 +80,4 @@ Title suggestion: How long are patients waiting for orthopaedic treatment?
 ## Related Skills
 - [chart-description-writer](../chart-description-writer/SKILL.md)
 - [infographic-brief](../infographic-brief/SKILL.md)
-- [data-cleaning-brief](../data-cleaning-brief/SKILL.md)
+- [data-cleaning-brief](../../investigation/data-cleaning-brief/SKILL.md)

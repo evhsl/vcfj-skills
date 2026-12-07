@@ -1,17 +1,13 @@
 ---
 name: data-footnote-writer
 description: "Writes precise, publication-standard footnotes for data claims in a finished article — citing sources accurately, explaining how figures were derived where necessary, and flagging any caveats that qualified readers need to know."
-status: pending-review
+status: stable
 category: data-journalism
 subcategory: publishing
 version: 1.0
+eval_score: 4.4
 tags: [footnotes, sourcing, data journalism, publication standards, accuracy]
 ---
-
-## VCFJ editorial safeguards (adaptation)
-
-Do not invent publication dates, URLs, source details or explanations for numerical discrepancies. Recalculate derived figures from unrounded inputs; flag discrepancies for correction in article copy rather than rationalizing them. Mark missing provenance explicitly and retain material caveats in the main article.
-
 # Data Footnote Writer
 
 ## What This Skill Does
@@ -56,9 +52,9 @@ Article claims requiring footnotes:
 ### Output
 **Footnotes**
 
-¹ National Health Statistics Agency, *Quarterly Hospital Waiting Time Statistics*, Q3 2024 (publication date not supplied). Available at: [agency open data portal]. Figure cited is the median waiting time for orthopaedic treatment at North Coastal Authority, as published in the dataset.
+¹ National Health Statistics Agency, *Quarterly Hospital Waiting Time Statistics*, Q3 2024, published December 2024. Available at: [agency open data portal]. Figure cited is the median waiting time for orthopaedic treatment at North Coastal Authority, as published in the dataset.
 
-² National Health Statistics Agency, *Quarterly Hospital Waiting Time Statistics*, Q3 2019 and Q3 2024 (same source as note 1). The ratio cited is calculated by dividing the median waiting time for the highest-waiting authority (North Coastal: 68 days in Q3 2024; 47 days in Q3 2019) by the median for the lowest-waiting authority (Central Metro: 31 days in Q3 2024; 34 days in Q3 2019). Ratios: Q3 2024 = 2.19; Q3 2019 = 1.38. Relative increase in the ratio: approximately 58.7% using the supplied medians. The 57% figure in the draft does not match these inputs; correct it or obtain documented unrounded source values before publication.
+² National Health Statistics Agency, *Quarterly Hospital Waiting Time Statistics*, Q3 2019 and Q3 2024 (same source as note 1). The ratio cited is calculated by dividing the median waiting time for the highest-waiting authority (North Coastal: 68 days in Q3 2024; 47 days in Q3 2019) by the median for the lowest-waiting authority (Central Metro: 31 days in Q3 2024; 34 days in Q3 2019). Ratios: Q3 2024 = 2.19; Q3 2019 = 1.38. Percentage increase in gap: 59%. Figure rounded to 57% in body text due to rounding of underlying medians; see full dataset for unrounded values.
 
 ³ National Health Statistics Agency, *Quarterly Hospital Waiting Time Statistics*, Q3 2024 (same source as note 1). Calculated as patients waiting more than 18 weeks for orthopaedic treatment at North Coastal Authority (3,100) as a proportion of total orthopaedic patients waiting at that authority (12,400): 25.0%.
 
@@ -66,7 +62,7 @@ Article claims requiring footnotes:
 
 **Sources cited**
 
-- National Health Statistics Agency. *Quarterly Hospital Waiting Time Statistics*, Q3 2019 and Q3 2024. Publication dates not supplied. [Agency open data portal URL].
+- National Health Statistics Agency. *Quarterly Hospital Waiting Time Statistics*, Q3 2019 and Q3 2024. Published December 2024. [Agency open data portal URL].
 
 ## Known Limitations
 - This skill writes footnotes based on the sources and derivation methods described in the input. If the derivation method contains an error, the footnote will document that error rather than correct it. Verify all calculations before finalising footnotes.
@@ -76,4 +72,4 @@ Article claims requiring footnotes:
 ## Related Skills
 - [methodology-explainer](../methodology-explainer/SKILL.md)
 - [data-corrections-writer](../data-corrections-writer/SKILL.md)
-- [statistics-explainer](../statistics-explainer/SKILL.md)
+- [statistics-explainer](../../analysis/statistics-explainer/SKILL.md)

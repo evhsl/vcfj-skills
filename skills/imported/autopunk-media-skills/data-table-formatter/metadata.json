@@ -4,14 +4,14 @@
   "description": "Design readable, accessible tables for published journalism.",
   "language": "en",
   "category": "datajournalism",
-  "origin": "adapted",
+  "origin": "imported",
   "license": "MIT",
   "reviewStatus": "pending",
   "author": "ur-grue (Autopunk Media Skills)",
   "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/data-journalism/visualization/data-table-formatter/SKILL.md",
   "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
-  "attribution": "Adapted from ur-grue (Autopunk Media Skills), Copyright (c) 2026 ur-grue, MIT.",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
   "resources": [],
-  "reviewNotes": "Content reviewed and adapted; exact nested rights notices and practical validation remain pending. Not enabled in MCP.",
-  "modificationNotes": "VCFJ added editorial safeguards and, where needed, corrected misleading worked examples. Preserve raw values and identifiers, distinguish missing/suppressed values from zero, confirm units before formatting, and disclose rounding and sorting. Do not silently drop records or infer the meaning of unclear fields. Examples are illustrative, not independently verified datasets. Removed the upstream evaluation score from the adapted skill, marked it pending and fixed relative links for the VCFJ layout."
+  "reviewNotes": "Original upstream content restored without edits. VCFJ editorial notes are available in the separate adaptation. Rights notices and practical review pending.",
+  "sourceBlob": "b5530c81ae29d349ec6987a5b830ed098f3a54cb"
 }

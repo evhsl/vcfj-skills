@@ -1,0 +1,18 @@
+{
+  "id": "autopunk-data-footnote-writer-vcfj",
+  "name": "Data footnote writer (VCFJ adaptation)",
+  "description": "Document sources and derivations for quantitative claims.",
+  "language": "en",
+  "category": "datajournalism",
+  "origin": "adapted",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "ur-grue (Autopunk Media Skills)",
+  "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/data-journalism/publishing/data-footnote-writer/SKILL.md",
+  "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
+  "attribution": "Adapted from ur-grue (Autopunk Media Skills), Copyright (c) 2026 ur-grue, MIT.",
+  "resources": [],
+  "reviewNotes": "Content reviewed and adapted; exact nested rights notices and practical validation remain pending. Not enabled in MCP.",
+  "modificationNotes": "VCFJ added editorial safeguards and, where needed, corrected misleading worked examples. Do not invent publication dates, URLs, source details or explanations for numerical discrepancies. Recalculate derived figures from unrounded inputs; flag discrepancies for correction in article copy rather than rationalizing them. Mark missing provenance explicitly and retain material caveats in the main article. Removed the upstream evaluation score from the adapted skill, marked it pending and fixed relative links for the VCFJ layout.",
+  "adaptedFrom": "autopunk-data-footnote-writer"
+}
