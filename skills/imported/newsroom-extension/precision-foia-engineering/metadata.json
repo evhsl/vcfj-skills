@@ -1,0 +1,16 @@
+{
+  "id": "newsroom-precision-foia-engineering",
+  "name": "Precision FOIA engineering",
+  "description": "Draft narrowly scoped public-records requests and track responses.",
+  "language": "en",
+  "category": "public-records",
+  "origin": "imported",
+  "license": "Unlicense",
+  "reviewStatus": "pending",
+  "author": "Newsroom Extension contributors (ehurrn)",
+  "sourceUrl": "https://github.com/ehurrn/newsroom-extension/blob/45ad3c145e8320697102265214ed2eba8b489c32/skills/investigative-journalist/precision-foia-engineering.md",
+  "sourceCommit": "45ad3c145e8320697102265214ed2eba8b489c32",
+  "attribution": "Original work by Newsroom Extension contributors, maintained at github.com/ehurrn/newsroom-extension; redistributed under the Unlicense.",
+  "resources": [],
+  "reviewNotes": "Original reference repackaged as SKILL.md, text unchanged. US-specific original. Verify current statutes, working-day rules, deadlines and exemptions independently; do not treat denial or delay as evidence of misconduct. No automatic submission. Functional review pending."
+}
