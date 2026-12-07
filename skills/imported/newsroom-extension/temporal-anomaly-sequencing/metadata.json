@@ -1,0 +1,16 @@
+{
+  "id": "newsroom-temporal-anomaly-sequencing",
+  "name": "Temporal anomaly sequencing",
+  "description": "Build documented timelines and compare event intervals with appropriate baselines.",
+  "language": "en",
+  "category": "datajournalism",
+  "origin": "imported",
+  "license": "Unlicense",
+  "reviewStatus": "pending",
+  "author": "Newsroom Extension contributors (ehurrn)",
+  "sourceUrl": "https://github.com/ehurrn/newsroom-extension/blob/45ad3c145e8320697102265214ed2eba8b489c32/skills/investigative-journalist/temporal-anomaly-sequencing.md",
+  "sourceCommit": "45ad3c145e8320697102265214ed2eba8b489c32",
+  "attribution": "Original work by Newsroom Extension contributors, maintained at github.com/ehurrn/newsroom-extension; redistributed under the Unlicense.",
+  "resources": [],
+  "reviewNotes": "Original reference repackaged as SKILL.md, text unchanged. Thresholds and numerical examples in the original are inconsistent or unsupported. Recalculate all intervals and compare with validated jurisdiction-specific baselines. Timing alone does not establish misconduct. Functional review pending."
+}
