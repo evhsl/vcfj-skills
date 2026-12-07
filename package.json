@@ -9,7 +9,10 @@
   "scripts": {
     "build": "tsc",
     "start": "node dist/server.js",
-    "test": "npm run build && node --test dist/registry.test.js"
+    "test": "node --test scripts/catalog.test.mjs && npm run build && node --test dist/registry.test.js",
+    "discover": "node scripts/discover.mjs",
+    "catalog": "node scripts/generate-catalog.mjs",
+    "catalog:check": "node scripts/generate-catalog.mjs --check"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
