@@ -1,0 +1,51 @@
+{
+  "id": "agentic-track-investigation",
+  "name": "Track investigation",
+  "description": "Maintain reproducible case files, verify hypotheses and document evidence and editorial decisions.",
+  "language": "en",
+  "category": "investigation",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Emma Bingham and Ian Clester",
+  "sourceUrl": "https://github.com/emmapbingham/agentic-newsroom/blob/3c044439f5c53edd90a5cb903edcd94d2a9177dc/.claude/skills/track-investigation/SKILL.md",
+  "sourceCommit": "3c044439f5c53edd90a5cb903edcd94d2a9177dc",
+  "attribution": "Copyright (c) 2026 Emma Bingham and Ian Clester. Original skill, redistributed under MIT.",
+  "resources": [
+    {
+      "path": "reference/templates.md",
+      "blob": "aaa954e99879fcbf345f295fe0db74f56356b879",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "reference/verification.md",
+      "blob": "794b036bb9f4d3a23eb7b07a6027fffbebbb9ff7",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "reference/prior-art.md",
+      "blob": "6bc758f91c1760b45226ae25973079c4587bb5b3",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "reference/closeout.md",
+      "blob": "080a02f455387a9cfc976feb8a4c2d2e16b0dac0",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "reference/data-layers.md",
+      "blob": "18f1a6037f5b35e1e9943e11609cc7ccd5a7d222",
+      "kind": "reference",
+      "reviewed": true
+    }
+  ],
+  "dependencies": [
+    "agentic-fish-for-leads",
+    "agentic-sweep-for-screens"
+  ],
+  "reviewNotes": "Redistribution reviewed; pending functional integration. Keep case files private, use read-only source access, require human sign-off before contact or publication, and do not equate absence of refutation with certainty. Explicit authorization for paid agent fan-out."
+}
