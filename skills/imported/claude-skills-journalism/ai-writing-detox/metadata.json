@@ -1,0 +1,29 @@
+{
+  "id": "amditis-ai-writing-detox",
+  "name": "AI writing detox",
+  "description": "Review AI-assisted prose for generic phrasing, clarity and specificity.",
+  "language": "en",
+  "category": "editorial",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Joe Amditis",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/journalism-core/skills/ai-writing-detox/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+  "resources": [
+    {
+      "path": "references/simplified-technical-english.md",
+      "blob": "a615fadc509729ae8a3adff919338dfd3f17b651",
+      "kind": "reference",
+      "reviewed": false
+    },
+    {
+      "path": "references/slop-era-principles.md",
+      "blob": "481f7e30dc93ecfccee3eb8529d272e444e229d7",
+      "kind": "reference",
+      "reviewed": false
+    }
+  ],
+  "reviewNotes": "Style heuristics only, not AI detection. Preserve factual meaning, necessary qualifiers and quotes; adapt to language and house style. Full content and functional validation pending."
+}

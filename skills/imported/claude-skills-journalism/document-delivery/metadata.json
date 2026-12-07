@@ -1,0 +1,16 @@
+{
+  "id": "amditis-document-delivery",
+  "name": "Document delivery",
+  "description": "Prepare, inspect and deliver documents with verified version and access scope.",
+  "language": "en",
+  "category": "editorial",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Joe Amditis",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/newsroom-agent-ops/skills/document-delivery/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Separate drafting and delivery authority; confirm recipients and access, never broaden sharing or claim receipt without evidence. Full content and functional validation pending."
+}
