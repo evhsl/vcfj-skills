@@ -1,0 +1,71 @@
+{
+  "id": "amditis-source-verification",
+  "name": "Source verification",
+  "description": "Verify claims, documents and media with SIFT, independent evidence and a durable verification trail.",
+  "language": "en",
+  "category": "verification",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Joe Amditis",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/journalism-core/skills/source-verification/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT. The SIFT method is credited to Mike Caulfield.",
+  "resources": [
+    {
+      "path": "references/source-credibility.md",
+      "blob": "c6f9f69bf7853f9fd136404813a13d1f5b7c933f",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "references/social-accounts.md",
+      "blob": "2df967b1b929cfbb34eff1dd223f93d9947dc507",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "references/images.md",
+      "blob": "e8067d1bbd8702bb0168aa5a1b538d68b4fb290d",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "references/video.md",
+      "blob": "a83e885b0568c9869a60824cc900cee24c9864fc",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "references/synthetic-media.md",
+      "blob": "5e596f35da75824d62739a13f677ea61134a19d6",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "references/documents.md",
+      "blob": "bff10509b8bf9cef41eb87ab7c65b2cf87718e9c",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "references/verification-trail-and-archiving.md",
+      "blob": "a18759fcb1d89cf77245239bdc66aff554d8c953",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "references/interviews.md",
+      "blob": "62bfbb551ce87f00458df20c3426fe9ba01aaca4",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "references/resources.md",
+      "blob": "d21bc5a421d34babb1a2dc7ca41c3e7f529d41e3",
+      "kind": "reference",
+      "reviewed": true
+    }
+  ],
+  "reviewNotes": "Original files unchanged. Verify tool availability and current standards independently; metadata, visual artifacts, account age and detector outputs are not proof. Do not identify private people via face search, collect irrelevant personal details or upload confidential files or URLs. Obtain authorization before external contact or archiving. Functional validation pending."
+}
