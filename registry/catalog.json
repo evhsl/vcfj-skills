@@ -108,6 +108,74 @@
       ]
     },
     {
+      "id": "amditis-data-journalism",
+      "name": "Data journalism",
+      "description": "Acquire, clean, analyze, verify and visualize data with reproducible reporting methodology.",
+      "language": "en",
+      "category": "datajournalism",
+      "origin": "adapted",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/journalism-core/skills/data-journalism/SKILL.md",
+      "author": "Joe Amditis",
+      "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+      "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+      "path": "skills/imported/claude-skills-journalism/data-journalism/SKILL.md",
+      "sha256": "c9f4e0afcce335cd31ede7d55e46d9604c84d9f6528199a36560141cb0a9799a",
+      "resources": [
+        {
+          "id": "references/cleaning-and-validation.md",
+          "path": "skills/imported/claude-skills-journalism/data-journalism/references/cleaning-and-validation.md",
+          "kind": "reference",
+          "sha256": "142f3dbf42c5676f62782c44cfa18bcf983ce16181c2112db1090353feae2962",
+          "size": 7871
+        },
+        {
+          "id": "references/data-acquisition.md",
+          "path": "skills/imported/claude-skills-journalism/data-journalism/references/data-acquisition.md",
+          "kind": "reference",
+          "sha256": "f4e071bec147abc5792e229e48e30ef381084dc979f1e71c10fb42b9640a30e5",
+          "size": 4504
+        },
+        {
+          "id": "references/geospatial.md",
+          "path": "skills/imported/claude-skills-journalism/data-journalism/references/geospatial.md",
+          "kind": "reference",
+          "sha256": "e64d0dc590ab292b8463318a9ecc560de6709c21f177558d029bd5ccabb98850",
+          "size": 13949
+        },
+        {
+          "id": "references/learning-resources.md",
+          "path": "skills/imported/claude-skills-journalism/data-journalism/references/learning-resources.md",
+          "kind": "reference",
+          "sha256": "41e3ceb59fdc58cb06a7a305a3311bbad9156fb47bad31bbe0b3ebfaf65fbb2d",
+          "size": 1273
+        },
+        {
+          "id": "references/statistics.md",
+          "path": "skills/imported/claude-skills-journalism/data-journalism/references/statistics.md",
+          "kind": "reference",
+          "sha256": "59e7fb2b2ce348e99da27a9abaf2d9f2ac519650216d0a33da2679d6ba32e590",
+          "size": 5060
+        },
+        {
+          "id": "references/story-and-methodology.md",
+          "path": "skills/imported/claude-skills-journalism/data-journalism/references/story-and-methodology.md",
+          "kind": "reference",
+          "sha256": "dff845c7e8e080e587131a067afe53bf491290bbf10670a0fe5b6471a9929c2c",
+          "size": 2144
+        },
+        {
+          "id": "references/visualization.md",
+          "path": "skills/imported/claude-skills-journalism/data-journalism/references/visualization.md",
+          "kind": "reference",
+          "sha256": "7e6a9853792965b035c5087387dbb3333445c1b2ff6fb2a765bce9574ccefe6e",
+          "size": 4826
+        }
+      ],
+      "modificationNotes": "Added VCFJ methodological and safety conditions to the entrypoint. Original 7 reference file(s) unchanged; blob IDs matched pinned source metadata. Static text-only review; no runtime validation of examples."
+    },
+    {
       "id": "amditis-fact-check-workflow",
       "name": "Fact-check workflow",
       "description": "Extract claims, verify primary evidence, document contradictions and corrections.",
@@ -239,6 +307,32 @@
       "path": "skills/imported/claude-skills-journalism/story-pitch/SKILL.md",
       "sha256": "4caeaf7642b1f79202481fd637e1ada4119f16dcaed4bac9da1b376da44f86b6",
       "resources": []
+    },
+    {
+      "id": "newsroom-evidence-grading",
+      "name": "Evidence grading",
+      "description": "Assess source reliability and information credibility separately.",
+      "language": "en",
+      "category": "verification",
+      "origin": "adapted",
+      "license": "Unlicense",
+      "reviewStatus": "approved",
+      "sourceUrl": "https://github.com/ehurrn/newsroom-extension/blob/45ad3c145e8320697102265214ed2eba8b489c32/skills/investigative-journalist/evidence-grading.md",
+      "author": "Newsroom Extension contributors (ehurrn)",
+      "sourceCommit": "45ad3c145e8320697102265214ed2eba8b489c32",
+      "attribution": "Original work by Newsroom Extension contributors, maintained at github.com/ehurrn/newsroom-extension; redistributed under the Unlicense.",
+      "path": "skills/imported/newsroom-extension/evidence-grading/SKILL.md",
+      "sha256": "f7f87647afbf406de3b6463d65738f9a78219ff7f5fcab565e90d0860e6b2733",
+      "resources": [
+        {
+          "id": "schemas/master-file.schema.json",
+          "path": "skills/imported/newsroom-extension/evidence-grading/schemas/master-file.schema.json",
+          "kind": "reference",
+          "sha256": "4178f558c8fd41a64c0f0877cf4de196990c8af781c7e0ead93e5709ec8a533a",
+          "size": 13099
+        }
+      ],
+      "modificationNotes": "Added VCFJ methodological and safety conditions to the entrypoint. Original 1 reference file(s) unchanged; blob IDs matched pinned source metadata. Static text-only review; no runtime validation of examples."
     }
   ]
 }

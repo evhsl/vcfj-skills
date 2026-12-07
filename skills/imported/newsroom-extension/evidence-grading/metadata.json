@@ -4,9 +4,9 @@
   "description": "Assess source reliability and information credibility separately.",
   "language": "en",
   "category": "verification",
-  "origin": "imported",
+  "origin": "adapted",
   "license": "Unlicense",
-  "reviewStatus": "pending",
+  "reviewStatus": "approved",
   "author": "Newsroom Extension contributors (ehurrn)",
   "sourceUrl": "https://github.com/ehurrn/newsroom-extension/blob/45ad3c145e8320697102265214ed2eba8b489c32/skills/investigative-journalist/evidence-grading.md",
   "sourceCommit": "45ad3c145e8320697102265214ed2eba8b489c32",
@@ -19,5 +19,6 @@
       "reviewed": true
     }
   ],
-  "reviewNotes": "Original reference repackaged as a standalone SKILL.md without changing text. Grades are heuristics, not publication clearance. Official filings may contain disputed allegations; independent verification and jurisdiction-specific editorial/legal review remain necessary. Functional testing and catalog activation pending."
+  "reviewNotes": "Static review approved for text-only retrieval. Original reference repackaged as a standalone SKILL.md without changing text. Grades are heuristics, not publication clearance. Official filings may contain disputed allegations; independent verification and jurisdiction-specific editorial/legal review remain necessary. ",
+  "modificationNotes": "Added VCFJ methodological and safety conditions to the entrypoint. Original 1 reference file(s) unchanged; blob IDs matched pinned source metadata. Static text-only review; no runtime validation of examples."
 }
