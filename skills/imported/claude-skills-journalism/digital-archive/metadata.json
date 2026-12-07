@@ -1,0 +1,16 @@
+{
+  "id": "amditis-digital-archive",
+  "name": "Digital archive",
+  "description": "Design a structured documentary archive with classification and provenance.",
+  "language": "en",
+  "category": "research",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Joe Amditis",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/research-toolkit/skills/digital-archive/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Illustrative architecture and incomplete code; do not send confidential records to external AI or cloud stores. Validate extracted quotes against originals, entity links independently and redistribution rights before export. Completeness is not factual verification. Full functional validation pending."
+}
