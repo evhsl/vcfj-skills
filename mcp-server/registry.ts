@@ -16,6 +16,7 @@ const skillSchema = z.object({
   sourceUrl: z.string().url().optional(), author: z.string().optional(),
   sourceCommit: z.string().regex(/^[a-f0-9]{40}$/).optional(),
   attribution: z.string().optional(),
+  modificationNotes:z.string().optional(),
   sha256: z.string().regex(/^[a-f0-9]{64}$/).optional(),
   resources:z.array(resourceSchema).default([])
 }).superRefine((s, ctx) => {
@@ -56,5 +57,5 @@ export async function readResource(skill:Skill,id:string){
   if(!rel||isAbsolute(rel)||rel===".."||rel.startsWith(".."+sep)||rel.split(sep).join("/")!==entry.id) throw Error("Invalid resource path");
   const bytes=await readFile(file);
   if(bytes.length!==entry.size||bytes.length>256000||createHash("sha256").update(bytes).digest("hex")!==entry.sha256) throw Error("Resource integrity failure");
-  return {metadata:entry,content:new TextDecoder("utf-8",{fatal:true}).decode(bytes),execution:"not executed; code requires local review and authorization"};
+  return {metadata:entry,provenance:{author:skill.author,license:skill.license,sourceUrl:skill.sourceUrl,sourceCommit:skill.sourceCommit,attribution:skill.attribution,modificationNotes:skill.modificationNotes},content:new TextDecoder("utf-8",{fatal:true}).decode(bytes),execution:"not executed; code requires local review and authorization"};
 }
