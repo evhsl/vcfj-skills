@@ -13,17 +13,17 @@
     {
       "path": "references/sources.md",
       "kind": "reference",
-      "reviewed": false
+      "reviewed": true
     },
     {
       "path": "templates/dossier.md",
       "kind": "reference",
-      "reviewed": false
+      "reviewed": true
     },
     {
       "path": "scripts/file_archives.py",
       "kind": "code",
-      "reviewed": false
+      "reviewed": true
     }
   ]
 }

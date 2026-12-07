@@ -6,14 +6,14 @@
   "language": "fr",
   "license": "MIT",
   "origin": "original",
-  "reviewStatus": "pending",
+  "reviewStatus": "approved",
   "author": "Evann Hislers / VCFJ Skills",
   "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
   "resources": [
     {
       "path": "references/sources.md",
       "kind": "reference",
-      "reviewed": false
+      "reviewed": true
     }
   ]
 }
