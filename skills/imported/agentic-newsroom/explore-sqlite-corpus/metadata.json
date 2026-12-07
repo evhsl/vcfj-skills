@@ -1,0 +1,21 @@
+{
+  "id": "agentic-explore-sqlite-corpus",
+  "name": "Explore a SQLite corpus",
+  "description": "Create a blank Jupyter notebook for domain-led exploration of a SQLite database.",
+  "language": "en",
+  "category": "datajournalism",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "approved",
+  "author": "Emma Bingham and Ian Clester",
+  "sourceUrl": "https://github.com/emmapbingham/agentic-newsroom/blob/3c044439f5c53edd90a5cb903edcd94d2a9177dc/.claude/skills/explore-sqlite-corpus/SKILL.md",
+  "sourceCommit": "3c044439f5c53edd90a5cb903edcd94d2a9177dc",
+  "attribution": "Copyright (c) 2026 Emma Bingham and Ian Clester. Original skill, redistributed under MIT.",
+  "runtimeRequirements": [
+    "Python",
+    "pandas",
+    "matplotlib",
+    "Jupyter"
+  ],
+  "reviewNotes": "Original standalone instructions reviewed; no bundled scripts required. Notebook execution requires local user approval; functional testing pending."
+}
