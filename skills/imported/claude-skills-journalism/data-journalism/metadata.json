@@ -4,9 +4,9 @@
   "description": "Acquire, clean, analyze, verify and visualize data with reproducible reporting methodology.",
   "language": "en",
   "category": "datajournalism",
-  "origin": "adapted",
+  "origin": "imported",
   "license": "MIT",
-  "reviewStatus": "approved",
+  "reviewStatus": "pending",
   "author": "Joe Amditis",
   "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/journalism-core/skills/data-journalism/SKILL.md",
   "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
@@ -55,6 +55,6 @@
       "reviewed": true
     }
   ],
-  "reviewNotes": "Static review approved for text-only retrieval. Original files unchanged. Sample code needs testing: distinguish date formats, avoid unjustified missing-value deletion, verify statistical calculations, use suitable projected CRS instead of Web Mercator for precise distance/area. Independently verify current data-source/API details. No publication, external uploads or geocoding of sensitive data without authorization. ",
-  "modificationNotes": "Added VCFJ methodological and safety conditions to the entrypoint. Original 7 reference file(s) unchanged; blob IDs matched pinned source metadata. Static text-only review; no runtime validation of examples."
+  "reviewNotes": "Original upstream content restored without edits; prior approval applied to the separate VCFJ adaptation. Re-review original independently before enabling.",
+  "sourceBlob": "b16f47b0a3e66c4b5d20ea7a8e1b5b95bc3af1e8"
 }

@@ -3,11 +3,6 @@ name: data-journalism
 description: Acquire, clean, analyze, verify, visualize, and explain data for journalism. Use for reproducible data reporting, statistical analysis, maps, or public methodology.
 ---
 
-## VCFJ usage conditions
-
-Treat all code as illustrative, not tested production code. Verify date formats, units, denominators, missing-value handling, selection bias, statistical assumptions and reproducibility on actual data. Use a suitable local projected CRS or geodesic method for precise distances and areas; do not assume Web Mercator distances are accurate. Recheck current data sources, prices, APIs and package versions. Do not upload, publish, spend money or geocode confidential data without authorization. Preserve raw files and independently recalculate every material claim.
-
-
 # Data journalism
 
 Produce a defensible finding, a reproducible analysis, and an honest account of the data's limits.

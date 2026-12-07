@@ -3,11 +3,6 @@ name: interview-prep
 description: Interview preparation and recording-consent law. Use for research, question frameworks, one-party or all-party consent rules.
 ---
 
-## VCFJ usage conditions
-
-Use the question frameworks as editorial guidance. The US recording-law discussion is historical and jurisdiction-specific, not authoritative legal advice. Verify current local law and newsroom policy before recording; request explicit consent before recording begins and confirm it on the recording where appropriate. Agree attribution and confidentiality terms before disclosure; do not treat off-record information as automatically usable. Research only information necessary for the legitimate reporting question, avoiding irrelevant personal details. Do not contact sources or upload recordings without authorization. Never infer deception from body language, and distinguish contradictions from proof of dishonesty. For vulnerable interviewees, prioritize safety and informed consent.
-
-
 # Interview preparation
 
 Interviews fail in the preparation, not the conversation. This skill covers pre-interview research, question design, logistics, and follow-up.

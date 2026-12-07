@@ -1,0 +1,18 @@
+{
+  "id": "amditis-interview-prep-vcfj",
+  "name": "Interview preparation (VCFJ adaptation)",
+  "description": "Prepare interview questions, logistics, consent and follow-up.",
+  "language": "en",
+  "category": "editorial",
+  "origin": "adapted",
+  "license": "MIT",
+  "reviewStatus": "approved",
+  "author": "Joe Amditis",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/journalism-core/skills/interview-prep/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Copyright (c) 2025 Joe Amditis. Adapted by VCFJ under MIT.",
+  "resources": [],
+  "reviewNotes": "Static review approved for text-only retrieval. US recording-law guidance requires current jurisdiction-specific verification. Limit background research to relevant public professional information; protect sources and agree attribution before disclosure. Root license and third-party notices reviewed; ",
+  "modificationNotes": "Added VCFJ usage conditions to qualify original guidance; preserved original text and attribution. Static review for text-only retrieval, not behavioral validation.",
+  "adaptedFrom": "amditis-interview-prep"
+}

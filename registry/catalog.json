@@ -108,8 +108,8 @@
       ]
     },
     {
-      "id": "amditis-data-journalism",
-      "name": "Data journalism",
+      "id": "amditis-data-journalism-vcfj",
+      "name": "Data journalism (VCFJ adaptation)",
       "description": "Acquire, clean, analyze, verify and visualize data with reproducible reporting methodology.",
       "language": "en",
       "category": "datajournalism",
@@ -119,55 +119,55 @@
       "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/journalism-core/skills/data-journalism/SKILL.md",
       "author": "Joe Amditis",
       "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
-      "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
-      "path": "skills/imported/claude-skills-journalism/data-journalism/SKILL.md",
+      "attribution": "Copyright (c) 2025 Joe Amditis. Adapted by VCFJ under MIT.",
+      "path": "skills/adapted/en/amditis-data-journalism-vcfj/SKILL.md",
       "sha256": "c9f4e0afcce335cd31ede7d55e46d9604c84d9f6528199a36560141cb0a9799a",
       "resources": [
         {
           "id": "references/cleaning-and-validation.md",
-          "path": "skills/imported/claude-skills-journalism/data-journalism/references/cleaning-and-validation.md",
+          "path": "skills/adapted/en/amditis-data-journalism-vcfj/references/cleaning-and-validation.md",
           "kind": "reference",
           "sha256": "142f3dbf42c5676f62782c44cfa18bcf983ce16181c2112db1090353feae2962",
           "size": 7871
         },
         {
           "id": "references/data-acquisition.md",
-          "path": "skills/imported/claude-skills-journalism/data-journalism/references/data-acquisition.md",
+          "path": "skills/adapted/en/amditis-data-journalism-vcfj/references/data-acquisition.md",
           "kind": "reference",
           "sha256": "f4e071bec147abc5792e229e48e30ef381084dc979f1e71c10fb42b9640a30e5",
           "size": 4504
         },
         {
           "id": "references/geospatial.md",
-          "path": "skills/imported/claude-skills-journalism/data-journalism/references/geospatial.md",
+          "path": "skills/adapted/en/amditis-data-journalism-vcfj/references/geospatial.md",
           "kind": "reference",
           "sha256": "e64d0dc590ab292b8463318a9ecc560de6709c21f177558d029bd5ccabb98850",
           "size": 13949
         },
         {
           "id": "references/learning-resources.md",
-          "path": "skills/imported/claude-skills-journalism/data-journalism/references/learning-resources.md",
+          "path": "skills/adapted/en/amditis-data-journalism-vcfj/references/learning-resources.md",
           "kind": "reference",
           "sha256": "41e3ceb59fdc58cb06a7a305a3311bbad9156fb47bad31bbe0b3ebfaf65fbb2d",
           "size": 1273
         },
         {
           "id": "references/statistics.md",
-          "path": "skills/imported/claude-skills-journalism/data-journalism/references/statistics.md",
+          "path": "skills/adapted/en/amditis-data-journalism-vcfj/references/statistics.md",
           "kind": "reference",
           "sha256": "59e7fb2b2ce348e99da27a9abaf2d9f2ac519650216d0a33da2679d6ba32e590",
           "size": 5060
         },
         {
           "id": "references/story-and-methodology.md",
-          "path": "skills/imported/claude-skills-journalism/data-journalism/references/story-and-methodology.md",
+          "path": "skills/adapted/en/amditis-data-journalism-vcfj/references/story-and-methodology.md",
           "kind": "reference",
           "sha256": "dff845c7e8e080e587131a067afe53bf491290bbf10670a0fe5b6471a9929c2c",
           "size": 2144
         },
         {
           "id": "references/visualization.md",
-          "path": "skills/imported/claude-skills-journalism/data-journalism/references/visualization.md",
+          "path": "skills/adapted/en/amditis-data-journalism-vcfj/references/visualization.md",
           "kind": "reference",
           "sha256": "7e6a9853792965b035c5087387dbb3333445c1b2ff6fb2a765bce9574ccefe6e",
           "size": 4826
@@ -193,8 +193,8 @@
       "resources": []
     },
     {
-      "id": "amditis-interview-prep",
-      "name": "Interview preparation",
+      "id": "amditis-interview-prep-vcfj",
+      "name": "Interview preparation (VCFJ adaptation)",
       "description": "Prepare interview questions, logistics, consent and follow-up.",
       "language": "en",
       "category": "editorial",
@@ -204,8 +204,8 @@
       "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/journalism-core/skills/interview-prep/SKILL.md",
       "author": "Joe Amditis",
       "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
-      "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
-      "path": "skills/imported/claude-skills-journalism/interview-prep/SKILL.md",
+      "attribution": "Copyright (c) 2025 Joe Amditis. Adapted by VCFJ under MIT.",
+      "path": "skills/adapted/en/amditis-interview-prep-vcfj/SKILL.md",
       "sha256": "3187a90b9ca8335dd3aeb6783ef0d6d93fac29f0756277bbbd3f26ccac0598cc",
       "resources": [],
       "modificationNotes": "Added VCFJ usage conditions to qualify original guidance; preserved original text and attribution. Static review for text-only retrieval, not behavioral validation."
@@ -228,8 +228,8 @@
       "resources": []
     },
     {
-      "id": "amditis-source-verification",
-      "name": "Source verification",
+      "id": "amditis-source-verification-vcfj",
+      "name": "Source verification (VCFJ adaptation)",
       "description": "Verify claims, documents and media with SIFT, independent evidence and a durable verification trail.",
       "language": "en",
       "category": "verification",
@@ -239,69 +239,69 @@
       "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/journalism-core/skills/source-verification/SKILL.md",
       "author": "Joe Amditis",
       "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
-      "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT. The SIFT method is credited to Mike Caulfield.",
-      "path": "skills/imported/claude-skills-journalism/source-verification/SKILL.md",
+      "attribution": "Copyright (c) 2025 Joe Amditis. Adapted by VCFJ under MIT. The SIFT method is credited to Mike Caulfield.",
+      "path": "skills/adapted/en/amditis-source-verification-vcfj/SKILL.md",
       "sha256": "090e0b5459e1c7eddeb335d643b4c6c13ec0629a2d750511f46125e90986f002",
       "resources": [
         {
           "id": "references/documents.md",
-          "path": "skills/imported/claude-skills-journalism/source-verification/references/documents.md",
+          "path": "skills/adapted/en/amditis-source-verification-vcfj/references/documents.md",
           "kind": "reference",
           "sha256": "858685d764f0434cd7a7d0a59f6da216575a2ebe9c1fdc4eb10084285b42eae0",
           "size": 759
         },
         {
           "id": "references/images.md",
-          "path": "skills/imported/claude-skills-journalism/source-verification/references/images.md",
+          "path": "skills/adapted/en/amditis-source-verification-vcfj/references/images.md",
           "kind": "reference",
           "sha256": "dcb215a4b432ac5477dfa2e61a7107cfc310d6f2c33c78671f2686a70f90e01b",
           "size": 937
         },
         {
           "id": "references/interviews.md",
-          "path": "skills/imported/claude-skills-journalism/source-verification/references/interviews.md",
+          "path": "skills/adapted/en/amditis-source-verification-vcfj/references/interviews.md",
           "kind": "reference",
           "sha256": "bd50b7776e77f2ab869f92daa6ffbf66301fdb9f67652d32de1ed0dbc30af073",
           "size": 1613
         },
         {
           "id": "references/resources.md",
-          "path": "skills/imported/claude-skills-journalism/source-verification/references/resources.md",
+          "path": "skills/adapted/en/amditis-source-verification-vcfj/references/resources.md",
           "kind": "reference",
           "sha256": "7564b11219d4cf14356bb4307a3db394131e74fd613dd0606aeba65694772930",
           "size": 2593
         },
         {
           "id": "references/social-accounts.md",
-          "path": "skills/imported/claude-skills-journalism/source-verification/references/social-accounts.md",
+          "path": "skills/adapted/en/amditis-source-verification-vcfj/references/social-accounts.md",
           "kind": "reference",
           "sha256": "9cd09352eddc5cf39ea6b1396ef61d033b3b6667906c67433cdb764b74f5ddbc",
           "size": 1108
         },
         {
           "id": "references/source-credibility.md",
-          "path": "skills/imported/claude-skills-journalism/source-verification/references/source-credibility.md",
+          "path": "skills/adapted/en/amditis-source-verification-vcfj/references/source-credibility.md",
           "kind": "reference",
           "sha256": "b08fbbfda3646fc96178c26c0c82caf33199de12c4c9d6d4f78b25dc1bea6c0d",
           "size": 1154
         },
         {
           "id": "references/synthetic-media.md",
-          "path": "skills/imported/claude-skills-journalism/source-verification/references/synthetic-media.md",
+          "path": "skills/adapted/en/amditis-source-verification-vcfj/references/synthetic-media.md",
           "kind": "reference",
           "sha256": "363ed5bb5cae599cc5460323b10dd67de1b4151514afcb0c3f992c0fee1cac82",
           "size": 6709
         },
         {
           "id": "references/verification-trail-and-archiving.md",
-          "path": "skills/imported/claude-skills-journalism/source-verification/references/verification-trail-and-archiving.md",
+          "path": "skills/adapted/en/amditis-source-verification-vcfj/references/verification-trail-and-archiving.md",
           "kind": "reference",
           "sha256": "45db2c50aa2dc7cfa8c9f4f6ba16390e5c9612887d53660169c12a826722d43c",
           "size": 4560
         },
         {
           "id": "references/video.md",
-          "path": "skills/imported/claude-skills-journalism/source-verification/references/video.md",
+          "path": "skills/adapted/en/amditis-source-verification-vcfj/references/video.md",
           "kind": "reference",
           "sha256": "946f7af5cae0567e3116fcc01346ea9610466907e482854175c4e3f9b2885646",
           "size": 800

@@ -1,0 +1,61 @@
+{
+  "id": "amditis-data-journalism-vcfj",
+  "name": "Data journalism (VCFJ adaptation)",
+  "description": "Acquire, clean, analyze, verify and visualize data with reproducible reporting methodology.",
+  "language": "en",
+  "category": "datajournalism",
+  "origin": "adapted",
+  "license": "MIT",
+  "reviewStatus": "approved",
+  "author": "Joe Amditis",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/journalism-core/skills/data-journalism/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Copyright (c) 2025 Joe Amditis. Adapted by VCFJ under MIT.",
+  "resources": [
+    {
+      "path": "references/story-and-methodology.md",
+      "blob": "35d59a1ff0351b2e23ef2046c1150a17864487f4",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "references/data-acquisition.md",
+      "blob": "c23694169325afbd2c301dc9f761797d38be3e20",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "references/cleaning-and-validation.md",
+      "blob": "fdaa8585e6331f037e70003e8a632fccc74c13a1",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "references/statistics.md",
+      "blob": "9abf16e57d05b05e9ad7b6a6932126b25ba41092",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "references/visualization.md",
+      "blob": "6e1bf6a84f4b9e99ea15b0d05faa2d51f3b9ed68",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "references/geospatial.md",
+      "blob": "d573e321c41185e5644f8bea87e4c37c7bf2ea69",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "references/learning-resources.md",
+      "blob": "4229efce1a147db7abdee3f624e6fbcdb2a7e826",
+      "kind": "reference",
+      "reviewed": true
+    }
+  ],
+  "reviewNotes": "Static review approved for text-only retrieval. Original files unchanged. Sample code needs testing: distinguish date formats, avoid unjustified missing-value deletion, verify statistical calculations, use suitable projected CRS instead of Web Mercator for precise distance/area. Independently verify current data-source/API details. No publication, external uploads or geocoding of sensitive data without authorization. ",
+  "modificationNotes": "Added VCFJ methodological and safety conditions to the entrypoint. Original 7 reference file(s) unchanged; blob IDs matched pinned source metadata. Static text-only review; no runtime validation of examples.",
+  "adaptedFrom": "amditis-data-journalism"
+}
