@@ -1,0 +1,19 @@
+{
+  "id": "immobilier-dvf",
+  "name": "Analyser les transactions DVF",
+  "description": "Étudier les mutations autour d'une adresse ou dans une commune à partir des fichiers DVF publics.",
+  "category": "documentation",
+  "language": "fr",
+  "license": "MIT",
+  "origin": "original",
+  "reviewStatus": "pending",
+  "author": "Evann Hislers / VCFJ Skills",
+  "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
+  "resources": [
+    {
+      "path": "references/sources.md",
+      "kind": "reference",
+      "reviewed": false
+    }
+  ]
+}

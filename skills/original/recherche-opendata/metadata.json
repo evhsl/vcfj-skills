@@ -1,0 +1,19 @@
+{
+  "id": "recherche-opendata",
+  "name": "Chercher et qualifier des données ouvertes",
+  "description": "Trouver, télécharger et évaluer des données publiques françaises, européennes et locales pour une enquête.",
+  "category": "documentation",
+  "language": "fr",
+  "license": "MIT",
+  "origin": "original",
+  "reviewStatus": "pending",
+  "author": "Evann Hislers / VCFJ Skills",
+  "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
+  "resources": [
+    {
+      "path": "references/sources.md",
+      "kind": "reference",
+      "reviewed": false
+    }
+  ]
+}

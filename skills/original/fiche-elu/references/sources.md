@@ -1,0 +1,4 @@
+- [Répertoire national des élus](https://www.data.gouv.fr/datasets/repertoire-national-des-elus-1) — fichiers et date de situation. Vérifier la fraîcheur auprès de la collectivité si le mandat a changé.
+- [HATVP, données ouvertes](https://www.hatvp.fr/open-data/) — liste CSV et déclarations ouvertes XML, Licence Ouverte Etalab. Utiliser uniquement les déclarations publiées et documenter les limites d'accès.
+- [Votes de l'Assemblée nationale](https://data.assemblee-nationale.fr/travaux-parlementaires/votes) et [open data du Sénat](https://data.senat.fr/) — fichiers institutionnels par fonds ; pour chaque scrutin confirmer le résultat et la couverture nominative sur le site de la chambre. Pour un élu local, préférer les procès-verbaux et actes versionnés.
+- Les téléchargements documentés évitent de requêter chaque élu. Vérifier format, conditions et fréquence de rafraîchissement avant automatisation.
