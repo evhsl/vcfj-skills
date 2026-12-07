@@ -1,0 +1,16 @@
+{
+  "id": "amditis-interview-transcription",
+  "name": "Interview transcription",
+  "description": "Transcribe recordings locally, organize transcripts and verify timestamped quotations.",
+  "language": "en",
+  "category": "reporting",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Joe Amditis",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/journalism-core/skills/interview-transcription/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Original examples require correction before use: verify_quote is a placeholder that marks quotes verified without listening; never use it as an actual verification function. Speaker labels require manual confirmation; avoid command-line exposure of tokens, use local processing for confidential sources, verify current dependencies and applicable consent law. Functional validation pending."
+}
