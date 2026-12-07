@@ -193,6 +193,24 @@
       "resources": []
     },
     {
+      "id": "amditis-interview-prep",
+      "name": "Interview preparation",
+      "description": "Prepare interview questions, logistics, consent and follow-up.",
+      "language": "en",
+      "category": "editorial",
+      "origin": "adapted",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/journalism-core/skills/interview-prep/SKILL.md",
+      "author": "Joe Amditis",
+      "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+      "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+      "path": "skills/imported/claude-skills-journalism/interview-prep/SKILL.md",
+      "sha256": "3187a90b9ca8335dd3aeb6783ef0d6d93fac29f0756277bbbd3f26ccac0598cc",
+      "resources": [],
+      "modificationNotes": "Added VCFJ usage conditions to qualify original guidance; preserved original text and attribution. Static review for text-only retrieval, not behavioral validation."
+    },
+    {
       "id": "amditis-record-reconciliation",
       "name": "Record reconciliation",
       "description": "Resolve duplicate or conflicting newsroom records using stable IDs and verified evidence.",
@@ -307,6 +325,24 @@
       "path": "skills/imported/claude-skills-journalism/story-pitch/SKILL.md",
       "sha256": "4caeaf7642b1f79202481fd637e1ada4119f16dcaed4bac9da1b376da44f86b6",
       "resources": []
+    },
+    {
+      "id": "newsroom-copy-review",
+      "name": "Copy review",
+      "description": "Review editorial copy for readability, accessibility, metadata and style without changing facts.",
+      "language": "en",
+      "category": "editorial",
+      "origin": "adapted",
+      "license": "Unlicense",
+      "reviewStatus": "approved",
+      "sourceUrl": "https://github.com/ehurrn/newsroom-extension/blob/45ad3c145e8320697102265214ed2eba8b489c32/skills/copy-review/SKILL.md",
+      "author": "Newsroom Extension contributors (ehurrn)",
+      "sourceCommit": "45ad3c145e8320697102265214ed2eba8b489c32",
+      "attribution": "Original work by Newsroom Extension contributors, maintained at github.com/ehurrn/newsroom-extension; redistributed under the Unlicense.",
+      "path": "skills/imported/newsroom-extension/copy-review/SKILL.md",
+      "sha256": "8e0a12ae0c98b0318af489766d182be65c5ab17177ce593d05b575aa20ee2dc0",
+      "resources": [],
+      "modificationNotes": "Added VCFJ usage conditions to qualify original guidance; preserved original text and attribution. Static review for text-only retrieval, not behavioral validation."
     },
     {
       "id": "newsroom-evidence-grading",
