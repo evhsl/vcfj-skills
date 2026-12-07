@@ -657,14 +657,28 @@
       "author": "Evann Hislers / VCFJ Skills",
       "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
       "path": "skills/original/recherche-legifrance/SKILL.md",
-      "sha256": "ef71708fb5cccbfe4a2ada1eaf77ee30008f4566c204cf55d761d842d4e3c0f9",
+      "sha256": "bd38f314db5d4f9429f2234f6de3f441ba3dd9d58722e6ddc644573656d1c009",
       "resources": [
+        {
+          "id": "examples/crpa-extraction.md",
+          "path": "skills/original/recherche-legifrance/examples/crpa-extraction.md",
+          "kind": "reference",
+          "sha256": "f1a52eef9c1df02254ed8efec1eec4b8a89fdca6aa079d49d56c50c18eb5d941",
+          "size": 3487
+        },
         {
           "id": "references/sources.md",
           "path": "skills/original/recherche-legifrance/references/sources.md",
           "kind": "reference",
           "sha256": "5e8606ef0aa102550b0d58a386cb0da66bd85406ea6c817515e6911466825876",
           "size": 913
+        },
+        {
+          "id": "templates/releve-juridique.md",
+          "path": "skills/original/recherche-legifrance/templates/releve-juridique.md",
+          "kind": "reference",
+          "sha256": "65e24b94174d18a84aa3beaefae6e2eeddf8abd4a89dd2fb7da1712843b934c7",
+          "size": 872
         }
       ]
     },
