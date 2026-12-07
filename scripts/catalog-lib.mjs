@@ -1,5 +1,6 @@
 import { readFile, readdir, realpath } from 'node:fs/promises';
 import { resolve, relative, sep, isAbsolute, dirname } from 'node:path';
+import { safePath,gitBlobHash } from './import-lib.mjs';
 import { createHash } from 'node:crypto';
 export const sha256 = content=>createHash('sha256').update(content).digest('hex');
 export function safeRelative(base,file){
@@ -48,11 +49,31 @@ export async function buildCatalog(root){
       safeRelative(base,license);
       if(!(await readFile(license,'utf8')).trim()) throw Error('Empty license: '+m.id);
     }
+    const resources=[];
+    const seen=new Set();
+    if(m.resources!==undefined&&!Array.isArray(m.resources)) throw Error('Invalid resources');
+    for(const entry of m.resources??[]){
+      const rel=safePath(entry.path);
+      if(!/\.(md|txt|json|csv|yaml|yml|py|sql)$/i.test(rel)||['metadata.json','skill.md','license'].includes(rel.toLowerCase())) throw Error('Invalid resource path');
+      if(seen.has(rel.toLowerCase())||entry.reviewed!==true) throw Error('Duplicate or unreviewed resource');
+      seen.add(rel.toLowerCase());
+      const kind=/\.(py|sql)$/i.test(rel)?'code':'reference';
+      if(entry.kind!==kind) throw Error('Invalid resource kind');
+      const resource=await realpath(resolve(dirname(file),rel));
+      safeRelative(dirname(file),resource);
+      const bytes=await readFile(resource);
+      if(!bytes.length||bytes.length>256000) throw Error('Invalid resource size');
+      const decoded=new TextDecoder('utf-8',{fatal:true}).decode(bytes);
+      if(decoded.includes('\0')||decoded.startsWith('version https://git-lfs.github.com/spec/v1')) throw Error('Invalid resource content');
+      if(m.origin==='imported'&&gitBlobHash(bytes)!==entry.blob) throw Error('Resource blob mismatch');
+      resources.push({id:rel,path:'skills/'+safeRelative(base,resource),kind,sha256:sha256(bytes),size:bytes.length});
+    }
+    resources.sort((a,b)=>a.id.localeCompare(b.id));
     const digest=sha256(body);
     if(hashes.has(digest)) duplicates.push([hashes.get(digest),m.id]);
     else hashes.set(digest,m.id);
     const {id,name,description,language,category,origin,license,reviewStatus,sourceUrl,author,sourceCommit,attribution}=m;
-    skills.push({id,name,description,language,category,origin,license,reviewStatus,sourceUrl,author,sourceCommit,attribution,path,sha256:digest});
+    skills.push({id,name,description,language,category,origin,license,reviewStatus,sourceUrl,author,sourceCommit,attribution,path,sha256:digest,resources});
   }
   skills.sort((a,b)=>a.id.localeCompare(b.id));
   return {catalog:{schemaVersion:1,skills},duplicates};
