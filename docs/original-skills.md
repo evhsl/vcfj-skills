@@ -34,4 +34,4 @@ Les API nécessitant un compte et les traitements de données massifs n'ont pas 
 
 ## Contrôles sur chaque pull request
 
-Le workflow de validation lance les tests Python hors ligne, avec FFprobe disponible pour le test de collecte de médias. Le test d’intégration de `npm test` démarre le serveur MCP local via stdio et vérifie la recherche d’un skill, la lecture de ses instructions, l’inventaire et la lecture de ses ressources. Le code est récupéré sous forme de texte. Les tests ne soumettent aucune capture et ne nécessitent aucune clé d’API.
+Le workflow de validation lance les tests Python hors ligne, avec FFprobe disponible pour le test de collecte de médias. Le test d’intégration de `npm test` démarre le serveur MCP local via stdio et vérifie le catalogue des créations originales, compare les instructions et les ressources approuvées aux fichiers du dépôt, puis contrôle que les outils refusent l’accès aux skills en attente et à leurs ressources. Le code est récupéré sous forme de texte. Les tests ne soumettent aucune capture et ne nécessitent aucune clé d’API.
