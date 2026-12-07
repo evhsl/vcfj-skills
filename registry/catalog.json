@@ -338,14 +338,35 @@
       "author": "Evann Hislers / VCFJ Skills",
       "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
       "path": "skills/original/budget-collectivite/SKILL.md",
-      "sha256": "5fff4ddaa69fd5b4fcfdebc1d02ad3de7b04d7d4e8fc00515657626eac7e1459",
+      "sha256": "7aeb8471014abadc39d769c59c8841740f83f9687c43878fcedf1a77804e289d",
       "resources": [
+        {
+          "id": "examples/paris-chapitre-012.csv",
+          "path": "skills/original/budget-collectivite/examples/paris-chapitre-012.csv",
+          "kind": "reference",
+          "sha256": "d53052a00faccdd19fa84e6752a7eaffaf5897c37982201f7643b1776e6d4575",
+          "size": 267
+        },
+        {
+          "id": "examples/paris-chapitre-012.md",
+          "path": "skills/original/budget-collectivite/examples/paris-chapitre-012.md",
+          "kind": "reference",
+          "sha256": "91cc4130c2b98b722affa1e1e7aa3fb988cbec6a3f78eb997ca182f3a8753792",
+          "size": 2868
+        },
         {
           "id": "references/sources.md",
           "path": "skills/original/budget-collectivite/references/sources.md",
           "kind": "reference",
           "sha256": "5344dd5df06aafcb51e6b5d1b819cf9175289912bc36b751a059375336cad20e",
           "size": 669
+        },
+        {
+          "id": "templates/comparaison.md",
+          "path": "skills/original/budget-collectivite/templates/comparaison.md",
+          "kind": "reference",
+          "sha256": "4e81c584537fae30361c22d41f7adcf60ed52949cefb8b709a0ebc6ed9bbbf2b",
+          "size": 996
         }
       ]
     },
