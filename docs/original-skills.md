@@ -16,7 +16,7 @@ Les références institutionnelles ont servi à revoir la méthode et les condit
 | --- | --- |
 | demande-cada | Budget déjà publié et annexe introuvable. Seule l'annexe reste à demander. Le modèle permet de demander une communication partielle. |
 | suivi-cada | Dates de fin de mois, année bissextile, changement d'année, date invalide et dépassement. Vérification du point de départ auprès de l'administration compétente et de la distinction entre avis et décision. |
-| recherche-legifrance | Deux versions fictives contiguës, sélection de la nouvelle au jour d'entrée en vigueur. Relecture de la procédure sur les références officielles. |
+| recherche-legifrance | Cas réel : comparaison des versions 2016 de L311-1 du CRPA, acte modificatif et Conseil d’État n° 432832. Vérification du refus de 2017, des motifs et du dispositif. |
 | recherche-opendata | Recherche réelle sur data.gouv.fr, téléchargement auprès de l’Insee et profil du CSV du COG 2026 pour les collectivités et territoires d’outre-mer. Contrôles de lignes et de clés sur cas fictifs. |
 | fiche-entreprise | Cas LME à Trith-Saint-Léger : recoupement Sirene, RNE, Géorisques et API BODACC. Vérification des établissements, de l’absorption et de deux avis de dépôt. États financiers complets hors validation. |
 | fiche-elu | Cas réel sur Sébastien Chenu : recoupement identité/mandat, déclaration HATVP, résolution collective, vote nominatif, questions écrites et intervention orale de procédure. |

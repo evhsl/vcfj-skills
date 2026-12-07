@@ -14,6 +14,16 @@
       "path": "references/sources.md",
       "kind": "reference",
       "reviewed": true
+    },
+    {
+      "path": "templates/releve-juridique.md",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "examples/crpa-extraction.md",
+      "kind": "reference",
+      "reviewed": true
     }
   ]
 }
