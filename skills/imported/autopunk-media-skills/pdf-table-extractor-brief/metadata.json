@@ -1,0 +1,16 @@
+{
+  "id": "autopunk-pdf-table-extractor-brief",
+  "name": "PDF table extraction brief",
+  "description": "Plan extraction of tables from PDFs and define structured output and quality checks.",
+  "language": "en",
+  "category": "datajournalism",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "ur-grue (Autopunk Media Skills)",
+  "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/data-journalism/investigation/pdf-table-extractor-brief/SKILL.md",
+  "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Validate cell values against original pages; preserve footnotes, units, missing values and identifiers. Never invent example rows or attempt to reveal deliberately redacted information. Root MIT license checked; nested notices, full content and functional validation pending."
+}

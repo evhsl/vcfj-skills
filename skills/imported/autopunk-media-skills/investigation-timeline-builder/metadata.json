@@ -1,0 +1,16 @@
+{
+  "id": "autopunk-investigation-timeline-builder",
+  "name": "Investigation timeline builder",
+  "description": "Structure events chronologically with sources, uncertainty and reporting gaps.",
+  "language": "en",
+  "category": "investigation",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "ur-grue (Autopunk Media Skills)",
+  "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/magazine-journalism/investigation/investigation-timeline-builder/SKILL.md",
+  "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Keep citations and uncertainty in published timelines; gaps do not imply concealed events. Do not invent custodians, owners, deadlines or sources. Root MIT license checked; nested notices, full content and functional validation pending."
+}

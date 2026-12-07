@@ -1,0 +1,16 @@
+{
+  "id": "autopunk-polling-analysis-writer",
+  "name": "Polling analysis",
+  "description": "Interpret poll results and explain sampling and methodology limitations.",
+  "language": "en",
+  "category": "datajournalism",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "ur-grue (Autopunk Media Skills)",
+  "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/data-journalism/analysis/polling-analysis-writer/SKILL.md",
+  "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Example invents unsupported historical comparisons and weighting details. Do not equate margin of error with significance of a difference; non-probability samples and subgroup weighting require separate treatment. Root MIT license checked; nested notices, full content and functional validation pending."
+}

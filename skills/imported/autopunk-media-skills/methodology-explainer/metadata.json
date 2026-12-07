@@ -1,0 +1,16 @@
+{
+  "id": "autopunk-methodology-explainer",
+  "name": "Methodology explainer",
+  "description": "Explain data sources, transformations, methods, results and limitations.",
+  "language": "en",
+  "category": "datajournalism",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "ur-grue (Autopunk Media Skills)",
+  "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/data-journalism/publishing/methodology-explainer/SKILL.md",
+  "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Example adds unsupported dates and numerical findings; never invent inputs or claim verification not performed. Reconcile time intervals and provide reproducible details. Root MIT license checked; nested notices, full content and functional validation pending."
+}

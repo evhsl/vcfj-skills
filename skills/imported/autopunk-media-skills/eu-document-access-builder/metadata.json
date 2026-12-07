@@ -1,0 +1,16 @@
+{
+  "id": "autopunk-eu-document-access-builder",
+  "name": "European document access",
+  "description": "Prepare requests for administrative documents in France, EU institutions, Germany and Switzerland.",
+  "language": "en",
+  "category": "public-records",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "ur-grue (Autopunk Media Skills)",
+  "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/magazine-journalism/investigation/eu-document-access-builder/SKILL.md",
+  "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Verify applicable law, institutional scope, appeal windows and current procedural rules before reliance. No automatic filing or legal guarantees. Root MIT license checked; nested notices, full content and functional validation pending."
+}
