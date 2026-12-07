@@ -1,0 +1,33 @@
+# Originaux VCFJ pour le journalisme en France
+
+Les 13 méthodes sont dans `skills/original/`, sous licence MIT (Evann Hislers / VCFJ Skills). Pour chaque dossier, ouvrir d'abord `SKILL.md`, puis charger la référence et les modèles selon la mission. Les références externes demeurent sous leurs licences propres. Les statuts sont déterminés par le champ `reviewStatus` dans les métadonnées.
+
+| Lot | Skills | Sources et dépendances |
+| --- | --- | --- |
+| Accès et droit | demande-cada, suivi-cada, recherche-legifrance | CRPA, CADA, CJA, Légifrance et PISTE. Une demande et son justificatif alimentent le suivi. Python pour les repères calendaires. |
+| Données et registres | recherche-opendata, fiche-entreprise, fiche-elu, marches-publics, budget-collectivite, immobilier-dvf | data.gouv.fr, INSEE, Eurostat, INPI, BODACC, RNE, HATVP, chambres parlementaires, DECP, BOAMP, OFGL, DVF. Le périmètre et les identifiants vérifiés servent aux rapprochements. |
+| Collecte, preuves et édition | telechargement-media, archivage-preuves, charte-maison, detox-style-ia | Autorisation documentée, FFprobe, Wayback, Berkeley Protocol, chartes fournies, Code de rédaction interinstitutionnel. Python pour la file d'archives. |
+
+## Validation du 7 décembre 2026
+
+Les références institutionnelles ont servi à revoir la méthode et les conditions d'accès documentées. Les contrôles ci-dessous utilisent des pièces fictives, sauf la consultation des documentations. Ils ne mesurent pas la couverture des jeux de données ni la disponibilité des services.
+
+| Skill | Cas de vérification |
+| --- | --- |
+| demande-cada | Budget déjà publié et annexe introuvable. Seule l'annexe reste à demander. Le modèle permet de demander une communication partielle. |
+| suivi-cada | Dates de fin de mois, année bissextile, changement d'année, date invalide et dépassement. Vérification du point de départ auprès de l'administration compétente et de la distinction entre avis et décision. |
+| recherche-legifrance | Deux versions fictives contiguës, sélection de la nouvelle au jour d'entrée en vigueur. Relecture de la procédure sur les références officielles. |
+| recherche-opendata | CSV à séparateur point-virgule, clé à zéros initiaux, doublon et valeur vide. |
+| fiche-entreprise | Deux entités à la même adresse avec des identifiants différents. Le lien capitalistique n'est pas établi. |
+| fiche-elu | Absence et vote contre séparés dans un scrutin fictif. |
+| marches-publics | Attribution de 100 répétée et groupement de 300. Total distinct de 400, dont 100 attribuable individuellement. |
+| budget-collectivite | Dépenses de 100 puis 150, dont 30 correspondant à un transfert de périmètre. Variation comparable de 20 %. |
+| immobilier-dvf | Trois lignes pour deux mutations, 120 000 et 180 000 pour 60 m² chacune. Médiane de 2 500 par m². |
+| telechargement-media | WAV généré localement, téléchargement HTTP sur boucle locale, lecture FFprobe et empreinte SHA-256 identique. |
+| archivage-preuves | Déduplication, autorisation, dates de reprise, tentatives ambiguës et lignes invalides testées hors ligne. Statut en attente de vérification d'une soumission réelle et des conditions d'utilisation des deux prestataires. |
+| charte-maison | Deux règles incompatibles sur l'écriture des nombres. Sélection de la règle de la rubrique. |
+| detox-style-ia | Suppression d'une amorce creuse dans une phrase fictive avec conservation de l'attribution et du nombre. |
+
+Exécuter `npm test`, `npm run catalog:check`, `npm run audit -- --strict` et `python3 -B -m unittest discover -s scripts -p originals_test.py`.
+
+Les API nécessitant un compte et les traitements de données massifs n'ont pas été exécutés. Les scripts sont des ressources à examiner puis à exécuter localement selon la mission. Le serveur MCP les fournit comme texte avec leur provenance.

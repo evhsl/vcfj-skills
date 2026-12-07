@@ -327,6 +327,204 @@
       "resources": []
     },
     {
+      "id": "budget-collectivite",
+      "name": "Comparer des budgets locaux",
+      "description": "Extraire des documents budgétaires français et comparer les exercices à périmètre constant.",
+      "language": "fr",
+      "category": "documentation",
+      "origin": "original",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "author": "Evann Hislers / VCFJ Skills",
+      "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
+      "path": "skills/original/budget-collectivite/SKILL.md",
+      "sha256": "5fff4ddaa69fd5b4fcfdebc1d02ad3de7b04d7d4e8fc00515657626eac7e1459",
+      "resources": [
+        {
+          "id": "references/sources.md",
+          "path": "skills/original/budget-collectivite/references/sources.md",
+          "kind": "reference",
+          "sha256": "5344dd5df06aafcb51e6b5d1b819cf9175289912bc36b751a059375336cad20e",
+          "size": 669
+        }
+      ]
+    },
+    {
+      "id": "charte-maison",
+      "name": "Appliquer une charte éditoriale",
+      "description": "Relire un article en français avec la charte d'une rédaction ou d'une rubrique explicitement sélectionnée.",
+      "language": "fr",
+      "category": "edition",
+      "origin": "original",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "author": "Evann Hislers / VCFJ Skills",
+      "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
+      "path": "skills/original/charte-maison/SKILL.md",
+      "sha256": "1a4355b63696b185ba78e69c662ffeac6872a1b306d2130982c55da12a3fbc3a",
+      "resources": [
+        {
+          "id": "references/sources.md",
+          "path": "skills/original/charte-maison/references/sources.md",
+          "kind": "reference",
+          "sha256": "1c84c9bdcf0b2aa9432cce413a80c2fdcfdda9ed7cc39193d3f9b67462150f6d",
+          "size": 697
+        },
+        {
+          "id": "templates/dossier.md",
+          "path": "skills/original/charte-maison/templates/dossier.md",
+          "kind": "reference",
+          "sha256": "0b76e4bfe38afc7144210742e8b331b04dcb515fd108d9a6affc0a881bea696d",
+          "size": 202
+        }
+      ]
+    },
+    {
+      "id": "demande-cada",
+      "name": "Demander un document administratif",
+      "description": "Préparer une demande de communication à une administration française et un courrier de relance.",
+      "language": "fr",
+      "category": "legal",
+      "origin": "original",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "author": "Evann Hislers / VCFJ Skills",
+      "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
+      "path": "skills/original/demande-cada/SKILL.md",
+      "sha256": "377574811c400a9e181abf1db383bbcce756bc30b3ad39b182320dd92ddcda4e",
+      "resources": [
+        {
+          "id": "references/sources.md",
+          "path": "skills/original/demande-cada/references/sources.md",
+          "kind": "reference",
+          "sha256": "24fe1abbd44503cc1df02596f41a77af656ca50d0dc6d6979f778873a38b780c",
+          "size": 872
+        },
+        {
+          "id": "templates/dossier.md",
+          "path": "skills/original/demande-cada/templates/dossier.md",
+          "kind": "reference",
+          "sha256": "cf1132a52bd6ad4c7b9704309cd7b5ba4d8e53bf185b278f57df4de891dba8e0",
+          "size": 1045
+        }
+      ]
+    },
+    {
+      "id": "detox-style-ia",
+      "name": "Alléger un texte journalistique en français",
+      "description": "Repérer les formulations creuses, répétitions et transitions artificielles en préservant la voix et les faits.",
+      "language": "fr",
+      "category": "edition",
+      "origin": "original",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "author": "Evann Hislers / VCFJ Skills",
+      "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
+      "path": "skills/original/detox-style-ia/SKILL.md",
+      "sha256": "2d6959eb056677568eaebf2dda3261c0fbcd3579192416fec5650b310693db2b",
+      "resources": [
+        {
+          "id": "references/sources.md",
+          "path": "skills/original/detox-style-ia/references/sources.md",
+          "kind": "reference",
+          "sha256": "751223c92221ffbdfae1437cb7073b60245295a7517b828dd64c6f4e52ca3385",
+          "size": 643
+        }
+      ]
+    },
+    {
+      "id": "fiche-elu",
+      "name": "Documenter l'activité publique d'un élu",
+      "description": "Établir une fiche de mandat, déclarations, votes et interventions d'un élu français.",
+      "language": "fr",
+      "category": "documentation",
+      "origin": "original",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "author": "Evann Hislers / VCFJ Skills",
+      "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
+      "path": "skills/original/fiche-elu/SKILL.md",
+      "sha256": "319385fc20dfae031e4d031456def25db41471953a73febb021f9e40ad1487ac",
+      "resources": [
+        {
+          "id": "references/sources.md",
+          "path": "skills/original/fiche-elu/references/sources.md",
+          "kind": "reference",
+          "sha256": "f6e2534626f1f3242203e7e0ce89da411ed0ed87ea901d39f46d65e3398da468",
+          "size": 947
+        }
+      ]
+    },
+    {
+      "id": "fiche-entreprise",
+      "name": "Documenter une entreprise",
+      "description": "Constituer une fiche d'entreprise française à partir des registres, comptes et annonces publics.",
+      "language": "fr",
+      "category": "documentation",
+      "origin": "original",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "author": "Evann Hislers / VCFJ Skills",
+      "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
+      "path": "skills/original/fiche-entreprise/SKILL.md",
+      "sha256": "2596c5acc0a1acf36c4d7997ee6c584665eb88dafe0f177acdeb11af71a6d5de",
+      "resources": [
+        {
+          "id": "references/sources.md",
+          "path": "skills/original/fiche-entreprise/references/sources.md",
+          "kind": "reference",
+          "sha256": "14503075f5f86d8d410a62e82b98006c72c7a78452cecd05aeaa793a3e9ba091",
+          "size": 811
+        }
+      ]
+    },
+    {
+      "id": "immobilier-dvf",
+      "name": "Analyser les transactions DVF",
+      "description": "Étudier les mutations autour d'une adresse ou dans une commune à partir des fichiers DVF publics.",
+      "language": "fr",
+      "category": "documentation",
+      "origin": "original",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "author": "Evann Hislers / VCFJ Skills",
+      "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
+      "path": "skills/original/immobilier-dvf/SKILL.md",
+      "sha256": "6da5ac0009cf0691b60b0a2d58e4ff6b230366543e89bcbb64800a919103ac5a",
+      "resources": [
+        {
+          "id": "references/sources.md",
+          "path": "skills/original/immobilier-dvf/references/sources.md",
+          "kind": "reference",
+          "sha256": "d23290b65d9930081f79950dc2fc493318e7f3f050deb5d9856ae82aec783358",
+          "size": 773
+        }
+      ]
+    },
+    {
+      "id": "marches-publics",
+      "name": "Analyser les marchés d'une collectivité",
+      "description": "Comparer les marchés et lots attribués, leurs montants et leurs prestataires à partir des DECP et du BOAMP.",
+      "language": "fr",
+      "category": "documentation",
+      "origin": "original",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "author": "Evann Hislers / VCFJ Skills",
+      "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
+      "path": "skills/original/marches-publics/SKILL.md",
+      "sha256": "8ae769c0a4650ab312fcccedeee231d72b3df01d06b72f551ec51ec55654a04e",
+      "resources": [
+        {
+          "id": "references/sources.md",
+          "path": "skills/original/marches-publics/references/sources.md",
+          "kind": "reference",
+          "sha256": "b68b368ab42a8edcd933a8bc7805cbf157ada3f9a46f02d104259a0bbb0f7cc2",
+          "size": 870
+        }
+      ]
+    },
+    {
       "id": "newsroom-copy-review-vcfj",
       "name": "Copy review (VCFJ adaptation)",
       "description": "Review editorial copy for readability, accessibility, metadata and style without changing facts.",
@@ -369,6 +567,119 @@
         }
       ],
       "modificationNotes": "Added VCFJ methodological and safety conditions to the entrypoint. Original 1 reference file(s) unchanged; blob IDs matched pinned source metadata. Static text-only review; no runtime validation of examples."
+    },
+    {
+      "id": "recherche-legifrance",
+      "name": "Rechercher sur Légifrance",
+      "description": "Retrouver un texte français, sa version à une date donnée, les modifications et la jurisprudence pertinente.",
+      "language": "fr",
+      "category": "legal",
+      "origin": "original",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "author": "Evann Hislers / VCFJ Skills",
+      "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
+      "path": "skills/original/recherche-legifrance/SKILL.md",
+      "sha256": "ef71708fb5cccbfe4a2ada1eaf77ee30008f4566c204cf55d761d842d4e3c0f9",
+      "resources": [
+        {
+          "id": "references/sources.md",
+          "path": "skills/original/recherche-legifrance/references/sources.md",
+          "kind": "reference",
+          "sha256": "5e8606ef0aa102550b0d58a386cb0da66bd85406ea6c817515e6911466825876",
+          "size": 913
+        }
+      ]
+    },
+    {
+      "id": "recherche-opendata",
+      "name": "Chercher et qualifier des données ouvertes",
+      "description": "Trouver, télécharger et évaluer des données publiques françaises, européennes et locales pour une enquête.",
+      "language": "fr",
+      "category": "documentation",
+      "origin": "original",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "author": "Evann Hislers / VCFJ Skills",
+      "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
+      "path": "skills/original/recherche-opendata/SKILL.md",
+      "sha256": "009a73a14101db355f3a0295e141148849a7010093cb282965224fa01b7a4bac",
+      "resources": [
+        {
+          "id": "references/sources.md",
+          "path": "skills/original/recherche-opendata/references/sources.md",
+          "kind": "reference",
+          "sha256": "83bbf30ffa7c3bcae454e947c9380b13b7ba701a81188a1d24417e8e1774a828",
+          "size": 1397
+        }
+      ]
+    },
+    {
+      "id": "suivi-cada",
+      "name": "Suivre une demande et préparer un recours",
+      "description": "Établir la chronologie d'un refus de communication en France et préparer la saisine de la CADA et le recours administratif.",
+      "language": "fr",
+      "category": "legal",
+      "origin": "original",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "author": "Evann Hislers / VCFJ Skills",
+      "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
+      "path": "skills/original/suivi-cada/SKILL.md",
+      "sha256": "0e1da15f0bdf8d24467c1dd7df2eec93ad1452eba83a23b4642dfc4a4043b8da",
+      "resources": [
+        {
+          "id": "references/sources.md",
+          "path": "skills/original/suivi-cada/references/sources.md",
+          "kind": "reference",
+          "sha256": "b54d6e349e1634830d74136db07b4856ce4b578e49c6df133618bb4709e616c0",
+          "size": 1183
+        },
+        {
+          "id": "scripts/echeance.py",
+          "path": "skills/original/suivi-cada/scripts/echeance.py",
+          "kind": "code",
+          "sha256": "8538aae101a03ae3dbb9b4ef560ce630e4d51e4d4e44f5fc9f002bc280c037c9",
+          "size": 775
+        },
+        {
+          "id": "templates/dossier.md",
+          "path": "skills/original/suivi-cada/templates/dossier.md",
+          "kind": "reference",
+          "sha256": "1f8ab1a164850df8b755f2d0011e12f9da062ab0fb92d4e0e1e86349379ba582",
+          "size": 818
+        }
+      ]
+    },
+    {
+      "id": "telechargement-media",
+      "name": "Collecter un média autorisé",
+      "description": "Télécharger un fichier audio ou vidéo autorisé et conserver sa provenance, ses métadonnées et son empreinte.",
+      "language": "fr",
+      "category": "preuves",
+      "origin": "original",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "author": "Evann Hislers / VCFJ Skills",
+      "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
+      "path": "skills/original/telechargement-media/SKILL.md",
+      "sha256": "5fdfe6029d6dcd5a883f85db3d5b9cb2e9da0899a2ee14f49c9cb1d263c18901",
+      "resources": [
+        {
+          "id": "references/sources.md",
+          "path": "skills/original/telechargement-media/references/sources.md",
+          "kind": "reference",
+          "sha256": "68b3c8abf7d9bd0608b48bbc46b71d1b69ab0f33644b3b109a724fcdde1b72f2",
+          "size": 1102
+        },
+        {
+          "id": "templates/dossier.md",
+          "path": "skills/original/telechargement-media/templates/dossier.md",
+          "kind": "reference",
+          "sha256": "855e3aa4af36cbbee1012f52cc7ef332e0e317abadf3aa50ffec4a5a479dd411",
+          "size": 217
+        }
+      ]
     }
   ]
 }

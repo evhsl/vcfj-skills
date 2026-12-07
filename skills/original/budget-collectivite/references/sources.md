@@ -1,0 +1,3 @@
+- [OFGL, comptes détaillés](https://data.ofgl.fr/pages/acces-donnees-comptables-detaillees/) — téléchargements publics et liens DGFiP, nomenclatures et disponibilité année par année. L'interface de chaque jeu documente formats/API lorsque proposés ; vérifier licence et millésime avant de citer.
+- Documents sources : site de la collectivité, délibérations, annexes et comptes approuvés. Relever titre, exercice, périmètre et date de vote. Pour un document manquant, préparer une demande de communication.
+- Extraction locale possible avec Poppler pour le texte ou Tesseract pour l'OCR. Consigner versions et corrections. Aucune API payante requise.

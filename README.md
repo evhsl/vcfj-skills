@@ -23,7 +23,7 @@ Only reviewed, appropriately licensed material is distributed. Preserve upstream
 
 ## Status
 
-Early development. External sources are candidates until their licenses and individual files have been reviewed.
+The first 13 French newsroom workflows are documented in [Original VCFJ skills](docs/original-skills.md). Their review status controls MCP availability. External sources remain candidates until their licenses and individual files have been reviewed.
 
 ## Version policy
 

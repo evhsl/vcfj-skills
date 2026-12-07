@@ -1,0 +1,24 @@
+{
+  "id": "telechargement-media",
+  "name": "Collecter un média autorisé",
+  "description": "Télécharger un fichier audio ou vidéo autorisé et conserver sa provenance, ses métadonnées et son empreinte.",
+  "category": "preuves",
+  "language": "fr",
+  "license": "MIT",
+  "origin": "original",
+  "reviewStatus": "approved",
+  "author": "Evann Hislers / VCFJ Skills",
+  "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
+  "resources": [
+    {
+      "path": "references/sources.md",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "templates/dossier.md",
+      "kind": "reference",
+      "reviewed": true
+    }
+  ]
+}

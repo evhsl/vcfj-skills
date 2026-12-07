@@ -1,0 +1,3 @@
+- [DVF, DGFiP](https://www.data.gouv.fr/datasets/donnees-de-valeurs-foncieres) — fichiers et conditions de réutilisation. La fenêtre est glissante ; vérifier millésime, dates extrêmes et territoires exclus (notamment Alsace-Moselle et Mayotte selon la fiche). Suivre les liens de ressources et documenter leurs licences.
+- [Explorateur DVF](https://explore.data.gouv.fr/fr/immobilier?onglet=faq) — consultation d'un échantillon et limites. Pour le rayon, utiliser uniquement les coordonnées documentées ou faire le travail localement dans QGIS avec des données géographiques publiques.
+- Préférer un export partitionné à un enchaînement de requêtes, vérifier la documentation des dérivés pour les clés et géométries, et garder le millésime brut.

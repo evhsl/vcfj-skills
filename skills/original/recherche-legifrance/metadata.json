@@ -1,0 +1,19 @@
+{
+  "id": "recherche-legifrance",
+  "name": "Rechercher sur Légifrance",
+  "description": "Retrouver un texte français, sa version à une date donnée, les modifications et la jurisprudence pertinente.",
+  "category": "legal",
+  "language": "fr",
+  "license": "MIT",
+  "origin": "original",
+  "reviewStatus": "approved",
+  "author": "Evann Hislers / VCFJ Skills",
+  "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
+  "resources": [
+    {
+      "path": "references/sources.md",
+      "kind": "reference",
+      "reviewed": true
+    }
+  ]
+}

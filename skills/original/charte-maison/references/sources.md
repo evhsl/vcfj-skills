@@ -1,0 +1,4 @@
+- Les chartes fournies par la rédaction et leurs dates constituent la source de référence. Les conserver dans le périmètre autorisé.
+- [Code de rédaction interinstitutionnel de l'Union européenne](https://style-guide.europa.eu/) — conventions françaises si la charte est silencieuse et si leur portée convient ; indiquer la référence utilisée.
+- [CNRTL](https://www.cnrtl.fr/) — contrôle lexical ponctuel. Aucun dictionnaire général ne détermine une règle maison. LibreOffice ou un correcteur local peuvent repérer des occurrences, dont la pertinence reste à vérifier.
+- Aucun compte ou API requis. Conserver les sources de règle et les modifications dans un diff local.
