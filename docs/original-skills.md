@@ -24,7 +24,7 @@ Les références institutionnelles ont servi à revoir la méthode et les condit
 | budget-collectivite | Dépenses de 100 puis 150, dont 30 correspondant à un transfert de périmètre. Variation comparable de 20 %. |
 | immobilier-dvf | Trois lignes pour deux mutations, 120 000 et 180 000 pour 60 m² chacune. Médiane de 2 500 par m². |
 | telechargement-media | WAV généré localement, téléchargement HTTP sur boucle locale, lecture FFprobe et empreinte SHA-256 identique. |
-| archivage-preuves | Déduplication, autorisation, dates de reprise, tentatives ambiguës et lignes invalides testées hors ligne. Statut en attente de vérification d'une soumission réelle et des conditions d'utilisation des deux prestataires. |
+| archivage-preuves | Déduplication et reprises testées hors ligne. Le mode Wayback SPN2 traite un lot avec journal persistant, limite de débit et suspension sur réponse ambiguë. La soumission authentifiée réelle reste à vérifier. Archive.today se traite manuellement lorsque ses modalités le permettent. |
 | charte-maison | Deux règles incompatibles sur l'écriture des nombres. Sélection de la règle de la rubrique. |
 | detox-style-ia | Suppression d'une amorce creuse dans une phrase fictive avec conservation de l'attribution et du nombre. |
 
