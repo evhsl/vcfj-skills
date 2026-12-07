@@ -1,0 +1,29 @@
+{
+  "id": "archivage-preuves",
+  "name": "Archiver et tenir un registre des preuves web",
+  "description": "Conserver des pages publiques et traiter un lot d'URL avec reprises, dédoublonnage et contrôle des captures.",
+  "category": "preuves",
+  "language": "fr",
+  "license": "MIT",
+  "origin": "original",
+  "reviewStatus": "pending",
+  "author": "Evann Hislers / VCFJ Skills",
+  "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
+  "resources": [
+    {
+      "path": "references/sources.md",
+      "kind": "reference",
+      "reviewed": false
+    },
+    {
+      "path": "templates/dossier.md",
+      "kind": "reference",
+      "reviewed": false
+    },
+    {
+      "path": "scripts/file_archives.py",
+      "kind": "code",
+      "reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "charte-maison",
+  "name": "Appliquer une charte éditoriale",
+  "description": "Relire un article en français avec la charte d'une rédaction ou d'une rubrique explicitement sélectionnée.",
+  "category": "edition",
+  "language": "fr",
+  "license": "MIT",
+  "origin": "original",
+  "reviewStatus": "pending",
+  "author": "Evann Hislers / VCFJ Skills",
+  "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
+  "resources": [
+    {
+      "path": "references/sources.md",
+      "kind": "reference",
+      "reviewed": false
+    },
+    {
+      "path": "templates/dossier.md",
+      "kind": "reference",
+      "reviewed": false
+    }
+  ]
+}
