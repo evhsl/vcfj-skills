@@ -4,13 +4,14 @@
   "description": "Specify reproducible cleaning steps and decisions requiring editorial approval.",
   "language": "en",
   "category": "datajournalism",
-  "origin": "imported",
+  "origin": "adapted",
   "license": "MIT",
   "reviewStatus": "pending",
   "author": "ur-grue (Autopunk Media Skills)",
   "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/data-journalism/investigation/data-cleaning-brief/SKILL.md",
   "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
-  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "attribution": "Adapted from ur-grue (Autopunk Media Skills), Copyright (c) 2026 ur-grue, MIT.",
   "resources": [],
-  "reviewNotes": "Preserve raw data, audit row counts and totals, avoid irreversible fuzzy merges; inspect data types and keys before deduplication. Root MIT license checked; nested notices, full content and functional validation pending."
+  "reviewNotes": "Content reviewed and adapted; exact nested rights notices and practical validation remain pending. Not enabled in MCP.",
+  "modificationNotes": "VCFJ corrected unsupported or unsafe worked examples, added editorial safeguards, removed upstream evaluation score and adjusted related-skill links. Work on a copy; preserve original values, source files and stable row identifiers. Profile before cleaning. Do not equate repeated IDs with duplicate facts; verify unit of observation, amendments and lots. Never assume ambiguous date, decimal or currency conventions. Produce a transformation log, exceptions table and before/after reconciliation of rows and totals. Require human confirmation for uncertain entity matches."
 }

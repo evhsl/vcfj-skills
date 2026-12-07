@@ -1,13 +1,17 @@
 ---
 name: dataset-summary-brief
 description: "Produces a structured summary of what a dataset contains, what it covers, what its limitations are, and what story angles it could plausibly support — written as a briefing document for a journalist or editor."
-status: stable
+status: pending-review
 category: data-journalism
 subcategory: analysis
 version: 1.0
-eval_score: 4.4
 tags: [datasets, briefing, data overview, story development]
 ---
+
+## VCFJ editorial safeguards (adaptation)
+
+Separate facts verified by inspecting a dataset from claims supplied by its publisher and hypotheses requiring tests. Do not infer exhaustive coverage, missingness mechanisms or trends from a schema alone. Distinguish transaction counts from unique entities. Minimize personal data and avoid publishing names or addresses unnecessarily. Label every proposed story as an untested question.
+
 # Dataset Summary Brief
 
 ## What This Skill Does
@@ -66,33 +70,33 @@ Known issues: duration_on_market has ~40% missing values. Company buyer names ar
 ### Output
 **What This Dataset Is**
 
-The Residential Property Transaction Register is an open government dataset recording every residential property sale completed in the country between January 2019 and December 2025. With 2.8 million rows, it is comprehensive and considered the authoritative source for transaction-level property data. It was obtained directly from the National Land Registry's open data portal.
+The Residential Property Transaction Register is an open government dataset described as recording residential property sales between January 2019 and December 2025. With 2.8 million rows, its completeness and coverage require verification against the registry documentation. It was obtained directly from the National Land Registry's open data portal.
 
 **What It Covers**
 
 - **Time range:** January 2019 to December 2025 — seven years, covering the pre-pandemic market, the pandemic boom, and the subsequent correction
-- **Geography:** National coverage with full postcode, local authority district, and one of nine regions for every transaction
+- **Geography:** Reported national scope; completeness of postcode, district and region fields has not been measured
 - **Unit of analysis:** Individual property transactions — one row per completed sale
 - **Key variables available for analysis:** Sale price, property type (detached/semi/terraced/flat), new build status, freehold vs leasehold, buyer type (individual or corporate), buyer and seller names, and time on market (partial)
 
 **Limitations and Caveats**
 
-- **Duration on market is 40% incomplete.** Any story relying on this variable should treat figures as indicative rather than definitive, and the missing data is not random — older transactions and rural areas are more likely to be missing values.
+- **Duration on market is 40% incomplete.** Any story relying on this variable should treat figures as indicative rather than definitive, ; test whether missingness differs by year, region or property type before drawing conclusions.
 - **Company buyer names are not standardised.** Investigating corporate property accumulation — a common and legitimate data story — will require significant name-matching work before results are reliable. Subsidiaries of the same group may appear as separate entities.
 - **No buyer nationality or country of origin.** Despite frequent policy interest in overseas property purchases, this dataset cannot identify foreign buyers. Buyer names are present but nationality is not recorded.
 - **Prices are nominal, not inflation-adjusted.** Any year-on-year comparison should be inflation-adjusted for fair reporting; the dataset does not do this automatically.
 
 **Potential Story Angles**
 
-1. **The new-build premium, by region:** Filter for new-build transactions versus equivalent existing properties in the same postcode. The price gap varies significantly by region and has likely widened since 2022.
+1. **The new-build premium, by region:** Filter for new-build transactions versus equivalent existing properties in the same postcode. Test whether the price gap varies by region or has changed since 2022, accounting for property characteristics.
 
-2. **Corporate landlord growth:** Filter buyer_type = company and map the distribution of corporate purchases by region and year. The period 2020–2023 is expected to show significant growth in several urban areas.
+2. **Corporate landlord growth:** Filter buyer_type = company and map the distribution of corporate purchases by region and year. Test whether corporate purchase counts or shares changed across areas and years; company purchases do not establish landlord status.
 
 3. **Leasehold prevalence in flats:** Cross-tab freehold_leasehold against property_type. Leasehold sales among flat buyers may have changed in the wake of recent legislative activity.
 
 4. **Fastest and slowest markets by district:** Using the partial duration_on_market data (acknowledging gaps), identify the 10 local authority districts with the fastest average time to sell in 2025 versus 2019.
 
-5. **Price collapse in specific postcodes:** Identify postcodes or districts where median transaction prices have fallen more than 15% in nominal terms between 2022 peak and 2025. These are the hardest-hit markets and likely correspond to identifiable economic events.
+5. **Price collapse in specific postcodes:** Test changes in comparable district-level median prices between 2022 and 2025, using minimum sample counts and composition checks. Do not assume a peak, decline or cause.
 
 ## Known Limitations
 - The brief is only as accurate as the column descriptions provided. If column definitions are ambiguous or misleading, the brief may misdescribe what the data contains. Always check against a sample of actual rows.
@@ -100,5 +104,5 @@ The Residential Property Transaction Register is an open government dataset reco
 
 ## Related Skills
 - [data-story-finder](../data-story-finder/SKILL.md)
-- [foi-data-request](../../investigation/foi-data-request/SKILL.md)
-- [data-cleaning-brief](../../investigation/data-cleaning-brief/SKILL.md)
+- [foi-data-request](../foi-data-request/SKILL.md)
+- [data-cleaning-brief](../data-cleaning-brief/SKILL.md)

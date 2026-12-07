@@ -4,13 +4,14 @@
   "description": "Explain statistical findings in accessible language without losing meaning.",
   "language": "en",
   "category": "datajournalism",
-  "origin": "imported",
+  "origin": "adapted",
   "license": "MIT",
   "reviewStatus": "pending",
   "author": "ur-grue (Autopunk Media Skills)",
   "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/data-journalism/analysis/statistics-explainer/SKILL.md",
   "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
-  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "attribution": "Adapted from ur-grue (Autopunk Media Skills), Copyright (c) 2026 ur-grue, MIT.",
   "resources": [],
-  "reviewNotes": "Independently verify calculations, units, confidence intervals and causal claims; preserve uncertainty and do not invent comparisons. Root MIT license checked; nested notices, full content and functional validation pending."
+  "reviewNotes": "Content reviewed and adapted; exact nested rights notices and practical validation remain pending. Not enabled in MCP.",
+  "modificationNotes": "VCFJ corrected unsupported or unsafe worked examples, added editorial safeguards, removed upstream evaluation score and adjusted related-skill links. Check the original estimate, metric, denominator, population, study design and uncertainty. Distinguish odds, risks, rates and hazard ratios. A p-value is not the probability that a result is due to chance; never infer causal effects or statistical significance from a point estimate alone. Concrete comparisons are optional and must be verified."
 }

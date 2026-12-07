@@ -1,11 +1,10 @@
 ---
 name: basic-statistics-calculator
 description: "Performs and explains basic statistical calculations — percentages, percentage changes, per-capita rates, averages, medians, and ratios — from data you provide, showing the working so you can verify it and use the figures confidently in a story."
-status: stable
+status: pending-review
 category: data-journalism
 subcategory: analysis
 version: 1.0
-eval_score: 4.39
 tags: [data-journalism, statistics, calculations, analysis, numbers, percentages, averages]
 ---
 
@@ -124,7 +123,7 @@ Percentage change in per-capita rate: ((285 / 225,000) / (340 / 210,000) - 1) x 
 - A five-year comparison using only the start and end points can be misleading if there was a spike or dip in the middle. If burglaries surged to 500 in 2021 and then fell sharply, the trend story is very different from a steady decline. Request the year-by-year figures if available.
 
 ## Known Limitations
-- Use a calculator or deterministic code to verify straightforward calculations (percentages, averages, ratios, per-capita rates) but is not a statistical software package. For regression analysis, significance testing, confidence intervals, or anything involving large datasets, use dedicated tools (Excel, R, Python) and use this skill only to verify and explain the outputs.
+- Use a calculator or deterministic code to verify straightforward calculations (percentages, averages, ratios, per-capita rates). This skill is not a statistical software package. For regression analysis, significance testing, confidence intervals, or anything involving large datasets, use dedicated tools (Excel, R, Python) and use this skill only to verify and explain the outputs.
 - This skill works with the data provided and cannot assess data quality. If the source figures are wrong, the calculation will be correctly performed on incorrect inputs. Always verify source data against primary documents before publishing.
 - The "In Plain English" sentence is designed for general news audiences. For specialist publications (financial press, scientific journals), the phrasing may need adjustment to meet field-specific conventions for reporting statistics.
 
@@ -132,4 +131,4 @@ Percentage change in per-capita rate: ((285 / 225,000) / (340 / 210,000) - 1) x 
 - [statistics-explainer](../statistics-explainer/SKILL.md) — explain a statistical concept or finding to a general audience
 - [data-story-finder](../data-story-finder/SKILL.md) — identify the newsworthy story within a dataset
 - [dataset-summary-brief](../dataset-summary-brief/SKILL.md) — summarize a full dataset before running specific calculations
-- [methodology-explainer](../../publishing/methodology-explainer/SKILL.md) — write the methodology section explaining how calculations were performed
+- [methodology-explainer](../methodology-explainer/SKILL.md) — write the methodology section explaining how calculations were performed

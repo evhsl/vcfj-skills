@@ -1,11 +1,10 @@
 ---
 name: chart-description-writer
 description: "Writes a precise, accessible text description of a data visualization — covering the chart type, what it shows, the key finding, and the data range — suitable for publication as a caption, alt-text, or standfirst alongside the chart."
-status: stable
+status: pending-review
 category: data-journalism
 subcategory: visualization
 version: 1.0
-eval_score: 4.5
 tags: [charts, accessibility, alt-text, data visualization, publication]
 ---
 
@@ -75,4 +74,4 @@ Line chart showing average house prices from 2015 to 2025. Two lines are plotted
 ## Related Skills
 - [infographic-brief](../infographic-brief/SKILL.md)
 - [data-table-formatter](../data-table-formatter/SKILL.md)
-- [statistics-explainer](../../analysis/statistics-explainer/SKILL.md)
+- [statistics-explainer](../statistics-explainer/SKILL.md)

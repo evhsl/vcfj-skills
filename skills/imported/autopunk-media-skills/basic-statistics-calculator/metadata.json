@@ -13,5 +13,5 @@
   "attribution": "Adapted from ur-grue (Autopunk Media Skills), Copyright (c) 2026 ur-grue, MIT.",
   "resources": [],
   "reviewNotes": "Content reviewed and adapted; exact nested rights notices and practical validation remain pending. Not enabled in MCP.",
-  "modificationNotes": "VCFJ added editorial safeguards and, where needed, corrected misleading worked examples. Use deterministic arithmetic tools, preserve full precision until final display, distinguish missing values from zero, mark division by zero undefined, use appropriate denominators and weights. If computation cannot be verified, label it provisional. Reported incidence is not actual incidence; significance requires a suitable test."
+  "modificationNotes": "VCFJ added editorial safeguards and, where needed, corrected misleading worked examples. Use deterministic arithmetic tools, preserve full precision until final display, distinguish missing values from zero, mark division by zero undefined, use appropriate denominators and weights. If computation cannot be verified, label it provisional. Reported incidence is not actual incidence; significance requires a suitable test. Removed the upstream evaluation score from the adapted skill, marked it pending and fixed relative links for the VCFJ layout."
 }

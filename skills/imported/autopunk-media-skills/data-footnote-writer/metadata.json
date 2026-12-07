@@ -13,5 +13,5 @@
   "attribution": "Adapted from ur-grue (Autopunk Media Skills), Copyright (c) 2026 ur-grue, MIT.",
   "resources": [],
   "reviewNotes": "Content reviewed and adapted; exact nested rights notices and practical validation remain pending. Not enabled in MCP.",
-  "modificationNotes": "VCFJ added editorial safeguards and, where needed, corrected misleading worked examples. Do not invent publication dates, URLs, source details or explanations for numerical discrepancies. Recalculate derived figures from unrounded inputs; flag discrepancies for correction in article copy rather than rationalizing them. Mark missing provenance explicitly and retain material caveats in the main article."
+  "modificationNotes": "VCFJ added editorial safeguards and, where needed, corrected misleading worked examples. Do not invent publication dates, URLs, source details or explanations for numerical discrepancies. Recalculate derived figures from unrounded inputs; flag discrepancies for correction in article copy rather than rationalizing them. Mark missing provenance explicitly and retain material caveats in the main article. Removed the upstream evaluation score from the adapted skill, marked it pending and fixed relative links for the VCFJ layout."
 }

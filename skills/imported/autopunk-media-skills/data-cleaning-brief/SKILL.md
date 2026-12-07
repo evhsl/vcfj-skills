@@ -1,13 +1,17 @@
 ---
 name: data-cleaning-brief
 description: "Writes clear, step-by-step instructions for cleaning a messy or inconsistent dataset — specifying exactly what needs to be standardised, corrected, or removed to make the data ready for analysis and publication."
-status: stable
+status: pending-review
 category: data-journalism
 subcategory: investigation
 version: 1.0
-eval_score: 4.4
 tags: [data cleaning, data preparation, analysis prep, investigation]
 ---
+
+## VCFJ editorial safeguards (adaptation)
+
+Work on a copy; preserve original values, source files and stable row identifiers. Profile before cleaning. Do not equate repeated IDs with duplicate facts; verify unit of observation, amendments and lots. Never assume ambiguous date, decimal or currency conventions. Produce a transformation log, exceptions table and before/after reconciliation of rows and totals. Require human confirmation for uncertain entity matches.
+
 # Data Cleaning Brief
 
 ## What This Skill Does
@@ -59,15 +63,15 @@ Complete steps in this order. Do not change column names unless specified.
 1. **Remove duplicate rows** (`contract_id` column)
    Problem: 87 rows share identical values in `contract_id`, `awarding_authority`, `contractor_name`, and `award_date`.
    Action: Deduplicate keeping one row per unique `contract_id`. Where `contract_id` is the same but any other field differs, flag for manual review rather than automatically deleting.
-   Expected result: Row count reduces from ~48,000 to approximately 47,913.
+   Expected result: establish the count of verified duplicate rows first; report the actual reconciled before/after counts.
 
 2. **Standardise `award_date` to ISO 8601** (`award_date` column)
    Problem: Three date formats in use: DD/MM/YYYY, YYYY-MM-DD, "Month DD YYYY".
-   Action: Convert all values to YYYY-MM-DD. Assume DD/MM/YYYY for ambiguous dates (e.g. "01/03/2024" = 1 March, not 3 January). Flag any dates where day/month are both ≤ 12 and format is ambiguous.
+   Action: Convert all values to YYYY-MM-DD. Confirm the source date convention before parsing ambiguous dates such as 01/03/2024. Preserve unresolved values and flag them for review.
 
 3. **Standardise `contract_value` to numeric** (`contract_value` column)
    Problem: Values in three formats: "€4,200,000", "4200000", "4.2M".
-   Action: Strip currency symbols and commas. Convert "M" suffix notation to full number (4.2M → 4200000). Store as integer. Do not add decimal places.
+   Action: Strip currency symbols and commas. Convert "M" suffix notation to full number (4.2M → 4200000). Use a precise decimal type or integer minor units with a documented currency. Do not discard existing fractional values.
 
 4. **Handle blank `contract_value` rows**
    Problem: 340 rows have no contract value.
@@ -79,7 +83,7 @@ Complete steps in this order. Do not change column names unless specified.
 
 6. **Flag `contract_category` classification system** (`contract_category` column)
    Problem: National category codes and EU CPV codes are mixed in a single column with no flag indicating which system applies.
-   Action: Do not clean or merge these yet. Add a new column `category_system` with values "national" or "cpv" based on the pattern of the code (CPV codes follow a numeric XXXXXXXX format; national codes may differ). Preserve the original column unchanged.
+   Action: Do not clean or merge these yet. Add a new column `category_system` with values "national" or "cpv" using a verified codebook or explicit source metadata; mark uncertain classifications as unknown. Preserve the original column unchanged.
    Note: Analysis using this column will need to treat the two systems separately unless a mapping table is available.
 
 ---
@@ -96,6 +100,6 @@ Complete steps in this order. Do not change column names unless specified.
 - This brief does not specify syntax for any particular tool. If a specific tool (Python/pandas, R/dplyr, Excel) is being used, a developer can translate each step — but tool-specific syntax should be confirmed by someone with experience in that environment.
 
 ## Related Skills
-- [dataset-summary-brief](../../analysis/dataset-summary-brief/SKILL.md)
+- [dataset-summary-brief](../dataset-summary-brief/SKILL.md)
 - [scraper-brief](../scraper-brief/SKILL.md)
-- [data-story-finder](../../analysis/data-story-finder/SKILL.md)
+- [data-story-finder](../data-story-finder/SKILL.md)

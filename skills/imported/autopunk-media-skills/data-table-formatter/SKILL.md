@@ -1,11 +1,10 @@
 ---
 name: data-table-formatter
 description: "Formats raw or messy data into a clean, publication-ready table with appropriate headers, sorted rows, consistent number formatting, and a source note — ready to drop into an article, report, or web page."
-status: stable
+status: pending-review
 category: data-journalism
 subcategory: visualization
 version: 1.0
-eval_score: 4.3
 tags: [tables, data formatting, publication, copy editing]
 ---
 
@@ -85,4 +84,4 @@ Title suggestion: How long are patients waiting for orthopaedic treatment?
 ## Related Skills
 - [chart-description-writer](../chart-description-writer/SKILL.md)
 - [infographic-brief](../infographic-brief/SKILL.md)
-- [data-cleaning-brief](../../investigation/data-cleaning-brief/SKILL.md)
+- [data-cleaning-brief](../data-cleaning-brief/SKILL.md)

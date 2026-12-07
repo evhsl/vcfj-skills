@@ -1,11 +1,10 @@
 ---
 name: data-footnote-writer
 description: "Writes precise, publication-standard footnotes for data claims in a finished article — citing sources accurately, explaining how figures were derived where necessary, and flagging any caveats that qualified readers need to know."
-status: stable
+status: pending-review
 category: data-journalism
 subcategory: publishing
 version: 1.0
-eval_score: 4.4
 tags: [footnotes, sourcing, data journalism, publication standards, accuracy]
 ---
 
@@ -77,4 +76,4 @@ Article claims requiring footnotes:
 ## Related Skills
 - [methodology-explainer](../methodology-explainer/SKILL.md)
 - [data-corrections-writer](../data-corrections-writer/SKILL.md)
-- [statistics-explainer](../../analysis/statistics-explainer/SKILL.md)
+- [statistics-explainer](../statistics-explainer/SKILL.md)

@@ -1,13 +1,17 @@
 ---
 name: statistics-explainer
 description: "Rewrites a complex statistic — including percentage changes, relative risk, confidence intervals, medians, and index numbers — in plain language that a general audience can understand without sacrificing factual accuracy."
-status: stable
+status: pending-review
 category: data-journalism
 subcategory: analysis
 version: 1.0
-eval_score: 4.6
 tags: [statistics, plain language, accuracy, numeracy]
 ---
+
+## VCFJ editorial safeguards (adaptation)
+
+Check the original estimate, metric, denominator, population, study design and uncertainty. Distinguish odds, risks, rates and hazard ratios. A p-value is not the probability that a result is due to chance; never infer causal effects or statistical significance from a point estimate alone. Concrete comparisons are optional and must be verified.
+
 # Statistics Explainer
 
 ## What This Skill Does
@@ -34,14 +38,14 @@ Two to three rewrite options, each one to three sentences. A brief note explaini
 ## Quality Criteria
 - [ ] Every rewrite is factually equivalent to the original — no inflating or deflating the finding
 - [ ] No jargon introduced in the plain-language version
-- [ ] At least one concrete comparison or real-world anchor (e.g. "1 in 5," "the equivalent of filling Wembley Stadium twice")
+- [ ] A concrete comparison may be included only if supported by the data and useful to the reader
 - [ ] The misinterpretation risk is named specifically, not generically
 - [ ] Accuracy note is included where genuine oversimplification risk exists
 
 ## Example
 
 ### Input
-Statistic: "The intervention group showed a relative risk reduction of 40% compared to the control group, with a confidence interval of 0.55–0.65 (p < 0.01)."
+Statistic: "The intervention group showed a relative risk reduction of 40% compared to the control group, with a 95% confidence interval for the risk ratio of 0.55–0.65 (p < 0.01)."
 Context: A clinical trial testing a new medication for reducing the recurrence of a common respiratory illness. The trial involved 2,400 participants. Baseline recurrence rate in the control group was 20% over 12 months.
 Audience: General news readers. Publication: national broadsheet health section.
 
@@ -50,7 +54,7 @@ Audience: General news readers. Publication: national broadsheet health section.
 
 Option 1: "In the trial, people who took the medication were significantly less likely to fall ill again within a year. Of every 100 people on the medication, about 12 had a recurrence — compared to 20 out of 100 who received no treatment."
 
-Option 2: "The medication reduced the chance of falling ill again within a year from 20 in 100 people down to about 12 in 100. Researchers said the result was statistically reliable and unlikely to be a chance finding."
+Option 2: "The medication reduced the chance of falling ill again within a year from 20 in 100 people down to about 12 in 100. The reported 95% confidence interval for the risk ratio was 0.55–0.65; verify the trial methodology before interpreting uncertainty."
 
 Option 3 (most conservative): "Among trial participants, recurrence dropped from roughly 1 in 5 people in the untreated group to around 1 in 8 in the treated group over a 12-month period."
 
@@ -68,4 +72,4 @@ Option 3 (most conservative): "Among trial participants, recurrence dropped from
 ## Related Skills
 - [data-story-finder](../data-story-finder/SKILL.md)
 - [polling-analysis-writer](../polling-analysis-writer/SKILL.md)
-- [methodology-explainer](../../publishing/methodology-explainer/SKILL.md)
+- [methodology-explainer](../methodology-explainer/SKILL.md)

@@ -13,5 +13,5 @@
   "attribution": "Adapted from ur-grue (Autopunk Media Skills), Copyright (c) 2026 ur-grue, MIT.",
   "resources": [],
   "reviewNotes": "Content reviewed and adapted; exact nested rights notices and practical validation remain pending. Not enabled in MCP.",
-  "modificationNotes": "VCFJ added editorial safeguards and, where needed, corrected misleading worked examples. Preserve raw values and identifiers, distinguish missing/suppressed values from zero, confirm units before formatting, and disclose rounding and sorting. Do not silently drop records or infer the meaning of unclear fields. Examples are illustrative, not independently verified datasets."
+  "modificationNotes": "VCFJ added editorial safeguards and, where needed, corrected misleading worked examples. Preserve raw values and identifiers, distinguish missing/suppressed values from zero, confirm units before formatting, and disclose rounding and sorting. Do not silently drop records or infer the meaning of unclear fields. Examples are illustrative, not independently verified datasets. Removed the upstream evaluation score from the adapted skill, marked it pending and fixed relative links for the VCFJ layout."
 }

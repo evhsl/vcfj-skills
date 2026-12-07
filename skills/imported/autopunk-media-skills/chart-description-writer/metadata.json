@@ -13,5 +13,5 @@
   "attribution": "Adapted from ur-grue (Autopunk Media Skills), Copyright (c) 2026 ur-grue, MIT.",
   "resources": [],
   "reviewNotes": "Content reviewed and adapted; exact nested rights notices and practical validation remain pending. Not enabled in MCP.",
-  "modificationNotes": "VCFJ added editorial safeguards and, where needed, corrected misleading worked examples. Use the actual chart or supplied data. Verify dates, units and calculations. Never infer unseen trend segments. Provide concise alt text and a separate extended description or accessible data table for complex charts. Do not guarantee accessibility compliance."
+  "modificationNotes": "VCFJ added editorial safeguards and, where needed, corrected misleading worked examples. Use the actual chart or supplied data. Verify dates, units and calculations. Never infer unseen trend segments. Provide concise alt text and a separate extended description or accessible data table for complex charts. Do not guarantee accessibility compliance. Removed the upstream evaluation score from the adapted skill, marked it pending and fixed relative links for the VCFJ layout."
 }
