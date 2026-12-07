@@ -20,7 +20,7 @@ Les références institutionnelles ont servi à revoir la méthode et les condit
 | recherche-opendata | Recherche réelle sur data.gouv.fr, téléchargement auprès de l’Insee et profil du CSV du COG 2026 pour les collectivités et territoires d’outre-mer. Contrôles de lignes et de clés sur cas fictifs. |
 | fiche-entreprise | Cas LME à Trith-Saint-Léger : recoupement Sirene, RNE, Géorisques et API BODACC. Vérification des établissements, de l’absorption et de deux avis de dépôt. États financiers complets hors validation. |
 | fiche-elu | Cas réel sur Sébastien Chenu : recoupement identité/mandat, déclaration HATVP, résolution collective, vote nominatif, questions écrites et intervention orale de procédure. |
-| marches-publics | Attribution de 100 répétée et groupement de 300. Total distinct de 400, dont 100 attribuable individuellement. |
+| marches-publics | Cas réel TRILIB à Paris : quatre lignes DECP rapprochées de deux lots BOAMP, divergence de titulaire conservée et plafond total de 250 M€ vérifié. |
 | budget-collectivite | Dépenses de 100 puis 150, dont 30 correspondant à un transfert de périmètre. Variation comparable de 20 %. |
 | immobilier-dvf | Trois lignes pour deux mutations, 120 000 et 180 000 pour 60 m² chacune. Médiane de 2 500 par m². |
 | telechargement-media | WAV généré localement et collecte HTTPS publique de deux fichiers Wikimedia Commons, un audio Ogg Vorbis de 9 036 octets et une vidéo WebM VP9/Opus de 1 033 907 octets. Le collecteur conserve l’original, l’autorisation, les métadonnées FFprobe et le SHA-256. |
