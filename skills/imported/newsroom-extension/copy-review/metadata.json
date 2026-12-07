@@ -1,0 +1,16 @@
+{
+  "id": "newsroom-copy-review",
+  "name": "Copy review",
+  "description": "Review editorial copy for readability, accessibility, metadata and style without changing facts.",
+  "language": "en",
+  "category": "editorial",
+  "origin": "imported",
+  "license": "Unlicense",
+  "reviewStatus": "pending",
+  "author": "Newsroom Extension contributors (ehurrn)",
+  "sourceUrl": "https://github.com/ehurrn/newsroom-extension/blob/45ad3c145e8320697102265214ed2eba8b489c32/skills/copy-review/SKILL.md",
+  "sourceCommit": "45ad3c145e8320697102265214ed2eba8b489c32",
+  "attribution": "Original work by Newsroom Extension contributors, maintained at github.com/ehurrn/newsroom-extension; redistributed under the Unlicense.",
+  "resources": [],
+  "reviewNotes": "Original English-language guidance; readability and SEO thresholds are heuristics, not universal requirements. Preserve uncertainty and verified facts; accessibility and legal requirements must be independently checked. Functional testing and catalog activation pending."
+}
