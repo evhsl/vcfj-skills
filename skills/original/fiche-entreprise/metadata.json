@@ -14,6 +14,16 @@
       "path": "references/sources.md",
       "kind": "reference",
       "reviewed": true
+    },
+    {
+      "path": "templates/fiche.md",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "examples/lme-trith.md",
+      "kind": "reference",
+      "reviewed": true
     }
   ]
 }

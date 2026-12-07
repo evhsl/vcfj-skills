@@ -481,14 +481,28 @@
       "author": "Evann Hislers / VCFJ Skills",
       "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
       "path": "skills/original/fiche-entreprise/SKILL.md",
-      "sha256": "2596c5acc0a1acf36c4d7997ee6c584665eb88dafe0f177acdeb11af71a6d5de",
+      "sha256": "913d3c190319758e130737c68cb081b3e2a257e5415410d7c9bc6fa828d451cf",
       "resources": [
+        {
+          "id": "examples/lme-trith.md",
+          "path": "skills/original/fiche-entreprise/examples/lme-trith.md",
+          "kind": "reference",
+          "sha256": "675a281a3814c07a85f69d818b2163b22acabd57c6016a7103edbfce018d9df9",
+          "size": 4581
+        },
         {
           "id": "references/sources.md",
           "path": "skills/original/fiche-entreprise/references/sources.md",
           "kind": "reference",
           "sha256": "14503075f5f86d8d410a62e82b98006c72c7a78452cecd05aeaa793a3e9ba091",
           "size": 811
+        },
+        {
+          "id": "templates/fiche.md",
+          "path": "skills/original/fiche-entreprise/templates/fiche.md",
+          "kind": "reference",
+          "sha256": "f36e3d15be881cdf7bae095158209512ca15359e3bb4e0a822a3f2f60188050c",
+          "size": 1106
         }
       ]
     },

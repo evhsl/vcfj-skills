@@ -18,7 +18,7 @@ Les références institutionnelles ont servi à revoir la méthode et les condit
 | suivi-cada | Dates de fin de mois, année bissextile, changement d'année, date invalide et dépassement. Vérification du point de départ auprès de l'administration compétente et de la distinction entre avis et décision. |
 | recherche-legifrance | Deux versions fictives contiguës, sélection de la nouvelle au jour d'entrée en vigueur. Relecture de la procédure sur les références officielles. |
 | recherche-opendata | Recherche réelle sur data.gouv.fr, téléchargement auprès de l’Insee et profil du CSV du COG 2026 pour les collectivités et territoires d’outre-mer. Contrôles de lignes et de clés sur cas fictifs. |
-| fiche-entreprise | Deux entités à la même adresse avec des identifiants différents. Le lien capitalistique n'est pas établi. |
+| fiche-entreprise | Cas LME à Trith-Saint-Léger : recoupement Sirene, RNE, Géorisques et API BODACC. Vérification des établissements, de l’absorption et de deux avis de dépôt. États financiers complets hors validation. |
 | fiche-elu | Cas réel sur Sébastien Chenu : recoupement identité/mandat, déclaration HATVP, résolution collective, vote nominatif, questions écrites et intervention orale de procédure. |
 | marches-publics | Attribution de 100 répétée et groupement de 300. Total distinct de 400, dont 100 attribuable individuellement. |
 | budget-collectivite | Dépenses de 100 puis 150, dont 30 correspondant à un transfert de périmètre. Variation comparable de 20 %. |
