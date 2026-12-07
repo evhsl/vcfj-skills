@@ -15,3 +15,12 @@ jobs:
       - run: npm install --ignore-scripts
       - run: npm test
       - run: npm run catalog:check
+      - name: Ensure FFprobe is available
+        run: |
+          if ! command -v ffprobe >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          ffprobe -version
+      - name: Test original Python scripts offline
+        run: python3 -B -m unittest discover -s scripts -p originals_test.py -v

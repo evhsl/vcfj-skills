@@ -31,3 +31,7 @@ Les références institutionnelles ont servi à revoir la méthode et les condit
 Exécuter `npm test`, `npm run catalog:check`, `npm run audit -- --strict` et `python3 -B -m unittest discover -s scripts -p originals_test.py`.
 
 Les API nécessitant un compte et les traitements de données massifs n'ont pas été exécutés. Les scripts sont des ressources à examiner puis à exécuter localement selon la mission. Le serveur MCP les fournit comme texte avec leur provenance.
+
+## Contrôles sur chaque pull request
+
+Le workflow de validation lance les tests Python hors ligne, avec FFprobe disponible pour le test de collecte de médias. Le test d’intégration de `npm test` démarre le serveur MCP local via stdio et vérifie la recherche d’un skill, la lecture de ses instructions, l’inventaire et la lecture de ses ressources. Le code est récupéré sous forme de texte. Les tests ne soumettent aucune capture et ne nécessitent aucune clé d’API.
