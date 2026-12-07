@@ -17,7 +17,7 @@ Les références institutionnelles ont servi à revoir la méthode et les condit
 | demande-cada | Budget déjà publié et annexe introuvable. Seule l'annexe reste à demander. Le modèle permet de demander une communication partielle. |
 | suivi-cada | Dates de fin de mois, année bissextile, changement d'année, date invalide et dépassement. Vérification du point de départ auprès de l'administration compétente et de la distinction entre avis et décision. |
 | recherche-legifrance | Deux versions fictives contiguës, sélection de la nouvelle au jour d'entrée en vigueur. Relecture de la procédure sur les références officielles. |
-| recherche-opendata | CSV à séparateur point-virgule, clé à zéros initiaux, doublon et valeur vide. |
+| recherche-opendata | Recherche réelle sur data.gouv.fr, téléchargement auprès de l’Insee et profil du CSV du COG 2026 pour les collectivités et territoires d’outre-mer. Contrôles de lignes et de clés sur cas fictifs. |
 | fiche-entreprise | Deux entités à la même adresse avec des identifiants différents. Le lien capitalistique n'est pas établi. |
 | fiche-elu | Absence et vote contre séparés dans un scrutin fictif. |
 | marches-publics | Attribution de 100 répétée et groupement de 300. Total distinct de 400, dont 100 attribuable individuellement. |

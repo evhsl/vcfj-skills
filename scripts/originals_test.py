@@ -225,5 +225,37 @@ class MediaTests(unittest.TestCase):
                     self.module.url_https(url)
 
 
+class OpenDataTests(unittest.TestCase):
+    def setUp(self):
+        dossier = tempfile.TemporaryDirectory()
+        self.addCleanup(dossier.cleanup)
+        self.csv = Path(dossier.name) / "donnees.csv"
+        script = ORIGINAUX / "recherche-opendata/scripts/donnees_ouvertes.py"
+        spec = spec_from_file_location("donnees_ouvertes", script)
+        self.module = module_from_spec(spec)
+        spec.loader.exec_module(self.module)
+
+    def test_profil_preserve_les_codes_et_distingue_les_anomalies(self):
+        contenu = "zone;code;valeur\nA;001;0\nA;001; \nA;1;2\nA;;NA\nB;001;3\nX;1\n"
+        self.csv.write_text(contenu, encoding="utf-8-sig")
+        rapport = self.module.profiler(self.csv, ";", "utf-8-sig", ["zone", "code"])
+        self.assertEqual(rapport["lignes_regulieres"], 5)
+        self.assertEqual(rapport["lignes_irregulieres"], 1)
+        self.assertEqual(rapport["cellules_vides"], {"zone":0,"code":1,"valeur":1})
+        self.assertEqual(rapport["cles_incompletes"], 1)
+        self.assertEqual(rapport["lignes_en_exces_sur_cle"], 1)
+        self.assertEqual(rapport["sha256"], hashlib.sha256(self.csv.read_bytes()).hexdigest())
+
+    def test_refuse_entete_ambigue_et_cle_absente(self):
+        self.csv.write_text("code,code\n1,2\n")
+        with self.assertRaises(ValueError):
+            self.module.profiler(self.csv, ",", "utf-8", [])
+        self.csv.write_text("code,valeur\n1,2\n")
+        with self.assertRaises(ValueError):
+            self.module.profiler(self.csv, ",", "utf-8", ["region"])
+        rapport = self.module.profiler(self.csv, ",", "utf-8", [])
+        self.assertIsNone(rapport["lignes_en_exces_sur_cle"])
+
+
 if __name__ == "__main__":
     unittest.main()
