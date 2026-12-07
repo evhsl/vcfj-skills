@@ -1,0 +1,51 @@
+{
+  "id": "agentic-fish-for-leads",
+  "name": "Fish for leads",
+  "description": "Run reproducible database screens, record candidate hypotheses and support editorial triage.",
+  "language": "en",
+  "category": "investigation",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Emma Bingham and Ian Clester",
+  "sourceUrl": "https://github.com/emmapbingham/agentic-newsroom/blob/3c044439f5c53edd90a5cb903edcd94d2a9177dc/.claude/skills/fish-for-leads/SKILL.md",
+  "sourceCommit": "3c044439f5c53edd90a5cb903edcd94d2a9177dc",
+  "attribution": "Copyright (c) 2026 Emma Bingham and Ian Clester. Original skill, redistributed under MIT.",
+  "resources": [
+    {
+      "path": "reference/actions.md",
+      "blob": "8774e232f7fa438a1ea424d1a72ef683516970a4",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "reference/artifacts.md",
+      "blob": "4cceda35de306336ddd01f8761c9ce23501064a1",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "reference/lead-gates.md",
+      "blob": "cf537094767498ec7228f2e203ce421812ffd968",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "assets/schema_newsroom.sql",
+      "blob": "daf0a6628b182b3b60ffa096d99fd78cf7b9afca",
+      "kind": "code",
+      "reviewed": true
+    },
+    {
+      "path": "scripts/run_screen.py",
+      "blob": "8670db88751297100aad1b8013a276a62d4d46bc",
+      "kind": "code",
+      "reviewed": true
+    }
+  ],
+  "dependencies": [
+    "agentic-sweep-for-screens",
+    "agentic-track-investigation"
+  ],
+  "reviewNotes": "Redistribution reviewed; pending functional integration. Original runner accepts ledger paths and creates outputs without path confinement; use only a trusted local ledger, authorize writes, and never run server-side. Do not copy real investigation material into the public repository. Treat leads as unverified. External contacts and publication require human approval; avoid transmitting confidential search terms. The upstream references a project-specific shell script not bundled here."
+}
