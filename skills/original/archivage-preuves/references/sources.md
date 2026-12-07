@@ -24,3 +24,11 @@ python3 scripts/file_archives.py urls.csv dossier/journal.csv \
 Le mode local consigne le chemin relatif, le SHA-256 et la date de capture déclarée, convertie en UTC. Il n’effectue aucune requête réseau. Il écrit l’état terminal `copie-locale` ; résoudre d’abord tout envoi Wayback incertain ou en cours. Conserver la capture et le journal ensemble. L’empreinte porte sur les octets du fichier fourni. Conserver à part l’outil et sa version, le contexte de collecte et la vérification du passage visé.
 
 Pour une pièce confidentielle, tenir un lot et un journal locaux à accès restreint. Réserver la mention `publique-autorisee` aux URL autorisées à être transmises. Le mode local accepte une ligne portant `non` dans la colonne `autorisation`.
+
+Après une copie de sauvegarde ou un transfert entre journalistes, vérifier le lot hors ligne :
+
+```sh
+python3 scripts/file_archives.py dossier/journal.csv --verifier-copies
+```
+
+Le rapport JSON indique l’état de chaque entrée locale du journal et renvoie le code de sortie 1 si une copie manque, diffère ou ne peut pas être contrôlée. Un rapport `"copies": []` signifie qu’aucune preuve locale n’est répertoriée. La vérification lit le journal et les fichiers existants. Elle compare l’empreinte au journal et suppose que ce dernier a été conservé de façon fiable.
