@@ -1,0 +1,5 @@
+# Import and review
+
+Run `npm run discover` to inventory upstream files. Inspect the pinned source commit, license and nested notices, third-party content, dependencies, and instructions. Record a reviewed entry in `registry/approvals.json` with repository, commit, path, license, licenseHash, licensePath, id, name, description, language, category, author, attribution, reviewer, reviewed:true and resources (explicit upstream paths, [] if none). A reviewer must establish redistribution rights; a license classifier is not legal clearance.
+
+Run `npm run import` locally. Files are staged in a fresh temporary directory outside the public repository, with pending metadata. Only text resources are supported; scripts are never executed or imported automatically. Inspect the staged files, resolve dependency and attribution issues, then explicitly copy the reviewed skill into skills/imported/ and set reviewStatus to approved. Run `npm run catalog` and tests before committing. Keep upstream notices intact. Do not upload unreviewed staging contents as public Actions artifacts.
