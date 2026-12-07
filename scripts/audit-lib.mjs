@@ -77,7 +77,7 @@ export async function auditLibrary(root){
           record.sha256=digest(skill.bytes);
           fingerprints.set(record,{exact:record.sha256,normalized:digest(normal(body(skill.text))),grams:shingles(skill.text)});
           for(const [code,detail,regex] of patterns) if(regex.test(skill.text)) add(id,code,'review',detail);
-          const refs=[...skill.text.matchAll(/\](((?:\.\/)?(?:references?|templates|assets|scripts)\/[a-zA-Z0-9_./-]+)\)/g),...skill.text.matchAll(/`((?:references?|templates|assets|scripts)\/[a-zA-Z0-9_./-]+\.[a-zA-Z0-9]+)`/g)].map(x=>x[1].replace(/^\.\//,''));
+          const refs=[...skill.text.matchAll(/\]\(((?:\.\/)?(?:references?|templates|assets|scripts)\/[a-zA-Z0-9_./-]+)\)/g),...skill.text.matchAll(/`((?:references?|templates|assets|scripts)\/[a-zA-Z0-9_./-]+\.[a-zA-Z0-9]+)`/g)].map(x=>x[1].replace(/^\.\//,''));
           for(const ref of [...new Set(refs)].sort(sort)){
             try{await inspectFile(dir,ref);}catch{add(id,'missing-reference','review',ref);}
           }
