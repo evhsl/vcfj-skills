@@ -11,7 +11,7 @@ license: MIT
 3. Vérifie le régime applicable au jour de la demande. Examine le caractère achevé et préparatoire du document, les secrets et la possibilité d'occultation. Pour un régime spécial (environnement, archives, fiscalité, etc.), vérifie d'abord son articulation avec le CRPA.
 4. Rédige une demande précise par document. Demande une copie électronique dans le format existant, propose une communication partielle si nécessaire et prépare une relance distincte. Indique les canaux, pièces et dates à conserver. Remets les deux brouillons sans les envoyer.
 
-Consulte [les sources et modalités](references/sources.md) au moment d'utiliser la méthode. Utilise [le modèle](templates/dossier.md) pour restituer le dossier.
+Consulte [les sources et modalités](references/sources.md) au moment d'utiliser la méthode. Utilise [le modèle](templates/dossier.md) pour restituer le dossier. Le [cas TRILIB](examples/trilib.md) montre comment identifier le détenteur et demander deux actes précis.
 
 ## Provenance et restitution
 

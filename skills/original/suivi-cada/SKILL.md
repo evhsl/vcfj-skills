@@ -12,7 +12,7 @@ license: MIT
 4. Prépare le dossier CADA en reliant les demandes aux refus et aux pièces. Pour le tribunal, identifie la décision prise après saisine, la juridiction compétente, les conclusions demandées et les voies de dépôt. Pour une échéance proche, contestée ou possiblement dépassée, faire contrôler le dossier avant dépôt.
 5. Restitue une chronologie datée, les dates candidates, leur statut, les pièces manquantes et les brouillons. Ne dépose rien automatiquement.
 
-Consulte [les sources et modalités](references/sources.md) au moment d'utiliser la méthode. Utilise [le modèle](templates/dossier.md) pour restituer le dossier. Le [script local](scripts/echeance.py) peut être exécuté séparément après examen du code.
+Consulte [les sources et modalités](references/sources.md) au moment d'utiliser la méthode. Utilise [le modèle](templates/dossier.md) pour restituer le dossier. Le [cas des deux refus](examples/deux-refus.md) montre quels événements dater et quels repères restent à confirmer. Le [script local](scripts/echeance.py) peut être exécuté séparément après examen du code.
 
 ## Provenance et restitution
 

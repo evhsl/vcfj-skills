@@ -19,6 +19,11 @@
       "path": "templates/dossier.md",
       "kind": "reference",
       "reviewed": true
+    },
+    {
+      "path": "examples/trilib.md",
+      "kind": "reference",
+      "reviewed": true
     }
   ]
 }

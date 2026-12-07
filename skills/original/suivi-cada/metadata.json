@@ -24,6 +24,11 @@
       "path": "scripts/echeance.py",
       "kind": "code",
       "reviewed": true
+    },
+    {
+      "path": "examples/deux-refus.md",
+      "kind": "reference",
+      "reviewed": true
     }
   ]
 }
