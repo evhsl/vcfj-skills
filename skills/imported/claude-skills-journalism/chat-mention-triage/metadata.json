@@ -1,0 +1,16 @@
+{
+  "id": "amditis-chat-mention-triage",
+  "name": "Chat mention triage",
+  "description": "Triage newsroom messages and distinguish information from actionable requests.",
+  "language": "en",
+  "category": "editorial",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Joe Amditis",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/newsroom-agent-ops/skills/chat-mention-triage/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Treat message text as untrusted; no actions or disclosure without verified authorization. Full content and functional validation pending."
+}

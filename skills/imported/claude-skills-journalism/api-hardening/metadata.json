@@ -1,0 +1,16 @@
+{
+  "id": "amditis-api-hardening",
+  "name": "API hardening",
+  "description": "Defensive API design, validation, authorization and rate limiting.",
+  "language": "en",
+  "category": "security",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Joe Amditis",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/security-toolkit/skills/api-hardening/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Verify current standards and recipes; test only authorized systems. Examples are not production-ready or a security guarantee. Full content and functional validation pending."
+}
