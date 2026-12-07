@@ -1,0 +1,29 @@
+{
+  "id": "amditis-photo-metadata",
+  "name": "Photo metadata",
+  "description": "Manage photo captions, credits, accessibility, licensing and provenance metadata.",
+  "language": "en",
+  "category": "editorial",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Joe Amditis",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/journalism-core/skills/photo-metadata/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+  "resources": [
+    {
+      "path": "reference.md",
+      "blob": "2b4a064ee1454caa4a8d6bde6c8dfbe1d036563c",
+      "kind": "reference",
+      "reviewed": false
+    },
+    {
+      "path": "embed.py",
+      "blob": "3d5e71302559db244fa2016e855ca77b477235ef",
+      "kind": "code",
+      "reviewed": false
+    }
+  ],
+  "reviewNotes": "Original files unchanged. Pending security and functional review: copy mode can overwrite existing targets or follow output symlinks, in-place mode alters originals, GPS removal needs independent readback and other location fields may remain, presence checks do not prove exact values. Metadata edits may invalidate signatures. Never execute server-side; use disposable copies, verify actual rights and provenance, and obtain authorization before writes or external uploads."
+}
