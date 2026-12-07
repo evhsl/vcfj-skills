@@ -8,6 +8,11 @@ version: 1.0
 eval_score: 4.3
 tags: [tables, data formatting, publication, copy editing]
 ---
+
+## VCFJ editorial safeguards (adaptation)
+
+Preserve raw values and identifiers, distinguish missing/suppressed values from zero, confirm units before formatting, and disclose rounding and sorting. Do not silently drop records or infer the meaning of unclear fields. Examples are illustrative, not independently verified datasets.
+
 # Data Table Formatter
 
 ## What This Skill Does

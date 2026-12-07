@@ -4,13 +4,14 @@
   "description": "Draft chart captions and accessible descriptions grounded in the underlying data.",
   "language": "en",
   "category": "datajournalism",
-  "origin": "imported",
+  "origin": "adapted",
   "license": "MIT",
   "reviewStatus": "pending",
   "author": "ur-grue (Autopunk Media Skills)",
   "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/data-journalism/visualization/chart-description-writer/SKILL.md",
   "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
-  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "attribution": "Adapted from ur-grue (Autopunk Media Skills), Copyright (c) 2026 ur-grue, MIT.",
   "resources": [],
-  "reviewNotes": "Verify chart and figures, distinguish alt text from extended descriptions, and avoid unsupported trends or accessibility compliance guarantees. Root MIT license checked; nested notices, full content and functional validation pending."
+  "reviewNotes": "Content reviewed and adapted; exact nested rights notices and practical validation remain pending. Not enabled in MCP.",
+  "modificationNotes": "VCFJ added editorial safeguards and, where needed, corrected misleading worked examples. Use the actual chart or supplied data. Verify dates, units and calculations. Never infer unseen trend segments. Provide concise alt text and a separate extended description or accessible data table for complex charts. Do not guarantee accessibility compliance."
 }

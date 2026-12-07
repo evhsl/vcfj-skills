@@ -8,6 +8,11 @@ version: 1.0
 eval_score: 4.5
 tags: [charts, accessibility, alt-text, data visualization, publication]
 ---
+
+## VCFJ editorial safeguards (adaptation)
+
+Use the actual chart or supplied data. Verify dates, units and calculations. Never infer unseen trend segments. Provide concise alt text and a separate extended description or accessible data table for complex charts. Do not guarantee accessibility compliance.
+
 # Chart Description Writer
 
 ## What This Skill Does
@@ -54,13 +59,13 @@ Alt-text also needed: Yes
 ### Output
 **Caption:**
 
-The gap between capital city house prices and the national average has nearly doubled since 2019. Capital prices now sit 85% above the national average — up from a 52% premium five years ago. The divergence accelerated sharply after 2020 and has not reversed. Source: National Land Registry, 2026.
+The capital city price premium increased by 33 percentage points between 2019 and 2025. Capital prices now sit 85% above the national average — up from a 52% premium in 2019. The supplied summary describes a widening gap after 2020. Source: National Land Registry, 2026.
 
 ---
 
 **Alt-text:**
 
-Line chart showing average house prices from 2015 to 2025. Two lines are plotted: the national average and the capital city average. Both lines rise across the period. The capital city line rises more steeply from 2020 onward, reaching approximately 85% above the national average by 2025, compared to a 52% premium in 2019. The gap between the two lines widens markedly after 2020. Source: National Land Registry, 2026.
+Line chart showing average house prices from 2015 to 2025. Two lines are plotted: the national average and the capital city average. The supplied summary reports a widening price premium after 2020, reaching approximately 85% above the national average by 2025, compared to a 52% premium in 2019. The gap between the two lines widens markedly after 2020. Source: National Land Registry, 2026.
 
 ## Known Limitations
 - This skill writes from a description of the chart, not the chart itself. If the description omits data points or mischaracterises the trend, the caption will reflect that error. Always verify the description against the actual chart before publishing.
