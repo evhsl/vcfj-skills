@@ -603,14 +603,21 @@
       "author": "Evann Hislers / VCFJ Skills",
       "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
       "path": "skills/original/recherche-opendata/SKILL.md",
-      "sha256": "009a73a14101db355f3a0295e141148849a7010093cb282965224fa01b7a4bac",
+      "sha256": "9cc4ca8b3ab9faf5b68ee501807d1cb17d84d8d6dcb8059c55dc6c0eb3558ad9",
       "resources": [
         {
           "id": "references/sources.md",
           "path": "skills/original/recherche-opendata/references/sources.md",
           "kind": "reference",
-          "sha256": "83bbf30ffa7c3bcae454e947c9380b13b7ba701a81188a1d24417e8e1774a828",
-          "size": 1397
+          "sha256": "af1f4e1c8fda40262a9163c2a33e7da3b422aba9a8342a063fc1078e2e8ae75d",
+          "size": 3361
+        },
+        {
+          "id": "scripts/donnees_ouvertes.py",
+          "path": "skills/original/recherche-opendata/scripts/donnees_ouvertes.py",
+          "kind": "code",
+          "sha256": "332fdc304d8f423afcd3dffa58bfa33ef81b9baffb4d6e1db13cac10f76ede23",
+          "size": 4936
         }
       ]
     },
