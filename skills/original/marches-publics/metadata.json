@@ -14,6 +14,16 @@
       "path": "references/sources.md",
       "kind": "reference",
       "reviewed": true
+    },
+    {
+      "path": "templates/rapprochement.md",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "examples/trilib-paris.md",
+      "kind": "reference",
+      "reviewed": true
     }
   ]
 }
