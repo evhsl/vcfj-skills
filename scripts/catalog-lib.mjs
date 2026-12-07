@@ -15,9 +15,12 @@ export function validateMetadata(m){
   if(!['original','imported','adapted'].includes(m.origin)) throw Error('Invalid origin');
   if(m.reviewStatus!=='approved') throw Error('Not approved');
   if(m.origin!=='original'){
+    if(!['MIT','Unlicense'].includes(m.license)) throw Error('License not enabled for redistribution');
+    if(m.origin==='adapted' && (typeof m.modificationNotes!=='string'||!m.modificationNotes.trim())) throw Error('Adaptation requires modification notes');
     for(const key of ['author','sourceUrl','sourceCommit','attribution']) if(typeof m[key]!=='string'||!m[key].trim()) throw Error('Missing '+key);
     if(!/^[a-f0-9]{40}$/.test(m.sourceCommit)) throw Error('Invalid source commit');
-    if(new URL(m.sourceUrl).protocol!=='https:') throw Error('Invalid source URL');
+    const url=new URL(m.sourceUrl);
+    if(url.protocol!=='https:'||url.hostname!=='github.com'||!url.pathname.includes('/blob/'+m.sourceCommit+'/')) throw Error('Source URL must identify pinned GitHub file');
   }
   return m;
 }
