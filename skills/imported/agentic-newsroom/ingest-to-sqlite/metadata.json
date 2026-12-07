@@ -1,0 +1,29 @@
+{
+  "id": "agentic-ingest-to-sqlite",
+  "name": "Ingest to SQLite",
+  "description": "Build a normalized, auditable SQLite database with source provenance and reconciliation.",
+  "language": "en",
+  "category": "datajournalism",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "approved",
+  "author": "Emma Bingham and Ian Clester",
+  "sourceUrl": "https://github.com/emmapbingham/agentic-newsroom/blob/3c044439f5c53edd90a5cb903edcd94d2a9177dc/.claude/skills/ingest-to-sqlite/SKILL.md",
+  "sourceCommit": "3c044439f5c53edd90a5cb903edcd94d2a9177dc",
+  "attribution": "Copyright (c) 2026 Emma Bingham and Ian Clester. Original skill, redistributed under MIT.",
+  "resources": [
+    {
+      "path": "scripts/check_db.py",
+      "blob": "3ec237f10a8e1931a0ac342e08a0bc62dda38497",
+      "kind": "code",
+      "reviewed": true
+    },
+    {
+      "path": "reference/patterns.md",
+      "blob": "c408407884d674994504215cdcfada0f328c0de6",
+      "kind": "reference",
+      "reviewed": true
+    }
+  ],
+  "reviewNotes": "Use only a disposable working database; rebuild examples disable durability and drop tables. Verifier assumes conventional trusted table names; review identifiers before execution. Static review only; functional testing pending."
+}
