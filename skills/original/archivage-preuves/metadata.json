@@ -24,6 +24,11 @@
       "path": "scripts/file_archives.py",
       "kind": "code",
       "reviewed": true
+    },
+    {
+      "path": "scripts/chercher_capture.py",
+      "kind": "code",
+      "reviewed": true
     }
   ]
 }

@@ -32,3 +32,15 @@ python3 scripts/file_archives.py dossier/journal.csv --verifier-copies
 ```
 
 Le rapport JSON indique l’état de chaque entrée locale du journal et renvoie le code de sortie 1 si une copie manque, diffère ou ne peut pas être contrôlée. Un rapport `"copies": []` signifie qu’aucune preuve locale n’est répertoriée. La vérification lit le journal et les fichiers existants. Elle compare l’empreinte au journal et suppose que ce dernier a été conservé de façon fiable.
+
+## Rechercher une capture existante
+
+L’[API Wayback Availability](https://archive.org/help/wayback_api.php) répond en JSON à un GET sur `https://archive.org/wayback/available`. Le script cherche la capture que le service signale comme la plus proche de la date demandée. Elle peut être antérieure ou postérieure à cette date. Une réponse vide signifie qu’aucune capture n’a été signalée par cette requête. En cas de limitation ou d’erreur HTTP, arrêter les requêtes et suivre les indications du service.
+
+Conserver les deux scripts du dossier `scripts/` ensemble. Exemple testé le 7 décembre 2026 avec la requête publique suivante :
+
+```sh
+python3 scripts/chercher_capture.py --url-publique-autorisee https://example.org/ --date 2020-01-01
+```
+
+Le service a signalé une capture du 31 décembre 2019 à 07:15:56 UTC. Le script renvoie un lien en HTTPS et l’état `capture-a-controler`. Comparer l’URL, la date et le passage visible avant de citer cette capture. La recherche transmet l’URL au service, sans clé, soumission d’une nouvelle capture ou modification du journal. N’utiliser que des URL dont cette transmission est autorisée.

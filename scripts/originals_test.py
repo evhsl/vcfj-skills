@@ -7,7 +7,7 @@ from datetime import date, datetime, timedelta, timezone
 from importlib.util import module_from_spec, spec_from_file_location
 import io
 import json
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 from urllib.error import HTTPError, URLError
 from pathlib import Path
 import shutil
@@ -379,6 +379,47 @@ class DVFTests(unittest.TestCase):
         csv_ecrire(self.csv, ("date_mutation", "code_commune"), ("2025-01-01", "92048"))
         with self.assertRaises(ValueError):
             self.module.agreger(self.csv, "92048", date(2025, 1, 1), date(2025, 12, 31), "Maison")
+
+
+class WaybackDisponibiliteTests(unittest.TestCase):
+    def setUp(self):
+        script = ORIGINAUX / "archivage-preuves/scripts/chercher_capture.py"
+        spec = spec_from_file_location("chercher_capture", script)
+        self.module = module_from_spec(spec)
+        with patch.object(sys, "path", [str(script.parent), *sys.path]):
+            spec.loader.exec_module(self.module)
+        self.connexion = Mock()
+
+    def repondre(self, contenu):
+        self.connexion.open.return_value = io.BytesIO(json.dumps(contenu).encode())
+
+    def test_recherche_en_lecture_seule_et_lien_a_controler(self):
+        self.repondre({"archived_snapshots": {"closest": {
+            "available": True, "status": "200", "timestamp": "20191231071556",
+            "url": "http://web.archive.org/web/20191231071556/https://example.org/",
+        }}})
+        resultat = self.module.chercher("https://example.org/", date(2020, 1, 1), self.connexion)
+        requete = self.connexion.open.call_args.args[0]
+        self.assertEqual(requete.get_method(), "GET")
+        self.assertTrue(requete.full_url.startswith("https://archive.org/wayback/available?"))
+        self.assertIn("timestamp=20200101000000", requete.full_url)
+        self.assertIsNone(requete.get_header("Authorization"))
+        self.assertEqual(resultat["etat"], "capture-a-controler")
+        self.assertEqual(resultat["capture_utc"], "2019-12-31T07:15:56+00:00")
+        self.assertTrue(resultat["url_archive"].startswith("https://web.archive.org/"))
+
+    def test_absence_signalee_et_reponse_malformee_distinctes(self):
+        self.repondre({"archived_snapshots": {}})
+        self.assertEqual(self.module.chercher("https://example.org/", connexion=self.connexion)["etat"],
+                         "aucune-capture-signalee")
+        self.repondre({"message": "erreur"})
+        with self.assertRaises(ValueError):
+            self.module.chercher("https://example.org/", connexion=self.connexion)
+
+    def test_refuse_url_avec_parametres_avant_la_requete(self):
+        with self.assertRaises(ValueError):
+            self.module.chercher("https://example.org/?token=test", connexion=self.connexion)
+        self.connexion.open.assert_not_called()
 
 
 if __name__ == "__main__":
