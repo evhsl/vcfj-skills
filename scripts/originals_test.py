@@ -257,5 +257,43 @@ class OpenDataTests(unittest.TestCase):
         self.assertIsNone(rapport["lignes_en_exces_sur_cle"])
 
 
+class DVFTests(unittest.TestCase):
+    def setUp(self):
+        dossier = tempfile.TemporaryDirectory()
+        self.addCleanup(dossier.cleanup)
+        self.csv = Path(dossier.name) / "dvf.csv"
+        script = ORIGINAUX / "immobilier-dvf/scripts/agreger_dvf.py"
+        spec = spec_from_file_location("agreger_dvf", script)
+        self.module = module_from_spec(spec)
+        spec.loader.exec_module(self.module)
+
+    def test_exclut_mutation_multiligne_apres_regroupement_et_lots_multiples(self):
+        en_tete = ("id_mutation", "date_mutation", "code_commune", "nature_mutation",
+                   "type_local", "valeur_fonciere", "surface_reelle_bati", "nombre_lots")
+        csv_ecrire(
+            self.csv, en_tete,
+            ("A", "2025-01-01", "92048", "Vente", "Appartement", "100000", "50", "1"),
+            ("B", "2025-12-31", "92048", "Vente", "Appartement", "160000", "40", "1"),
+            ("C", "2025-02-01", "92048", "Vente", "Appartement", "700000", "50", "1"),
+            ("C", "2025-02-01", "92073", "Vente", "Dépendance", "700000", "", "1"),
+            ("D", "2025-03-01", "92048", "Vente", "Appartement", "900000", "80", "2"),
+            ("E", "2025-04-01", "92048", "Vente", "Appartement", "Infinity", "20", "1"),
+            ("", "2025-05-01", "92048", "Vente", "Appartement", "3000", "10", "0"),
+        )
+        resultat = self.module.agreger(self.csv, "92048", date(2025, 1, 1), date(2025, 12, 31), "Appartement")
+        self.assertEqual(resultat["mutations_identifiees"], 5)
+        self.assertEqual(resultat["lignes_sans_identifiant"], 1)
+        self.assertEqual(resultat["mutations_retenues"], 2)
+        self.assertEqual(resultat["exclusions"],
+                         {"plusieurs_lignes": 1, "nature_ou_type": 0, "lots": 1, "prix_ou_surface": 1})
+        self.assertEqual(resultat["prix_m2_median_eur"], "3000.00")
+        self.assertEqual((resultat["prix_m2_q1_eur"], resultat["prix_m2_q3_eur"]), ("2500.00", "3500.00"))
+
+    def test_refuse_source_sans_identifiant(self):
+        csv_ecrire(self.csv, ("date_mutation", "code_commune"), ("2025-01-01", "92048"))
+        with self.assertRaises(ValueError):
+            self.module.agreger(self.csv, "92048", date(2025, 1, 1), date(2025, 12, 31), "Maison")
+
+
 if __name__ == "__main__":
     unittest.main()
