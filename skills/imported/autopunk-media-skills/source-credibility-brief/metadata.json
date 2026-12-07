@@ -1,0 +1,16 @@
+{
+  "id": "autopunk-source-credibility-brief",
+  "name": "Source credibility brief",
+  "description": "Assess claim-specific expertise, evidence quality and corroboration needs.",
+  "language": "en",
+  "category": "verification",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "ur-grue (Autopunk Media Skills)",
+  "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/magazine-journalism/fact-checking/source-credibility-brief/SKILL.md",
+  "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Do not equate professional status with credibility or infer ideological biases without evidence; evaluate each claim independently. Root MIT license checked; nested notices, full content and functional validation pending."
+}

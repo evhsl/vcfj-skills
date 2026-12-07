@@ -1,0 +1,16 @@
+{
+  "id": "autopunk-source-research-brief",
+  "name": "Source research brief",
+  "description": "Prepare interviews using relevant professional background and verified public statements.",
+  "language": "en",
+  "category": "research",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "ur-grue (Autopunk Media Skills)",
+  "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/magazine-journalism/investigation/source-research-brief/SKILL.md",
+  "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Limit research to relevant professional information; verify claims and conflicts, do not infer motives or collect unrelated personal details. Root MIT license checked; nested notices, full content and functional validation pending."
+}

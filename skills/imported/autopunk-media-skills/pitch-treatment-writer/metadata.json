@@ -1,0 +1,16 @@
+{
+  "id": "autopunk-pitch-treatment-writer",
+  "name": "Documentary pitch treatment",
+  "description": "Structure documentary proposals for commissioners and funders.",
+  "language": "en",
+  "category": "multimedia",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "ur-grue (Autopunk Media Skills)",
+  "sourceUrl": "https://github.com/ur-grue/autopunk-media-skills/blob/39e119bfef25957223d6c44fccab0329e936d2f6/skills/tv-documentary/development/pitch-treatment-writer/SKILL.md",
+  "sourceCommit": "39e119bfef25957223d6c44fccab0329e936d2f6",
+  "attribution": "Copyright (c) 2026 ur-grue. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Distinguish projected scenes and confirmed access, never invent facts, contributor details, outcomes or funding commitments. Root MIT license checked; nested notices, full content and functional validation pending."
+}
