@@ -463,11 +463,41 @@ class MarchesTests(unittest.TestCase):
         rapport = json.loads(resultat.stdout)
         self.assertEqual(rapport["lots_distincts"], 7)
         self.assertEqual(rapport["repetitions"], 1)
+        self.assertNotIn("titulaires_recurrents", rapport)
         self.assertEqual(rapport["plafonds_totaux_eur"], "900.06")
         self.assertEqual(rapport["non_ventiles"]["groupement"]["plafonds_eur"], "300.00")
         self.assertEqual(rapport["part_top5_sur_plafonds_ventiles_pct"], "83.33")
         self.assertEqual(rapport["part_top5_sur_tous_les_plafonds_pct"], "55.56")
         self.assertEqual(rapport["titulaires"][0]["siren"], "000000001")
+
+    def test_recurrence_sur_annees_distinctes_et_lots_dedupliques(self):
+        self.csv.write_text(self.entete.rstrip() + ";annee_notification\n"
+            + "12345678900001;1;100;000000001;unique;avis;2025\n"
+            + "12345678900001;1;100;000000001;unique;DECP;2025\n"
+            + "12345678900001;2;110;000000001;unique;avis;2024\n"
+            + "12345678900001;3;120;000000002;unique;avis;2024\n"
+            + "12345678900001;4;130;;groupement;avis;2026\n")
+        resultat = executer("marches-publics", "concentration.py", self.csv)
+        self.assertEqual(resultat.returncode, 0, resultat.stderr)
+        rapport = json.loads(resultat.stdout)
+        self.assertEqual(rapport["annees_observees"], [2024, 2025, 2026])
+        self.assertEqual(rapport["titulaires_recurrents"], 1)
+        titulaire = rapport["titulaires"][0]
+        self.assertTrue(titulaire["recurrent"])
+        self.assertEqual(titulaire["par_annee"], [
+            {"annee": 2024, "lots": 1, "plafonds_eur": "110.00"},
+            {"annee": 2025, "lots": 1, "plafonds_eur": "100.00"},
+        ])
+        self.assertFalse(rapport["titulaires"][1]["recurrent"])
+
+    def test_refuse_annee_manquante_ou_incompatible(self):
+        origine = self.entete.rstrip() + ";annee_notification\n" + "12345678900001;1;100;000000001;unique;avis;2025\n"
+        for annee, message in (("", "Année de notification invalide"), ("2024", "Versions incompatibles")):
+            with self.subTest(annee=annee):
+                self.csv.write_text(origine + f"12345678900001;1;100;000000001;unique;DECP;{annee}\n")
+                resultat = executer("marches-publics", "concentration.py", self.csv)
+                self.assertEqual(resultat.returncode, 1)
+                self.assertIn(message, resultat.stderr)
 
     def test_refuse_deux_plafonds_incompatibles_pour_un_lot(self):
         self.csv.write_text(self.entete
