@@ -1,0 +1,16 @@
+{
+  "id": "amditis-web-archiving",
+  "name": "Web archiving",
+  "description": "Retrieve historical web captures and preserve authorized public web evidence.",
+  "language": "en",
+  "category": "research",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Joe Amditis",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/research-toolkit/skills/web-archiving/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Do not use archives to bypass access restrictions or expose confidential URLs; verify service availability, validate redirects and obtain authorization before external archiving. Embedded sample code is not production-ready. Functional validation pending."
+}
