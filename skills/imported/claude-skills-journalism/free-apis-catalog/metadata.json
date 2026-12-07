@@ -1,0 +1,16 @@
+{
+  "id": "amditis-free-apis-catalog",
+  "name": "Free APIs catalog",
+  "description": "Discover journalism-relevant data APIs and evaluate access, quotas and usage rights.",
+  "language": "en",
+  "category": "research",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Joe Amditis",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/research-toolkit/skills/free-apis-catalog/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+  "resources": [],
+  "reviewNotes": "Provider quotas and terms are a historical snapshot, not verified in this import. Recheck official documentation before use; no paid or credentialed actions without authorization. Full functional validation pending."
+}

@@ -1,0 +1,53 @@
+{
+  "id": "amditis-brazil-records-requests",
+  "name": "Brazil records requests",
+  "description": "Prepare Brazilian public records requests and administrative appeals.",
+  "language": "en",
+  "category": "public-records",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Reinaldo Chaves (contributor), Joe Amditis (repository maintainer)",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/journalism-core/skills/brazil-records-requests/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Contributed by Reinaldo Chaves (@reichaves), PR https://github.com/jamditis/claude-skills-journalism/pull/267. Repository MIT notice: Copyright (c) 2025 Joe Amditis.",
+  "resources": [
+    {
+      "path": "templates/pedido-inicial.md",
+      "blob": "b32c3c271b4b361332a589654a891b2d7c617f6b",
+      "kind": "reference",
+      "reviewed": false
+    },
+    {
+      "path": "templates/pedido-base-de-dados.md",
+      "blob": "40ed89780ec4a92f13f0db5cc37898c5f4609daf",
+      "kind": "reference",
+      "reviewed": false
+    },
+    {
+      "path": "templates/recurso-1a-instancia.md",
+      "blob": "aea7c40b164312f145edbebb17d04a439e29d0da",
+      "kind": "reference",
+      "reviewed": false
+    },
+    {
+      "path": "templates/recurso-2a-instancia.md",
+      "blob": "3a4028a85dd2ee0c24561bb1c8e4f1b5afb21911",
+      "kind": "reference",
+      "reviewed": false
+    },
+    {
+      "path": "templates/recurso-cgu.md",
+      "blob": "48fea77f1d29219b1962c62e5621af65c45e7f70",
+      "kind": "reference",
+      "reviewed": false
+    },
+    {
+      "path": "templates/recurso-cmri.md",
+      "blob": "1f9390a019fecca7a47738c65c0ffc867cc151b6",
+      "kind": "reference",
+      "reviewed": false
+    }
+  ],
+  "reviewNotes": "Original contribution credited to Reinaldo Chaves in PR #267. Verify current consolidated law, local procedure, deadlines and precedent before reliance; no automatic filing or disclosure of personal data. Full functional validation pending."
+}

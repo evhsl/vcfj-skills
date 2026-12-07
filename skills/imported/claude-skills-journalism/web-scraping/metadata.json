@@ -1,0 +1,23 @@
+{
+  "id": "amditis-web-scraping",
+  "name": "Web scraping",
+  "description": "Collect authorized public web content and handle extraction failures responsibly.",
+  "language": "en",
+  "category": "collection",
+  "origin": "imported",
+  "license": "MIT",
+  "reviewStatus": "pending",
+  "author": "Joe Amditis",
+  "sourceUrl": "https://github.com/jamditis/claude-skills-journalism/blob/dc20f2fcce314195ff3bf6b5057f36153df293eb/dev-toolkit/skills/web-scraping/SKILL.md",
+  "sourceCommit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "attribution": "Copyright (c) 2025 Joe Amditis. Original skill, redistributed under MIT.",
+  "resources": [
+    {
+      "path": "references/browser-automation.md",
+      "blob": "7b3f99f7548872d816e21c1e9fd0225810a6a7fa",
+      "kind": "reference",
+      "reviewed": false
+    }
+  ],
+  "reviewNotes": "Examples need network isolation, response-size limits and independent security testing; stop on access denial and do not bypass authentication, rate limits, CAPTCHA or paywalls. Legal statements require local current verification. Full functional validation pending."
+}
