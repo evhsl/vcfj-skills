@@ -21,3 +21,15 @@ L’export de recherche restitue la page interrogée, la licence déclarée, l�
 Contrôle effectué le 7 décembre 2026 : 8 012 octets, 95 lignes régulières, aucune ligne irrégulière ni clé `COM_COMER` incomplète ou répétée. SHA-256 `9ca82ec1104c9a2307ad368ab40e47afa801137845901ca844bb700dc8d7c9d8`. Ce résultat décrit le fichier collecté. La présence d’une ligne dans le CSV ne suffit pas à en faire une commune comparable au sens statistique.
 
 Le profil CSV travaille hors ligne avec un séparateur et un encodage explicites (`--separateur ';'`, `--encodage` si nécessaire). Il conserve les codes sous forme textuelle et compte les chaînes vides ou composées d’espaces. Les valeurs sentinelles comme `NA`, les types, la portée géographique et les ruptures entre millésimes se vérifient avec le dictionnaire du producteur. Une clé de plusieurs colonnes se passe avec `--cle colonne1 colonne2`. La mémoire utilisée pour les doublons croît avec le nombre de clés distinctes.
+
+## Consigner la provenance d’un fichier local
+
+Après avoir téléchargé un fichier depuis la ressource déclarée, conserver la fiche, le fichier brut et le manifeste dans le dossier d’enquête :
+
+```sh
+python3 scripts/donnees_ouvertes.py tracer communes.csv \
+  --jeu 58c984b088ee386cdb1261f3 \
+  --ressource f47969be-310d-4871-b6c4-6005dbf46a00 > provenance.json
+```
+
+La commande consulte la [fiche du jeu via l’API de data.gouv.fr](https://guides.data.gouv.fr/api-de-data.gouv.fr/reference/datasets), vérifie que l’identifiant de ressource figure dans la fiche et calcule le SHA-256 du fichier local. L’empreinte déclarée dans le catalogue est comparée lorsqu’elle a un format SHA-1, SHA-256 ou SHA-512 reconnu. En cas d’écart, le manifeste indique `different` et la commande renvoie le code de sortie 1. Sans empreinte exploitable, elle indique `non-verifiable`. Dans ce cas, conserver le relevé du téléchargement pour établir le lien avec la source : l’empreinte locale identifie le fichier analysé.

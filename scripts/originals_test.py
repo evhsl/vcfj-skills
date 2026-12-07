@@ -304,6 +304,30 @@ class OpenDataTests(unittest.TestCase):
         self.assertEqual(rapport["lignes_en_exces_sur_cle"], 1)
         self.assertEqual(rapport["sha256"], hashlib.sha256(self.csv.read_bytes()).hexdigest())
 
+    def test_tracer_verifie_empreinte_et_appartenance_au_jeu(self):
+        self.csv.write_bytes(b"code\n001\n")
+        ressource_id = "4dc66b58-f442-4d7c-9a5c-17f434c8f144"
+        empreinte = hashlib.sha1(self.csv.read_bytes()).hexdigest()
+        ressource = {"id": ressource_id,
+                     "url": "https://example.org/donnees.csv",
+                     "checksum": {"type": "sha1", "value": empreinte.upper()}}
+        fiche = {"id": "test", "title": "Jeu de test", "license": "fr-lo",
+                 "organization": {"name": "Producteur"}, "resources": [ressource]}
+        with patch.object(self.module, "lire_catalogue", return_value=fiche) as lire:
+            resultat = self.module.tracer(self.csv, "test", ressource_id)
+            lire.assert_called_once_with("https://www.data.gouv.fr/api/1/datasets/test/")
+            self.assertEqual(resultat["empreinte_catalogue"]["statut"], "conforme")
+            self.assertEqual(resultat["licence_declaree"], "fr-lo")
+            self.assertEqual(resultat["sha256"], hashlib.sha256(self.csv.read_bytes()).hexdigest())
+            self.csv.write_bytes(b"code\n002\n")
+            self.assertEqual(self.module.tracer(self.csv, "test", ressource_id)
+                             ["empreinte_catalogue"]["statut"], "different")
+            ressource["checksum"] = None
+            self.assertEqual(self.module.tracer(self.csv, "test", ressource_id)
+                             ["empreinte_catalogue"]["statut"], "non-verifiable")
+            with self.assertRaises(ValueError):
+                self.module.tracer(self.csv, "test", "588a3089-a903-4ff3-bc42-0e497fa18d0d")
+
     def test_refuse_entete_ambigue_et_cle_absente(self):
         self.csv.write_text("code,code\n1,2\n")
         with self.assertRaises(ValueError):
