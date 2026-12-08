@@ -29,3 +29,16 @@ rg 'Charges de personnel et frais assimilés' 2023.txt 2024.txt
 | --- | --- |
 | CA 2023, tome 1 | f1d2182860911074e4cb2955f052a9265f1a85485257ebe3c47e52c226ed73d5 |
 | CA 2024, tome 1 | e0559519bafcecefdb323110f4b10d1687725633b7171cbcee4227860834465c |
+
+### Vérifier le CSV avec le script local
+
+Depuis le dossier du skill, exécuter :
+
+```sh
+python3 scripts/comparer_comptes.py examples/paris-chapitre-012.csv \
+  --chapitre 012 --base 2023 --compare 2024
+```
+
+Le rapport JSON indique la page PDF, les montants en euros, l’écart de réconciliation et le ratio mandats sur crédits pour chaque exercice. Si un exercice présente un écart comptable, la variation est laissée vide et la commande renvoie le code 1. Une base nulle ou négative permet de calculer la variation en euros. Le pourcentage reste indisponible.
+
+Ce contrôle s’applique aux relevés construits avec les colonnes de cet exemple et le même sens comptable. Pour chaque chapitre et exercice, utiliser une seule ligne, saisir les montants en euros avec un point décimal et vérifier le périmètre dans les PDF avant la comparaison.

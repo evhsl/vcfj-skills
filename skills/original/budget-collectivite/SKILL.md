@@ -12,7 +12,7 @@ license: MIT
 4. Distingue fonctionnement/investissement, dépenses/recettes, réel/ordre, crédits/réalisations, et présentation par nature/fonction. Harmonise les postes à partir des nomenclatures et justifie chaque correspondance. Pour une consolidation, neutralise les flux internes identifiables ou présente les budgets côte à côte.
 5. Livre les montants nominaux, les éventuels ajustements explicités, le calcul reproductible par poste et la liste des ruptures non corrigées. Pour une base nulle ou non comparable, affiche une variation relative indisponible.
 
-Consulte [les sources et modalités](references/sources.md) au moment d'utiliser la méthode. La [grille de comparaison](templates/comparaison.md) et le [cas des comptes parisiens](examples/paris-chapitre-012.md) donnent un relevé vérifiable.
+Consulte [les sources et modalités](references/sources.md) au moment d'utiliser la méthode. La [grille de comparaison](templates/comparaison.md) et le [cas des comptes parisiens](examples/paris-chapitre-012.md) donnent un relevé vérifiable. Le [script de contrôle](scripts/comparer_comptes.py) vérifie la réconciliation et compare deux exercices du même chapitre à partir du relevé CSV.
 
 ## Provenance et restitution
 

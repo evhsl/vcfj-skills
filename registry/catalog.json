@@ -338,7 +338,7 @@
       "author": "Evann Hislers / VCFJ Skills",
       "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
       "path": "skills/original/budget-collectivite/SKILL.md",
-      "sha256": "7aeb8471014abadc39d769c59c8841740f83f9687c43878fcedf1a77804e289d",
+      "sha256": "606de28608a25bed50410dbf777cc3535482a393087a0380b751ceb164f6f154",
       "resources": [
         {
           "id": "examples/paris-chapitre-012.csv",
@@ -351,8 +351,8 @@
           "id": "examples/paris-chapitre-012.md",
           "path": "skills/original/budget-collectivite/examples/paris-chapitre-012.md",
           "kind": "reference",
-          "sha256": "91cc4130c2b98b722affa1e1e7aa3fb988cbec6a3f78eb997ca182f3a8753792",
-          "size": 2868
+          "sha256": "b07773763dcf87b433e4caabe10f6d6ce9591760f40c2df9836fe4f8a43350c6",
+          "size": 3726
         },
         {
           "id": "references/sources.md",
@@ -360,6 +360,13 @@
           "kind": "reference",
           "sha256": "5344dd5df06aafcb51e6b5d1b819cf9175289912bc36b751a059375336cad20e",
           "size": 669
+        },
+        {
+          "id": "scripts/comparer_comptes.py",
+          "path": "skills/original/budget-collectivite/scripts/comparer_comptes.py",
+          "kind": "code",
+          "sha256": "5707251b7338fd8cd2e211643fcc7336852feeaa607dcf9a464794321b544f57",
+          "size": 3950
         },
         {
           "id": "templates/comparaison.md",
