@@ -1,6 +1,6 @@
 """Calcule la concentration à partir d'une table de plafonds réconciliés."""
 import argparse
-from collections import Counter
+from collections import Counter, defaultdict
 import csv
 from decimal import Decimal
 import json
@@ -32,6 +32,7 @@ def lire_lots(chemin):
         colonnes = lecteur.fieldnames or []
         if not COLONNES <= set(colonnes) or len(colonnes) != len(set(colonnes)):
             raise ValueError("En-tête CSV incomplet ou ambigu")
+        suivi_annuel = "annee_notification" in colonnes
         for ligne in lecteur:
             numero = lecteur.line_num
             if None in ligne or any(ligne[c] is None for c in COLONNES):
@@ -49,24 +50,38 @@ def lire_lots(chemin):
                 plafond = centimes(ligne["plafond_eur"].strip())
             except ValueError as erreur:
                 raise ValueError(f"Ligne {numero} : {erreur}") from erreur
+            annee = None
+            if suivi_annuel:
+                annee_brute = (ligne["annee_notification"] or "").strip()
+                if not re.fullmatch(r"[0-9]{4}", annee_brute) or annee_brute == "0000":
+                    raise ValueError(f"Année de notification invalide : ligne {numero}")
+                annee = int(annee_brute)
             cle = (acheteur, lot)
-            valeur = (plafond, siren, attribution)
+            valeur = (plafond, siren, attribution, annee)
             if cle in lots and lots[cle] != valeur:
                 raise ValueError(f"Versions incompatibles pour le lot {lot} de {acheteur}")
             lots[cle] = valeur
             lignes += 1
-    return lots, lignes
+    return lots, lignes, suivi_annuel
 
 
 def calculer(chemin):
-    lots, lignes = lire_lots(chemin)
+    lots, lignes, suivi_annuel = lire_lots(chemin)
     plafonds, nombres = Counter(), Counter()
     non_ventiles = Counter({"groupement": 0, "inconnu": 0})
     nombres_non_ventiles = Counter({"groupement": 0, "inconnu": 0})
-    for plafond, siren, attribution in lots.values():
+    annees_observees = set()
+    lots_par_annee = Counter()
+    plafonds_par_annee = Counter()
+    for plafond, siren, attribution, annee in lots.values():
+        if annee is not None:
+            annees_observees.add(annee)
         if attribution == "unique":
             plafonds[siren] += plafond
             nombres[siren] += 1
+            if annee is not None:
+                lots_par_annee[siren, annee] += 1
+                plafonds_par_annee[siren, annee] += plafond
         else:
             non_ventiles[attribution] += plafond
             nombres_non_ventiles[attribution] += 1
@@ -74,7 +89,7 @@ def calculer(chemin):
     total_ventile = sum(plafonds.values())
     top5 = sum(plafonds[siren] for siren in classement[:5])
     total = total_ventile + sum(non_ventiles.values())
-    return {
+    resultat = {
         "lignes": lignes, "lots_distincts": len(lots), "repetitions": lignes - len(lots),
         "plafonds_totaux_eur": euros(total), "plafonds_ventiles_eur": euros(total_ventile),
         "part_ventilee_pct": part(total_ventile, total),
@@ -90,6 +105,20 @@ def calculer(chemin):
             for siren in classement
         ],
     }
+    if suivi_annuel:
+        par_titulaire = defaultdict(list)
+        for (siren, annee), nombre in sorted(lots_par_annee.items()):
+            par_titulaire[siren].append({
+                "annee": annee, "lots": nombre,
+                "plafonds_eur": euros(plafonds_par_annee[siren, annee]),
+            })
+        for titulaire in resultat["titulaires"]:
+            exercices = par_titulaire[titulaire["siren"]]
+            titulaire["par_annee"] = exercices
+            titulaire["recurrent"] = len(exercices) >= 2
+        resultat["annees_observees"] = sorted(annees_observees)
+        resultat["titulaires_recurrents"] = sum(len(exercices) >= 2 for exercices in par_titulaire.values())
+    return resultat
 
 
 def main():
