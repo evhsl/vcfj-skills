@@ -523,6 +523,24 @@ class BudgetTests(unittest.TestCase):
         self.assertEqual(rapport["variation_mandats"], {"ecart_eur": "163119120.57", "pct": "6.28"})
         self.assertTrue(all(exercice["reconcilie"] for exercice in rapport["exercices"]))
 
+    def test_lot_de_chapitres_conserve_les_resultats_valides(self):
+        exemple = ORIGINAUX / "budget-collectivite/examples/paris-chapitre-012.csv"
+        with tempfile.TemporaryDirectory() as dossier:
+            fichier = Path(dossier) / "chapitres.csv"
+            fichier.write_text(exemple.read_text()
+                + "2023;011;27;EUR;10;9;0;0;1\n"
+                + "2024;011;28;EUR;10;8;0;0;1\n"
+                + "2024;014;28;EUR;10;9;0;0;1\n")
+            resultat = executer("budget-collectivite", "comparer_comptes.py", fichier,
+                                "--chapitre", "012", "--chapitre", "011", "--chapitre", "014",
+                                "--base", "2023", "--compare", "2024")
+        self.assertEqual(resultat.returncode, 1, resultat.stderr)
+        chapitre_012, chapitre_011, chapitre_014 = json.loads(resultat.stdout)["chapitres"]
+        self.assertEqual(chapitre_012["variation_mandats"]["pct"], "6.28")
+        self.assertEqual(chapitre_011["exercices"][1]["ecart_reconciliation_eur"], "1.00")
+        self.assertIsNone(chapitre_011["variation_mandats"])
+        self.assertEqual(chapitre_014["exercices_manquants"], ["2023"])
+
     def test_ecart_de_reconciliation_et_base_nulle(self):
         chemin = ORIGINAUX / "budget-collectivite/examples/paris-chapitre-012.csv"
         entete = chemin.read_text().splitlines()[0]

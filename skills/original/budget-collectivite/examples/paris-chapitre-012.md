@@ -42,3 +42,5 @@ python3 scripts/comparer_comptes.py examples/paris-chapitre-012.csv \
 Le rapport JSON indique la page PDF, les montants en euros, l’écart de réconciliation et le ratio mandats sur crédits pour chaque exercice. Si un exercice présente un écart comptable, la variation est laissée vide et la commande renvoie le code 1. Une base nulle ou négative permet de calculer la variation en euros. Le pourcentage reste indisponible.
 
 Ce contrôle s’applique aux relevés construits avec les colonnes de cet exemple et le même sens comptable. Pour chaque chapitre et exercice, utiliser une seule ligne, saisir les montants en euros avec un point décimal et vérifier le périmètre dans les PDF avant la comparaison.
+
+Pour analyser plusieurs chapitres d’un même relevé, répéter l’option `--chapitre`. Le rapport retourne les chapitres dans l’ordre demandé. Il conserve les variations vérifiées lorsqu’un autre chapitre présente un écart ou un exercice manquant. Dans les deux cas, la commande renvoie le code 1. Les erreurs de structure du CSV et les lignes dupliquées interrompent l’analyse.
