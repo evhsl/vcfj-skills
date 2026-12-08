@@ -29,6 +29,11 @@
       "path": "examples/paris-chapitre-012.csv",
       "kind": "reference",
       "reviewed": true
+    },
+    {
+      "path": "scripts/comparer_comptes.py",
+      "kind": "code",
+      "reviewed": true
     }
   ]
 }

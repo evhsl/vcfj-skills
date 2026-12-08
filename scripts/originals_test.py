@@ -509,5 +509,38 @@ class MarchesTests(unittest.TestCase):
         self.assertIn("Versions incompatibles", resultat.stderr)
 
 
+class BudgetTests(unittest.TestCase):
+    def comparer(self, chemin):
+        return executer("budget-collectivite", "comparer_comptes.py", chemin,
+                        "--chapitre", "012", "--base", "2023", "--compare", "2024")
+
+    def test_compare_le_releve_parisien(self):
+        chemin = ORIGINAUX / "budget-collectivite/examples/paris-chapitre-012.csv"
+        resultat = self.comparer(chemin)
+        self.assertEqual(resultat.returncode, 0, resultat.stderr)
+        rapport = json.loads(resultat.stdout)
+        self.assertEqual(rapport["chapitre"], "012")
+        self.assertEqual(rapport["variation_mandats"], {"ecart_eur": "163119120.57", "pct": "6.28"})
+        self.assertTrue(all(exercice["reconcilie"] for exercice in rapport["exercices"]))
+
+    def test_ecart_de_reconciliation_et_base_nulle(self):
+        chemin = ORIGINAUX / "budget-collectivite/examples/paris-chapitre-012.csv"
+        entete = chemin.read_text().splitlines()[0]
+        with tempfile.TemporaryDirectory() as dossier:
+            fichier = Path(dossier) / "controle.csv"
+            base = entete + "\n2023;012;1;EUR;0;0;0;0;0\n"
+            fichier.write_text(base + "2024;012;2;EUR;10;9;0;0;0\n")
+            resultat = self.comparer(fichier)
+            self.assertEqual(resultat.returncode, 1)
+            rapport = json.loads(resultat.stdout)
+            self.assertIsNone(rapport["variation_mandats"])
+            self.assertEqual(rapport["exercices"][1]["ecart_reconciliation_eur"], "1.00")
+            fichier.write_text(base + "2024;012;2;EUR;10;9;0;0;1\n")
+            resultat = self.comparer(fichier)
+            self.assertEqual(resultat.returncode, 0, resultat.stderr)
+            self.assertEqual(json.loads(resultat.stdout)["variation_mandats"],
+                             {"ecart_eur": "9.00", "pct": None})
+
+
 if __name__ == "__main__":
     unittest.main()
