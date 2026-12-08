@@ -863,6 +863,36 @@
       ]
     },
     {
+      "id": "relecture-graphique",
+      "name": "Relecture de graphique journalistique",
+      "description": "Vérifier les chiffres, les sources, la représentation et l’accessibilité d’un graphique avant publication.",
+      "language": "fr",
+      "category": "data-visualization",
+      "origin": "original",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "author": "Evann Hislers / VCFJ Skills",
+      "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
+      "path": "skills/original/relecture-graphique/SKILL.md",
+      "sha256": "566781e811303d6ca61e4066bc8539d9bf1d4fa1cf09216326a1c924d2964205",
+      "resources": [
+        {
+          "id": "examples/taux-communal.md",
+          "path": "skills/original/relecture-graphique/examples/taux-communal.md",
+          "kind": "reference",
+          "sha256": "8f06dca60c634f1b41d78e498af785acecfff890d29702cff089beb47f359ddf",
+          "size": 869
+        },
+        {
+          "id": "references/sources.md",
+          "path": "skills/original/relecture-graphique/references/sources.md",
+          "kind": "reference",
+          "sha256": "ec1d60ba0c852006c1e46605b816ca54e27609d473ffb1a504b263aa35c5090f",
+          "size": 693
+        }
+      ]
+    },
+    {
       "id": "suivi-cada",
       "name": "Suivre une demande et préparer un recours",
       "description": "Établir la chronologie d'un refus de communication en France et préparer la saisine de la CADA et le recours administratif.",
