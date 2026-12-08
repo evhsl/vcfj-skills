@@ -12,3 +12,5 @@ Each import includes the upstream MIT notice and credits its authors.
 | [New dataviz project](../skills/imported/dataviz-skills/new-dataviz-project/SKILL.md) | Catalog and MCP. Retrieve `d3` alongside this workflow. Publishing is a separate user action |
 | [Inspiration](https://github.com/holtzy/dataviz-skills/tree/22daf3642e9301f3a1af982101767ed879b3d33f/inspiration) | [French VCFJ adaptation](../skills/adapted/fr/inspiration-dataviz-vcfj/SKILL.md) in the catalog and MCP. Uses public gallery pages without the thumbnail script. Co-authored with Joël Gombin |
 | [Roast my chart](https://github.com/holtzy/dataviz-skills/tree/22daf3642e9301f3a1af982101767ed879b3d33f/roast-my-chart) | Upstream reference. Its required [flashcard text](https://github.com/holtzy/dataviz-skills/blob/22daf3642e9301f3a1af982101767ed879b3d33f/roast-my-chart/LICENSE.txt) uses CC BY-NC 4.0 |
+
+VCFJ also provides an [original French chart review workflow](../skills/original/relecture-graphique/SKILL.md) covering numerical, editorial and accessibility checks before publication.

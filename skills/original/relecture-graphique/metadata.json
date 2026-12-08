@@ -1,0 +1,24 @@
+{
+  "id": "relecture-graphique",
+  "name": "Relecture de graphique journalistique",
+  "description": "Vérifier les chiffres, les sources, la représentation et l’accessibilité d’un graphique avant publication.",
+  "category": "data-visualization",
+  "language": "fr",
+  "license": "MIT",
+  "origin": "original",
+  "reviewStatus": "approved",
+  "author": "Evann Hislers / VCFJ Skills",
+  "attribution": "Copyright (c) 2026 Evann Hislers / VCFJ Skills",
+  "resources": [
+    {
+      "path": "examples/taux-communal.md",
+      "kind": "reference",
+      "reviewed": true
+    },
+    {
+      "path": "references/sources.md",
+      "kind": "reference",
+      "reviewed": true
+    }
+  ]
+}
