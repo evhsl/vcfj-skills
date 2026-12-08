@@ -25,6 +25,8 @@ Only reviewed, appropriately licensed material is distributed. Preserve upstream
 
 The first 13 French newsroom workflows are documented in [Original VCFJ skills](docs/original-skills.md). Their review status controls MCP availability. External sources remain candidates until their licenses and individual files have been reviewed.
 
+See [Dataviz Skills by Yan Holtz](docs/dataviz-skills.md) for the D3, ggplot2, Matplotlib and web project workflows.
+
 ## Version policy
 
 Originals are preserved verbatim. Optional adaptations are separate entries, not replacements. Review notes may explain limitations without modifying upstream text. An adaptation is not counted as another unique imported skill.

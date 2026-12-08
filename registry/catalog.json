@@ -415,6 +415,45 @@
       ]
     },
     {
+      "id": "d3",
+      "name": "D3 + React",
+      "description": "Build responsive and interactive D3 visualizations in React or Next.js.",
+      "language": "en",
+      "category": "data-visualization",
+      "origin": "imported",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "sourceUrl": "https://github.com/holtzy/dataviz-skills/blob/22daf3642e9301f3a1af982101767ed879b3d33f/d3/SKILL.md",
+      "author": "Yan Holtz",
+      "sourceCommit": "22daf3642e9301f3a1af982101767ed879b3d33f",
+      "attribution": "Original by Yan Holtz, from https://github.com/holtzy/dataviz-skills, redistributed under the MIT License.",
+      "path": "skills/imported/dataviz-skills/d3/SKILL.md",
+      "sha256": "299488fd37cf2599e2b719c1cca6aea23221250d72c92577a742436c37e20c1b",
+      "resources": [
+        {
+          "id": "references/animation.md",
+          "path": "skills/imported/dataviz-skills/d3/references/animation.md",
+          "kind": "reference",
+          "sha256": "da4882d8d451ac907615d795adf9ada3defee142cfb02414a73a8b082fb11cf3",
+          "size": 6566
+        },
+        {
+          "id": "references/canvas.md",
+          "path": "skills/imported/dataviz-skills/d3/references/canvas.md",
+          "kind": "reference",
+          "sha256": "98abc6efdba2cbb7c4db8939c07ef5be3d321e956a8c6d34f228d4d3132f347f",
+          "size": 4504
+        },
+        {
+          "id": "references/responsiveness.md",
+          "path": "skills/imported/dataviz-skills/d3/references/responsiveness.md",
+          "kind": "reference",
+          "sha256": "188cf164c6d6ae1fc648e647eda1101123911944707f1c83083d802417f78e3f",
+          "size": 3320
+        }
+      ]
+    },
+    {
       "id": "demande-cada",
       "name": "Demander un document administratif",
       "description": "Préparer une demande de communication à une administration française et un courrier de relance.",
@@ -556,6 +595,23 @@
       ]
     },
     {
+      "id": "ggplot2",
+      "name": "ggplot2",
+      "description": "Create and refine R charts with ggplot2, including themes, scales, facets and export.",
+      "language": "en",
+      "category": "data-visualization",
+      "origin": "imported",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "sourceUrl": "https://github.com/holtzy/dataviz-skills/blob/22daf3642e9301f3a1af982101767ed879b3d33f/ggplot2/SKILL.md",
+      "author": "Yan Holtz and Cédric Scherer",
+      "sourceCommit": "22daf3642e9301f3a1af982101767ed879b3d33f",
+      "attribution": "Original by Yan Holtz and Cédric Scherer, from https://github.com/holtzy/dataviz-skills, redistributed under the MIT License.",
+      "path": "skills/imported/dataviz-skills/ggplot2/SKILL.md",
+      "sha256": "7f4b6a860d48f79a30b32e6b794fdbdc186948dcf2f004a908acfbf6b30b7e1b",
+      "resources": []
+    },
+    {
       "id": "immobilier-dvf",
       "name": "Analyser les transactions DVF",
       "description": "Étudier les mutations autour d'une adresse ou dans une commune à partir des fichiers DVF publics.",
@@ -642,6 +698,40 @@
           "size": 874
         }
       ]
+    },
+    {
+      "id": "matplotlib",
+      "name": "Matplotlib",
+      "description": "Create and refine Python charts and maps with Matplotlib, Seaborn and GeoPandas.",
+      "language": "en",
+      "category": "data-visualization",
+      "origin": "imported",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "sourceUrl": "https://github.com/holtzy/dataviz-skills/blob/22daf3642e9301f3a1af982101767ed879b3d33f/matplotlib/SKILL.md",
+      "author": "Yan Holtz and Joseph Barbier",
+      "sourceCommit": "22daf3642e9301f3a1af982101767ed879b3d33f",
+      "attribution": "Original by Yan Holtz and Joseph Barbier, from https://github.com/holtzy/dataviz-skills, redistributed under the MIT License.",
+      "path": "skills/imported/dataviz-skills/matplotlib/SKILL.md",
+      "sha256": "45247bc107b6647da1aed4c97721fe02bf255043884c540dd85657280943551d",
+      "resources": []
+    },
+    {
+      "id": "new-dataviz-project",
+      "name": "New dataviz project",
+      "description": "Scaffold a React, TypeScript and D3 visualization project with a responsive starter chart.",
+      "language": "en",
+      "category": "data-visualization",
+      "origin": "imported",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "sourceUrl": "https://github.com/holtzy/dataviz-skills/blob/22daf3642e9301f3a1af982101767ed879b3d33f/new-dataviz-project/SKILL.md",
+      "author": "Yan Holtz",
+      "sourceCommit": "22daf3642e9301f3a1af982101767ed879b3d33f",
+      "attribution": "Original by Yan Holtz, from https://github.com/holtzy/dataviz-skills, redistributed under the MIT License.",
+      "path": "skills/imported/dataviz-skills/new-dataviz-project/SKILL.md",
+      "sha256": "91eddf1721625a0af31cc65edf0c21dccf85e84e668ea0627054e26756e43133",
+      "resources": []
     },
     {
       "id": "newsroom-copy-review-vcfj",

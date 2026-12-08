@@ -40,5 +40,12 @@
     "status": "candidate",
     "license": null,
     "commit": null
+  },
+  {
+    "repository": "holtzy/dataviz-skills",
+    "url": "https://github.com/holtzy/dataviz-skills",
+    "status": "candidate",
+    "license": "MIT",
+    "commit": "22daf3642e9301f3a1af982101767ed879b3d33f"
   }
 ]

@@ -1,4 +1,81 @@
 {
   "schemaVersion": 1,
-  "skills": []
+  "skills": [
+    {
+      "id": "d3",
+      "name": "D3 + React",
+      "description": "Build responsive and interactive D3 visualizations in React or Next.js.",
+      "language": "en",
+      "category": "data-visualization",
+      "author": "Yan Holtz",
+      "attribution": "Original by Yan Holtz, from https://github.com/holtzy/dataviz-skills, redistributed under the MIT License.",
+      "reviewer": "VCFJ Skills",
+      "repository": "holtzy/dataviz-skills",
+      "commit": "22daf3642e9301f3a1af982101767ed879b3d33f",
+      "path": "d3/SKILL.md",
+      "license": "MIT",
+      "licenseHash": "ff8b8e403944b16a68198678e6320be9c1309726b82f3be733a9225b662e760d",
+      "licensePath": "LICENSE",
+      "reviewed": true,
+      "resources": [
+        "d3/references/animation.md",
+        "d3/references/canvas.md",
+        "d3/references/responsiveness.md"
+      ]
+    },
+    {
+      "id": "ggplot2",
+      "name": "ggplot2",
+      "description": "Create and refine R charts with ggplot2, including themes, scales, facets and export.",
+      "language": "en",
+      "category": "data-visualization",
+      "author": "Yan Holtz and Cédric Scherer",
+      "attribution": "Original by Yan Holtz and Cédric Scherer, from https://github.com/holtzy/dataviz-skills, redistributed under the MIT License.",
+      "reviewer": "VCFJ Skills",
+      "repository": "holtzy/dataviz-skills",
+      "commit": "22daf3642e9301f3a1af982101767ed879b3d33f",
+      "path": "ggplot2/SKILL.md",
+      "license": "MIT",
+      "licenseHash": "ff8b8e403944b16a68198678e6320be9c1309726b82f3be733a9225b662e760d",
+      "licensePath": "LICENSE",
+      "reviewed": true,
+      "resources": []
+    },
+    {
+      "id": "matplotlib",
+      "name": "Matplotlib",
+      "description": "Create and refine Python charts and maps with Matplotlib, Seaborn and GeoPandas.",
+      "language": "en",
+      "category": "data-visualization",
+      "author": "Yan Holtz and Joseph Barbier",
+      "attribution": "Original by Yan Holtz and Joseph Barbier, from https://github.com/holtzy/dataviz-skills, redistributed under the MIT License.",
+      "reviewer": "VCFJ Skills",
+      "repository": "holtzy/dataviz-skills",
+      "commit": "22daf3642e9301f3a1af982101767ed879b3d33f",
+      "path": "matplotlib/SKILL.md",
+      "license": "MIT",
+      "licenseHash": "ff8b8e403944b16a68198678e6320be9c1309726b82f3be733a9225b662e760d",
+      "licensePath": "LICENSE",
+      "reviewed": true,
+      "resources": []
+    },
+    {
+      "id": "new-dataviz-project",
+      "name": "New dataviz project",
+      "description": "Scaffold a React, TypeScript and D3 visualization project with a responsive starter chart.",
+      "language": "en",
+      "category": "data-visualization",
+      "author": "Yan Holtz",
+      "attribution": "Original by Yan Holtz, from https://github.com/holtzy/dataviz-skills, redistributed under the MIT License.",
+      "reviewer": "VCFJ Skills",
+      "repository": "holtzy/dataviz-skills",
+      "commit": "22daf3642e9301f3a1af982101767ed879b3d33f",
+      "path": "new-dataviz-project/SKILL.md",
+      "license": "MIT",
+      "licenseHash": "ff8b8e403944b16a68198678e6320be9c1309726b82f3be733a9225b662e760d",
+      "licensePath": "LICENSE",
+      "reviewed": true,
+      "resources": []
+    }
+  ]
 }
