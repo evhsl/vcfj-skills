@@ -649,6 +649,24 @@
       ]
     },
     {
+      "id": "inspiration-dataviz-vcfj",
+      "name": "Inspiration dataviz (adaptation VCFJ)",
+      "description": "Trouver et vérifier des références de graphiques et de cartes publiés pour préparer une visualisation journalistique.",
+      "language": "fr",
+      "category": "data-visualization",
+      "origin": "adapted",
+      "license": "MIT",
+      "reviewStatus": "approved",
+      "sourceUrl": "https://github.com/holtzy/dataviz-skills/blob/22daf3642e9301f3a1af982101767ed879b3d33f/inspiration/SKILL.md",
+      "author": "Yan Holtz et Joël Gombin",
+      "sourceCommit": "22daf3642e9301f3a1af982101767ed879b3d33f",
+      "attribution": "Inspiration, par Yan Holtz et Joël Gombin. Adaptation française par VCFJ Skills sous licence MIT.",
+      "path": "skills/adapted/fr/inspiration-dataviz-vcfj/SKILL.md",
+      "sha256": "3bb58d34f87ce114951990b9e3f0e20e2dc87fa6b5fc8929dd7b4420fcab5ede",
+      "resources": [],
+      "modificationNotes": "Réécriture française pour la recherche manuelle dans les galeries publiques. Remplace la collecte Python par la navigation et ajoute la vérification des publications, la traçabilité et la protection des sujets confidentiels."
+    },
+    {
       "id": "marches-publics",
       "name": "Analyser les marchés d'une collectivité",
       "description": "Comparer les marchés et lots attribués, leurs montants et leurs prestataires à partir des DECP et du BOAMP.",
