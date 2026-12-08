@@ -1,0 +1,17 @@
+{
+  "id": "inspiration-dataviz-vcfj",
+  "name": "Inspiration dataviz (adaptation VCFJ)",
+  "description": "Trouver et vérifier des références de graphiques et de cartes publiés pour préparer une visualisation journalistique.",
+  "language": "fr",
+  "category": "data-visualization",
+  "origin": "adapted",
+  "license": "MIT",
+  "reviewStatus": "approved",
+  "author": "Yan Holtz et Joël Gombin",
+  "sourceUrl": "https://github.com/holtzy/dataviz-skills/blob/22daf3642e9301f3a1af982101767ed879b3d33f/inspiration/SKILL.md",
+  "sourceCommit": "22daf3642e9301f3a1af982101767ed879b3d33f",
+  "attribution": "Inspiration, par Yan Holtz et Joël Gombin. Adaptation française par VCFJ Skills sous licence MIT.",
+  "adaptedFrom": "inspiration",
+  "modificationNotes": "Réécriture française pour la recherche manuelle dans les galeries publiques. Remplace la collecte Python par la navigation et ajoute la vérification des publications, la traçabilité et la protection des sujets confidentiels.",
+  "resources": []
+}
