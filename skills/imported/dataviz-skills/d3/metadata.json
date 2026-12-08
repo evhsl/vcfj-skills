@@ -1,0 +1,36 @@
+{
+  "id": "d3",
+  "name": "D3 + React",
+  "description": "Build responsive and interactive D3 visualizations in React or Next.js.",
+  "language": "en",
+  "category": "data-visualization",
+  "author": "Yan Holtz",
+  "attribution": "Original by Yan Holtz, from https://github.com/holtzy/dataviz-skills, redistributed under the MIT License.",
+  "reviewer": "VCFJ Skills",
+  "origin": "imported",
+  "reviewStatus": "approved",
+  "license": "MIT",
+  "sourceUrl": "https://github.com/holtzy/dataviz-skills/blob/22daf3642e9301f3a1af982101767ed879b3d33f/d3/SKILL.md",
+  "sourceCommit": "22daf3642e9301f3a1af982101767ed879b3d33f",
+  "sourceBlob": "8c34841dccd434fbc87171abebe0cf954cb2f263",
+  "resources": [
+    {
+      "path": "references/animation.md",
+      "kind": "reference",
+      "reviewed": true,
+      "blob": "ad2ba20d4c44f231845f1b24185169676c84386d"
+    },
+    {
+      "path": "references/canvas.md",
+      "kind": "reference",
+      "reviewed": true,
+      "blob": "ad33cf6a0d06c4d9a05533da3e0355e223ccf7ff"
+    },
+    {
+      "path": "references/responsiveness.md",
+      "kind": "reference",
+      "reviewed": true,
+      "blob": "d1851014a8f3f83dfb5d624102ecb397618f6920"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "matplotlib",
+  "name": "Matplotlib",
+  "description": "Create and refine Python charts and maps with Matplotlib, Seaborn and GeoPandas.",
+  "language": "en",
+  "category": "data-visualization",
+  "author": "Yan Holtz and Joseph Barbier",
+  "attribution": "Original by Yan Holtz and Joseph Barbier, from https://github.com/holtzy/dataviz-skills, redistributed under the MIT License.",
+  "reviewer": "VCFJ Skills",
+  "origin": "imported",
+  "reviewStatus": "approved",
+  "license": "MIT",
+  "sourceUrl": "https://github.com/holtzy/dataviz-skills/blob/22daf3642e9301f3a1af982101767ed879b3d33f/matplotlib/SKILL.md",
+  "sourceCommit": "22daf3642e9301f3a1af982101767ed879b3d33f",
+  "sourceBlob": "3997a34936205da1d03899eca10cda555b3da113",
+  "resources": []
+}

@@ -1,0 +1,17 @@
+{
+  "id": "ggplot2",
+  "name": "ggplot2",
+  "description": "Create and refine R charts with ggplot2, including themes, scales, facets and export.",
+  "language": "en",
+  "category": "data-visualization",
+  "author": "Yan Holtz and Cédric Scherer",
+  "attribution": "Original by Yan Holtz and Cédric Scherer, from https://github.com/holtzy/dataviz-skills, redistributed under the MIT License.",
+  "reviewer": "VCFJ Skills",
+  "origin": "imported",
+  "reviewStatus": "approved",
+  "license": "MIT",
+  "sourceUrl": "https://github.com/holtzy/dataviz-skills/blob/22daf3642e9301f3a1af982101767ed879b3d33f/ggplot2/SKILL.md",
+  "sourceCommit": "22daf3642e9301f3a1af982101767ed879b3d33f",
+  "sourceBlob": "23a2f7c167cf45d11ad2de15c5be98aba0c07404",
+  "resources": []
+}

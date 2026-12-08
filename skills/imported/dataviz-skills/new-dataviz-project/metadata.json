@@ -1,0 +1,20 @@
+{
+  "id": "new-dataviz-project",
+  "name": "New dataviz project",
+  "description": "Scaffold a React, TypeScript and D3 visualization project with a responsive starter chart.",
+  "language": "en",
+  "category": "data-visualization",
+  "author": "Yan Holtz",
+  "attribution": "Original by Yan Holtz, from https://github.com/holtzy/dataviz-skills, redistributed under the MIT License.",
+  "reviewer": "VCFJ Skills",
+  "origin": "imported",
+  "reviewStatus": "approved",
+  "license": "MIT",
+  "sourceUrl": "https://github.com/holtzy/dataviz-skills/blob/22daf3642e9301f3a1af982101767ed879b3d33f/new-dataviz-project/SKILL.md",
+  "sourceCommit": "22daf3642e9301f3a1af982101767ed879b3d33f",
+  "sourceBlob": "093ec12fe59aeaaafcdd16e3085acc58f13e1ab0",
+  "resources": [],
+  "dependencies": [
+    "d3"
+  ]
+}
